@@ -5,7 +5,8 @@
   "creators": [
     {
       "name": "Mamane, Idov",
-      "affiliation": "Independent researcher"
+      "affiliation": "Independent researcher",
+      "orcid": "0009-0004-8016-6672"
     }
   ],
   "description": "<p>The Idov Mamane Transient Catalog (IMTC) lists the astronomical transients found by Idov Mamane in the public alert stream of the NSF-DOE Vera C. Rubin Observatory and reported to the IAU Transient Name Server (TNS) between 14 November 2026 and 15 December 2026: 43 objects in version 1.0.0. One of them, SN 2026ajpf, has been classified from a spectrum by another team (SN Ia); the other 42 are unclassified candidates. For each object the catalogue gives the TNS designation and report number, the position, the discovery date and magnitude, the Rubin light curve (per visit and nightly means; AB magnitudes from difference-image PSF fluxes), what is known of the host galaxy, and the discovery report as submitted. Three levels of confidence are kept apart: confirmed (classified from a spectrum, with credit to the classifiers), candidate (reported, unclassified) and research hypothesis (an unverified interpretation by the author). The catalogue has not been peer reviewed.</p><p>Website, with light curves, sky maps and methods: <a href=\"https://idovmamane.github.io/\">https://idovmamane.github.io/</a>.</p>",

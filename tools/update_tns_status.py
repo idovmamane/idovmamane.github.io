@@ -3,7 +3,8 @@
 
     python3 tools/update_tns_status.py --file tns_public_objects.csv.zip     a catalogue file downloaded beforehand
     python3 tools/update_tns_status.py --name "Your Name"                    download today's file (about 15 MB)
-    options: --dry-run (print the changes, write nothing), --save FILE (keep the downloaded file)
+    options: --dry-run (print the changes, write nothing), --save FILE (keep the downloaded file),
+             --label TEXT (source written with the check, for a file that is not the daily one)
 
 Reads   tools/sources/reports.csv, tools/sources/tns_status.json
 Writes  tools/sources/tns_status.json
@@ -63,6 +64,7 @@ def main():
     ap.add_argument("--file", help="a tns_public_objects.csv.zip downloaded beforehand")
     ap.add_argument("--name", default=os.environ.get("TNS_MARKER_NAME", ""), help="name sent to the TNS in the User-Agent when downloading")
     ap.add_argument("--save", help="keep the downloaded file under this path")
+    ap.add_argument("--label", default=SOURCE_LABEL, help="source written with the check (default: %(default)s)")
     ap.add_argument("--dry-run", action="store_true", help="print the changes without writing them")
     a = ap.parse_args()
 
@@ -91,7 +93,7 @@ def main():
         own = "LSST-AP-DO-" + rep["dia_object_id"]
         others = [n.strip() for n in (row.get("internal_names") or "").split(",") if n.strip() and n.strip() != own]
         new = {"prefix": row["name_prefix"], "type": row.get("type", ""), "redshift": row.get("redshift", ""), "other_names": others,
-               "discovery_bibcode": row.get("Discovery_ADS_bibcode", ""), "checked_utc": snapshot, "source": SOURCE_LABEL}
+               "discovery_bibcode": row.get("Discovery_ADS_bibcode", ""), "checked_utc": snapshot, "source": a.label}
         entry = dict(status["objects"].get(name, {}))
         what = []
         if new["prefix"] != old.get("prefix"):

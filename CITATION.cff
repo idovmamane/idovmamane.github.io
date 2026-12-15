@@ -7,6 +7,7 @@ authors:
   - family-names: "Mamane"
     given-names: "Idov"
     affiliation: "Independent researcher"
+    orcid: "https://orcid.org/0009-0004-8016-6672"
 version: "1.0.0"
 date-released: "2026-12-15"
 license: CC-BY-4.0
