@@ -148,17 +148,18 @@
   "featured": true
  },
  "2026anjb": {
-  "kind": "Nuclear transient candidate",
-  "summary": "Blue transient with a flat spectrum, coincident (0.05 arcsec) with the nucleus of a massive galaxy and still brightening 32 days after its first detection (r = 22.92 on Dec 6, 22.59 on Dec 15).",
+  "kind": "Probable active-nucleus variability",
+  "summary": "Blue source with a flat spectrum, coincident (0.05 arcsec) with the nucleus of a massive galaxy and still brightening 32 days after its first detection (r = 22.92 on Dec 6, 22.59 on Dec 15). A check made the day after the report showed that the galaxy hosts a known active nucleus: an X-ray source seen in 2015 and 2019, with a DESI spectrum classified as a quasar.",
   "host": {
    "name": "COSMOS2020 1700863",
    "sep_arcsec": 0.05,
-   "z": 0.86,
-   "z_type": "photometric",
-   "z_source": "COSMOS2020 (0.82-0.90)",
-   "note": "i = 20.06, log M* = 11.1; AllWISE W1 - W2 = 0.47; outside the Chandra COSMOS footprint"
+   "z": 0.8,
+   "z_decimals": 3,
+   "z_type": "spectroscopic",
+   "z_source": "DESI (EDR: 0.8002; DR1: 0.801)",
+   "note": "i = 20.06, log M* = 11.1, photometric redshift 0.86 (COSMOS2020); AllWISE W1 - W2 = 0.47; X-ray source 5XMM J100148.9+030256 (0.4 arcsec, XMM-Newton, May 2015) = 2CXO J100148.9+030255 (0.2 arcsec, Chandra, March 2019), 1 to 3e44 erg/s; DESI spectral type QSO in DR1 (GALAXY in the EDR)"
   },
-  "hypothesis": "Tidal disruption event candidate or flare of an active nucleus; about M = -20.4 at the host photometric redshift.",
+  "hypothesis": "Most likely the ordinary variability of the active nucleus of this galaxy, not a new event. The report of Dec 14 proposed a tidal disruption event or a flare of an active nucleus; the X-ray and spectroscopic checks were made on Dec 15. About M = -20.3 at z = 0.800.",
   "featured": true
  },
  "2026anjc": {
@@ -294,9 +295,9 @@
    "z_decimals": 2,
    "z_type": "photometric",
    "z_source": "Zou et al. 2022 (0.35-0.42)",
-   "note": "Compact blue galaxy (Legacy Surveys DR10: type REX, r = 21.65), stellar mass of about 2e9 Msun, SFR of about 2 Msun/yr; no source within 4 arcsec in XMM-SERVS ELAIS-S1, 4XMM-DR13 or Milliquas"
+   "note": "Compact blue galaxy (Legacy Surveys DR10: type REX, r = 21.65), stellar mass of about 2e9 Msun, SFR of about 2 Msun/yr; an older photometric redshift is 0.29 (Rowan-Robinson et al. 2008); position observed by XMM-Newton (125 ks) and Chandra (40 ks), with no X-ray source within 4 arcsec in XMM-SERVS ELAIS-S1, 5XMM-DR15 or CSC 2.2 (nearest at 52 arcsec); not in Milliquas"
   },
-  "hypothesis": "Superluminous (or other luminous) supernova, or tidal disruption event: about M = -19.3 in the rest-frame near-UV at the host photometric redshift, and still rising. A flare from a previously quiet low-luminosity active nucleus is not excluded.",
+  "hypothesis": "Superluminous (or other luminous) supernova, or tidal disruption event: about M = -19.3 in the rest-frame near-UV at the host photometric redshift (M = -18.6 if z = 0.29), and still rising. A flare from a previously quiet low-luminosity active nucleus is not excluded.",
   "featured": true
  },
  "2026anjs": {
@@ -320,7 +321,7 @@
    "z_err": 0.7,
    "z_type": "photometric",
    "z_source": "Legacy Surveys DR8 (poorly constrained)",
-   "note": "Point-like in Legacy Surveys DR10 (r = 24.56), compact in Euclid Q1; no source within 4 arcsec in 4XMM-DR13, Milliquas or MORX"
+   "note": "Point-like in Legacy Surveys DR10 (r = 24.56), compact in Euclid Q1; not in Milliquas or MORX; no archived XMM-Newton or Chandra pointing covers the position, and eRASS1 has no source within 15 arcsec"
   },
   "hypothesis": "Slowly evolving supernova (Type II/IIn), or superluminous supernova if the host is at a redshift of order 1; a flare of an active nucleus is not excluded.",
   "featured": true
@@ -335,7 +336,7 @@
    "z_err": 0.019,
    "z_type": "photometric",
    "z_source": "Legacy Surveys DR8",
-   "note": "Red galaxy (Legacy Surveys DR10: type DEV, r = 19.52); WISE colour not AGN-like; no source within 4 arcsec in 4XMM-DR13, Milliquas or MORX"
+   "note": "Red galaxy (Legacy Surveys DR10: type DEV, r = 19.52); WISE colour not AGN-like; not in Milliquas or MORX; no archived XMM-Newton or Chandra pointing covers the position, and eRASS1 has no source within 15 arcsec"
   },
   "hypothesis": "Supernova near the nucleus (bluer than a Type Ia at maximum at this redshift) or tidal disruption event; about M_g = -18.7 if associated. Variability of an active nucleus is not excluded."
  },
@@ -481,7 +482,7 @@
    "z_err": 0.098,
    "z_type": "photometric",
    "z_source": "Legacy Surveys DR8",
-   "note": "Galaxy (Legacy Surveys DR10: type SER, r = 20.46); 3.4 kpc projected offset; no X-ray source within 15 arcsec in the XMM-Newton, Chandra and eRASS1 source catalogues; not in Milliquas or MORX"
+   "note": "Galaxy (Legacy Surveys DR10: type SER, r = 20.46); 3.4 kpc projected offset; no X-ray source within 15 arcsec in the XMM-Newton, Chandra and eRASS1 source catalogues; not in Milliquas or MORX; NED lists z = 0.281 for the galaxy at this position (GALEXASC J033057.05-281645.7) and a spectroscopic 0.2812 for WISEA J033056.88-281647.9, 2.8 arcsec from the transient"
   },
   "hypothesis": "Supernova; about M_r = -18.0 at maximum at the host photometric redshift (-17.0 to -18.7)."
  },

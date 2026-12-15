@@ -4,7 +4,7 @@
   "title": "The Idov Mamane Transient Catalog (IMTC): 2026 Astronomical Transient Candidates from Rubin Observatory Data",
   "version": "1.0.1",
   "release_date": "2026-12-15",
-  "generated_utc": "2026-12-15 13:24",
+  "generated_utc": "2026-12-15 20:00",
   "lightcurve_as_of": "2026-12-15",
   "n_objects": 43,
   "license": "CC BY 4.0 (catalogue compilation and notes); see data/README.md for source data credits"
@@ -808,7 +808,7 @@
    "classification": "",
    "redshift": "",
    "redshift_type": "",
-   "kind": "Nuclear transient candidate",
+   "kind": "Probable active-nucleus variability",
    "possibly_nuclear": true,
    "featured": true,
    "ra_deg": 150.454122,
@@ -839,17 +839,17 @@
    "status_source": "TNS search page",
    "classification_credit": null,
    "later_reports": [],
-   "summary": "Blue transient with a flat spectrum, coincident (0.05 arcsec) with the nucleus of a massive galaxy and still brightening 32 days after its first detection (r = 22.92 on Dec 6, 22.59 on Dec 15).",
-   "hypothesis": "Tidal disruption event candidate or flare of an active nucleus; about M = -20.4 at the host photometric redshift.",
+   "summary": "Blue source with a flat spectrum, coincident (0.05 arcsec) with the nucleus of a massive galaxy and still brightening 32 days after its first detection (r = 22.92 on Dec 6, 22.59 on Dec 15). A check made the day after the report showed that the galaxy hosts a known active nucleus: an X-ray source seen in 2015 and 2019, with a DESI spectrum classified as a quasar.",
+   "hypothesis": "Most likely the ordinary variability of the active nucleus of this galaxy, not a new event. The report of Dec 14 proposed a tidal disruption event or a flare of an active nucleus; the X-ray and spectroscopic checks were made on Dec 15. About M = -20.3 at z = 0.800.",
    "host": {
     "name": "COSMOS2020 1700863",
     "sep_arcsec": 0.05,
-    "z": 0.86,
-    "z_decimals": null,
+    "z": 0.8,
+    "z_decimals": 3,
     "z_err": null,
-    "z_type": "photometric",
-    "z_source": "COSMOS2020 (0.82-0.90)",
-    "note": "i = 20.06, log M* = 11.1; AllWISE W1 - W2 = 0.47; outside the Chandra COSMOS footprint"
+    "z_type": "spectroscopic",
+    "z_source": "DESI (EDR: 0.8002; DR1: 0.801)",
+    "note": "i = 20.06, log M* = 11.1, photometric redshift 0.86 (COSMOS2020); AllWISE W1 - W2 = 0.47; X-ray source 5XMM J100148.9+030256 (0.4 arcsec, XMM-Newton, May 2015) = 2CXO J100148.9+030255 (0.2 arcsec, Chandra, March 2019), 1 to 3e44 erg/s; DESI spectral type QSO in DR1 (GALAXY in the EDR)"
    },
    "remarks": "Found in the public Rubin/LSST alert stream (Fink and ALeRCE brokers). 164 detections on 6 nights (Nov 13 to Dec 14). g=23.80 (Nov 13); g=22.9-23.0, u=22.99, r=22.92 (Dec 6-9); u=22.64, r=22.65 (Dec 14). Blue, flat spectrum, still brightening after 31 days. Position stable, coincident (0.05 arcsec) with the nucleus of COSMOS2020 1700863 (i=20.06, photo-z 0.86 [0.82-0.90], log M*=11.1), i.e. M about -20.4. No Rubin alert at this position in the previous season; AllWISE W1-W2=0.47; outside the Chandra COSMOS footprint. Nuclear transient: TDE candidate or AGN flare.",
    "non_detection_remarks": "No measured non-detection: the public alert stream gives no photometry before the first detection. No earlier Rubin alert at this position.",
@@ -1615,7 +1615,7 @@
    "classification_credit": null,
    "later_reports": [],
    "summary": "Blue transient rising steadily for 17 days (g = 23.07 to 21.99) at the centre of a compact star-forming dwarf galaxy, with a nearly constant colour. It now outshines its host in g. The host is not an X-ray source and is not flagged as an active nucleus.",
-   "hypothesis": "Superluminous (or other luminous) supernova, or tidal disruption event: about M = -19.3 in the rest-frame near-UV at the host photometric redshift, and still rising. A flare from a previously quiet low-luminosity active nucleus is not excluded.",
+   "hypothesis": "Superluminous (or other luminous) supernova, or tidal disruption event: about M = -19.3 in the rest-frame near-UV at the host photometric redshift (M = -18.6 if z = 0.29), and still rising. A flare from a previously quiet low-luminosity active nucleus is not excluded.",
    "host": {
     "name": "",
     "sep_arcsec": 0.09,
@@ -1624,7 +1624,7 @@
     "z_err": null,
     "z_type": "photometric",
     "z_source": "Zou et al. 2022 (0.35-0.42)",
-    "note": "Compact blue galaxy (Legacy Surveys DR10: type REX, r = 21.65), stellar mass of about 2e9 Msun, SFR of about 2 Msun/yr; no source within 4 arcsec in XMM-SERVS ELAIS-S1, 4XMM-DR13 or Milliquas"
+    "note": "Compact blue galaxy (Legacy Surveys DR10: type REX, r = 21.65), stellar mass of about 2e9 Msun, SFR of about 2 Msun/yr; an older photometric redshift is 0.29 (Rowan-Robinson et al. 2008); position observed by XMM-Newton (125 ks) and Chandra (40 ks), with no X-ray source within 4 arcsec in XMM-SERVS ELAIS-S1, 5XMM-DR15 or CSC 2.2 (nearest at 52 arcsec); not in Milliquas"
    },
    "remarks": "Found in the public Rubin/LSST alert stream (ALeRCE and Fink brokers), ELAIS-S1 deep field. Slowly rising blue transient at the centre of a compact star-forming dwarf galaxy. 23 detections on 8 nights (2026-11-28 to 12-15), all positive, real/bogus mostly 0.9-0.99, no dipole flag, position stable to 0.08 arcsec. Steady rise for 17 days: g = 23.07 (Nov 29), 22.81 (Dec 1), 22.34 (Dec 7), 21.99 +/- 0.04 (Dec 15); i = 23.15, 23.01, 22.65, 22.12 on the same nights; r = 23.18 (Nov 28), 22.31 (Dec 8). Blue, nearly constant colour (g-i = -0.1 to -0.3). It lies 0.09 arcsec from the centre of a compact blue galaxy (Legacy DR10: type REX, g=22.25, r=21.65, i=21.60, z=21.41, half-light radius 0.34 arcsec) with photo-z 0.40 (0.35-0.42), stellar mass about 2e9 Msun and SFR about 2 Msun/yr, not flagged as AGN (Zou et al. 2022, ELAIS-S1 SED catalogue); no source within 4 arcsec in the XMM-SERVS ELAIS-S1 and 4XMM-DR13 X-ray catalogues, nor in Milliquas. At z = 0.40 the transient has M about -19.3 (rest-frame near-UV) and is still rising; it now outshines its host in g. No Rubin alert at this position before 2026-11-28. ALeRCE stamp classifier: AGN. Candidate superluminous or other luminous supernova, or tidal disruption event; a flare from a previously quiet low-luminosity AGN is not excluded.",
    "non_detection_remarks": "No measured non-detection: the public alert stream gives no photometry before the first detection. No Rubin alert at this position during the visits of 10 nights between 2026-10-30 and 2026-11-15 (g and r 5-sigma depths about 24 to 24.5 from neighbouring alerts; last one on 2026-11-15 04:11 UT in g, depth about 23.9), nor in shallower g and i visits on 2026-11-27 (depth about 22.5).",
@@ -1770,7 +1770,7 @@
     "z_err": 0.7,
     "z_type": "photometric",
     "z_source": "Legacy Surveys DR8 (poorly constrained)",
-    "note": "Point-like in Legacy Surveys DR10 (r = 24.56), compact in Euclid Q1; no source within 4 arcsec in 4XMM-DR13, Milliquas or MORX"
+    "note": "Point-like in Legacy Surveys DR10 (r = 24.56), compact in Euclid Q1; not in Milliquas or MORX; no archived XMM-Newton or Chandra pointing covers the position, and eRASS1 has no source within 15 arcsec"
    },
    "remarks": "Found in the public Rubin/LSST alert stream (ALeRCE and Fink brokers), Euclid Deep Field South. Long-lived blue transient on a very faint compact host. 37 detections on 17 nights from 2026-10-30 to 2026-12-08 in g, r, i, z, all positive, median real/bogus 0.99, no dipole flag, position stable to 0.07 arcsec. Already present in the first Rubin visit of this field (2026-10-30: g = 23.25 +/- 0.11, 23.11 +/- 0.10); it rose to g = 22.73, r = 22.85, i = 22.98 on Nov 5-9 and has stayed on a plateau for 5 weeks: r = 22.77 (Nov 11-15), 22.81 (Nov 30-Dec 1), 22.87 +/- 0.04 (Dec 6-8). Slow cooling: g fades (22.83, then 22.94 on Nov 30-Dec 1) while i and z brighten slightly (i = 22.69 on Nov 30-Dec 1, z = 22.67 on Dec 6-8); g-r from -0.12 to +0.13 in 25 days. No significant variation within a night. Host: point-like source at 0.04 arcsec in Legacy DR10 (g=24.58, r=24.56, i=24.19, z=23.50), also compact in Euclid Q1; the Rubin template fluxes agree, so the transient is about 2 mag brighter than its host in g, r and i. Legacy DR8 photo-z of the host: 1.4 +/- 0.7 (poorly constrained). No source within 4 arcsec in 4XMM-DR13, Milliquas or MORX. ALeRCE stamp classifier: bogus. Slowly evolving supernova candidate (Type II/IIn, or superluminous if the host is at z of order 1); an AGN flare is not excluded.",
    "non_detection_remarks": "No measured non-detection: the object is already detected in the first visit of this field in the public Rubin alert stream (2026-10-30). Legacy Survey DR10 images (2013-2019) and the Rubin template show only the faint host (r = 24.6).",
@@ -1839,7 +1839,7 @@
     "z_err": 0.019,
     "z_type": "photometric",
     "z_source": "Legacy Surveys DR8",
-    "note": "Red galaxy (Legacy Surveys DR10: type DEV, r = 19.52); WISE colour not AGN-like; no source within 4 arcsec in 4XMM-DR13, Milliquas or MORX"
+    "note": "Red galaxy (Legacy Surveys DR10: type DEV, r = 19.52); WISE colour not AGN-like; not in Milliquas or MORX; no archived XMM-Newton or Chandra pointing covers the position, and eRASS1 has no source within 15 arcsec"
    },
    "remarks": "Found in the public Rubin/LSST alert stream (ALeRCE and Fink brokers), ELAIS-S1 deep field. Blue transient rising at the centre of a red early-type galaxy: g = 24.26 +/- 0.13 on 2026-12-07 01:51 UT (S/N 8, real/bogus 0.53), then i = 22.18, 22.14 (+/- 0.10) and g = 22.25 +/- 0.05 on 2026-12-15 (02:01-02:20 UT; S/N 11 to 20, real/bogus 0.66-0.69 in i and 0.94 in g): 2.0 mag brighter in g after 8.0 days, g-i = +0.09 +/- 0.11. No dipole flag, position stable to 0.08 arcsec; point-like excess at the galaxy centre in the g and i difference images. It lies 0.11 arcsec from the centre of a red galaxy (Legacy DR10: type DEV, g=21.20, r=19.52, i=18.95, z=18.62, half-light radius 0.77 arcsec; Legacy DR8 photo-z 0.342 +/- 0.019; WISE W1-W2 colour not AGN-like), i.e. M_g about -18.7 on Dec 15 if associated. No source within 4 arcsec in 4XMM-DR13, Milliquas or MORX. No earlier Rubin alert at this position since October 2025, including the g and i visits of 2026-12-01. ALeRCE stamp classifier: AGN. Only two nights so far. Candidate supernova near the nucleus (bluer than a Type Ia at maximum at this redshift) or tidal disruption event; AGN variability is not excluded.",
    "non_detection_remarks": "No measured non-detection: the public alert stream gives no photometry before the first detection. No Rubin alert at this position in the visits of 2026-12-01 01:10-01:14 UT (g and i, 5-sigma depths about 23.5 from neighbouring alerts) and of 2026-11-29 and 2026-11-30 (g, r, i, z).",
@@ -2598,7 +2598,7 @@
     "z_err": 0.098,
     "z_type": "photometric",
     "z_source": "Legacy Surveys DR8",
-    "note": "Galaxy (Legacy Surveys DR10: type SER, r = 20.46); 3.4 kpc projected offset; no X-ray source within 15 arcsec in the XMM-Newton, Chandra and eRASS1 source catalogues; not in Milliquas or MORX"
+    "note": "Galaxy (Legacy Surveys DR10: type SER, r = 20.46); 3.4 kpc projected offset; no X-ray source within 15 arcsec in the XMM-Newton, Chandra and eRASS1 source catalogues; not in Milliquas or MORX; NED lists z = 0.281 for the galaxy at this position (GALEXASC J033057.05-281645.7) and a spectroscopic 0.2812 for WISEA J033056.88-281647.9, 2.8 arcsec from the transient"
    },
    "remarks": "Found in the public Rubin/LSST alert stream (ALeRCE and Fink brokers), Extended Chandra Deep Field South. Off-centre transient in a galaxy, 0.8 arcsec from its centre. 22 detections on 12 nights (2026-10-30 to 12-15), 10 different CCDs, all positive, real/bogus 0.53 to 0.87, no dipole flag, position stable to 0.08 arcsec (same centroid in r and i). First detected on 2026-10-30 07:11:27 UT at i = 22.76 +/- 0.11, the first night of this season in the alert stream; maximum around Nov 5, then a slow decline (nightly means, AB): i = 22.58 (Nov 5), 22.70 (Nov 11), 23.04 (Nov 27), 23.08 (Nov 29), 23.20 (Dec 7), 23.44 +/- 0.12 (Dec 9); r = 22.50 +/- 0.08 (Nov 5), 22.75 (Nov 9), 22.91 (Nov 14), 23.36 (Nov 30), 23.51 (Dec 6), 23.40 (Dec 8), 23.56 +/- 0.23 (Dec 14); z = 22.85 (Nov 12), 22.97 (Nov 14), 23.13 (Dec 6). It has faded by 0.9 mag in i and about 1 mag in r; the two i visits of Dec 15 disagree (23.20 +/- 0.14 and no detection). Clean point source in the difference images. Host: Legacy DR10 type SER, g=20.80, r=20.46, i=20.23, z=20.28, half-light radius 0.73 arcsec, Legacy DR8 photo-z 0.28 +/- 0.10, i.e. a projected offset of 3.4 kpc and M_r about -18.0 at maximum (-17.0 to -18.7). No Gaia source within 2.5 arcsec, no X-ray source within 15 arcsec in the XMM-Newton, Chandra and eRASS1 source catalogues, not in Milliquas or MORX, no other object within 4 arcsec in the ALeRCE Rubin database. ALeRCE classifiers: SN (0.86), off-nuclear. Supernova candidate.",
    "non_detection_remarks": "No measured non-detection: first detected on the first night on which this field appears in the public Rubin alert stream this season (2026-10-30). Two i-band visits of the area earlier that night (5-sigma depth about 23.1 from neighbouring alerts) gave no alert here; whether they covered the position is not known. No earlier Rubin alert within 4 arcsec (ALeRCE, since January 2026).",

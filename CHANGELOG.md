@@ -3,6 +3,26 @@
 Versions of the catalogue. A new object or a new classification raises the second number; refreshed light
 curves or corrected notes raise the third.
 
+## Unreleased
+
+Same 43 objects and same light curves as version 1.0.1. Corrected notes.
+
+- AT 2026anjb: its host is a known active nucleus. It is the X-ray source 5XMM J100148.9+030256, observed by
+  XMM-Newton in 2015 and again by Chandra in 2019 (2CXO J100148.9+030255), and its DESI spectrum, at z = 0.800,
+  is classified as a quasar in DESI DR1. The object is now described as probable variability of that nucleus,
+  and the redshift of its host is the spectroscopic one. It had been reported on 14 December as a tidal
+  disruption event candidate or a flare of an active nucleus; the report is reproduced unchanged.
+- All 43 positions were searched on 15 December 2026 in 5XMM-DR15, XMMSL3.1, eRASS1 and the Chandra Source
+  Catalog 2.2, with the XMM-Newton and Chandra observation logs (through HEASARC), in NED and in the public
+  DESI spectra. No other object lies on a known X-ray source.
+- AT 2026anjr: the notes give the X-ray coverage of the position (125 ks of XMM-Newton and 40 ks of Chandra,
+  no source) and quote an older photometric redshift of the host, 0.29, beside the adopted 0.40.
+- AT 2026anjt and AT 2026anju: the notes say that no archived XMM-Newton or Chandra pointing covers them.
+- AT 2026ankv: the redshift that NED lists at the position of its host (0.281) is quoted; it agrees with the
+  photometric value used so far.
+- Data & Methods: the check for known active nuclei is described as it is now done, with its limits.
+- AT 2026ankm replaces AT 2026anjb among the objects shown on the home page.
+
 ## 1.0.1 (2026-12-15)
 
 Same 43 objects and same light curves as version 1.0.0.
