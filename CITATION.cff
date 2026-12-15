@@ -10,7 +10,14 @@ authors:
     orcid: "https://orcid.org/0009-0004-8016-6672"
 version: "1.0.1"
 date-released: "2026-12-15"
-doi: "10.5281/zenodo.25233567"
+doi: "10.5281/zenodo.25240258"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25240258"
+    description: "Version 1.0.1"
+  - type: doi
+    value: "10.5281/zenodo.25233567"
+    description: "All versions; resolves to the latest one"
 license: CC-BY-4.0
 url: "https://idovmamane.github.io/"
 repository-code: "https://github.com/idovmamane/idovmamane.github.io"
