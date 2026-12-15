@@ -3,7 +3,7 @@
 Versions of the catalogue. A new object or a new classification raises the second number; refreshed light
 curves or corrected notes raise the third.
 
-## Unreleased
+## 1.0.2 (2026-12-15)
 
 Same 43 objects and same light curves as version 1.0.1. Corrected notes.
 

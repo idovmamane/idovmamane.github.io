@@ -2,7 +2,7 @@
 
 The Idov Mamane Transient Catalog (IMTC): 2026 Astronomical Transient Candidates from Rubin Observatory Data
 
-Version 1.0.1 (2026-12-15) · 43 objects · light curves as of 2026-12-15
+Version 1.0.2 (2026-12-15) · 43 objects · light curves as of 2026-12-15
 
 This file is written by `tools/build_site.py`; the same column descriptions appear on the
 [Data & Methods](https://idovmamane.github.io/methods/#downloads) page.
