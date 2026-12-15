@@ -624,9 +624,13 @@ def build_object(o, prev, nxt):
                'and assume the host redshift quoted on this page.</p></div>')
     later = ""
     if o["later_reports"]:
+        def later_item(r):
+            name = f' ({esc(r["name"])})' if r.get("name") else ""                    # empty when the group kept the Rubin identifier
+            number = f', report No. {esc(r["report_id"])}' if r.get("report_id") else ""
+            return (f'<li><strong>{esc(r["group"])}</strong>{name}{number}, received {esc(r["received_utc"])} UT'
+                    f'<small>{esc(r["note"])}</small></li>')
         later = ('<div class="card panel"><h2 class="sub">Later reports by other groups</h2><ul class="links">'
-                 + "".join(f'<li><strong>{esc(r["group"])}</strong> ({esc(r["name"])}), received {esc(r["received_utc"])} UT<small>{esc(r["note"])}</small></li>' for r in o["later_reports"])
-                 + "</ul></div>")
+                 + "".join(later_item(r) for r in o["later_reports"]) + "</ul></div>")
     report = (f'<div class="card panel"><h2 class="sub">Discovery report as submitted</h2><p class="note">Sent to the TNS on {esc(date_long(o["tns_received_utc"]))} and reproduced unedited. '
               'Later data may have superseded some statements.</p>'
               f'<div class="report"><div><h3>Remarks</h3><p class="quote">{esc(o["remarks"])}</p></div>'

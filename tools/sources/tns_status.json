@@ -31,8 +31,8 @@
    "redshift": "",
    "other_names": [],
    "discovery_bibcode": "2026TNSTR4637....1M",
-   "checked_utc": "2026-12-15 10:00",
-   "source": "TNS public catalogue (daily and hourly CSV files)"
+   "checked_utc": "2026-12-15 12:42",
+   "source": "TNS search page"
   },
   "2026ajpf": {
    "prefix": "SN",
@@ -43,8 +43,8 @@
     "GOTO26mxc",
     "ATLAS26onl"
    ],
-   "checked_utc": "2026-12-15 10:00",
-   "source": "TNS public catalogue (daily and hourly CSV files)",
+   "checked_utc": "2026-12-15 12:42",
+   "source": "TNS search page",
    "classification": {
     "type": "SN Ia",
     "redshift": "0.11",
@@ -62,12 +62,14 @@
     {
      "group": "GOTO",
      "name": "GOTO26mxc",
+     "report_id": "334638",
      "received_utc": "2026-11-29 18:23:23",
      "note": "L = 19.41 on 2026-11-29 (GOTO, with the Kilonova Seekers citizen-science project)"
     },
     {
      "group": "ATLAS",
      "name": "ATLAS26onl",
+     "report_id": "335248",
      "received_utc": "2026-12-03 15:43:29",
      "note": "cyan = 18.68 on 2026-12-02 (ATLAS)"
     }
@@ -80,8 +82,8 @@
    "redshift": "",
    "other_names": [],
    "discovery_bibcode": "2026TNSTR4637....1M",
-   "checked_utc": "2026-12-15 10:00",
-   "source": "TNS public catalogue (daily and hourly CSV files)"
+   "checked_utc": "2026-12-15 12:42",
+   "source": "TNS search page"
   },
   "2026ajpi": {
    "prefix": "AT",
@@ -89,8 +91,8 @@
    "redshift": "",
    "other_names": [],
    "discovery_bibcode": "2026TNSTR4637....1M",
-   "checked_utc": "2026-12-15 10:00",
-   "source": "TNS public catalogue (daily and hourly CSV files)"
+   "checked_utc": "2026-12-15 12:42",
+   "source": "TNS search page"
   },
   "2026ajpj": {
    "prefix": "AT",
@@ -98,8 +100,8 @@
    "redshift": "",
    "other_names": [],
    "discovery_bibcode": "2026TNSTR4637....1M",
-   "checked_utc": "2026-12-15 10:00",
-   "source": "TNS public catalogue (daily and hourly CSV files)"
+   "checked_utc": "2026-12-15 12:42",
+   "source": "TNS search page"
   },
   "2026ajpl": {
    "prefix": "AT",
@@ -107,8 +109,8 @@
    "redshift": "",
    "other_names": [],
    "discovery_bibcode": "2026TNSTR4637....1M",
-   "checked_utc": "2026-12-15 10:00",
-   "source": "TNS public catalogue (daily and hourly CSV files)"
+   "checked_utc": "2026-12-15 12:42",
+   "source": "TNS search page"
   },
   "2026ajpm": {
    "prefix": "AT",
@@ -116,8 +118,8 @@
    "redshift": "",
    "other_names": [],
    "discovery_bibcode": "2026TNSTR4637....1M",
-   "checked_utc": "2026-12-15 10:00",
-   "source": "TNS public catalogue (daily and hourly CSV files)"
+   "checked_utc": "2026-12-15 12:42",
+   "source": "TNS search page"
   },
   "2026ajpn": {
    "prefix": "AT",
@@ -125,8 +127,8 @@
    "redshift": "",
    "other_names": [],
    "discovery_bibcode": "2026TNSTR4637....1M",
-   "checked_utc": "2026-12-15 10:00",
-   "source": "TNS public catalogue (daily and hourly CSV files)"
+   "checked_utc": "2026-12-15 12:42",
+   "source": "TNS search page"
   },
   "2026ajpo": {
    "prefix": "AT",
@@ -134,32 +136,32 @@
    "redshift": "",
    "other_names": [],
    "discovery_bibcode": "2026TNSTR4637....1M",
-   "checked_utc": "2026-12-15 10:00",
-   "source": "TNS public catalogue (daily and hourly CSV files)"
+   "checked_utc": "2026-12-15 12:42",
+   "source": "TNS search page"
   },
   "2026aniz": {
-   "checked_utc": "2026-12-15 10:35",
-   "source": "TNS public object page"
+   "checked_utc": "2026-12-15 12:42",
+   "source": "TNS search page"
   },
   "2026anja": {
-   "checked_utc": "2026-12-15 10:35",
-   "source": "TNS public object page"
+   "checked_utc": "2026-12-15 12:42",
+   "source": "TNS search page"
   },
   "2026anjb": {
-   "checked_utc": "2026-12-15 10:35",
-   "source": "TNS public object page"
+   "checked_utc": "2026-12-15 12:42",
+   "source": "TNS search page"
   },
   "2026anjc": {
-   "checked_utc": "2026-12-15 10:35",
-   "source": "TNS public object page"
+   "checked_utc": "2026-12-15 12:42",
+   "source": "TNS search page"
   },
   "2026anjd": {
-   "checked_utc": "2026-12-15 10:35",
-   "source": "TNS public object page"
+   "checked_utc": "2026-12-15 12:42",
+   "source": "TNS search page"
   },
   "2026anje": {
-   "checked_utc": "2026-12-15 10:35",
-   "source": "TNS public object page"
+   "checked_utc": "2026-12-15 12:42",
+   "source": "TNS search page"
   },
   "2026anjf": {
    "prefix": "AT",
@@ -167,20 +169,29 @@
    "redshift": "",
    "other_names": [],
    "discovery_bibcode": "2026TNSTR5174....1M",
-   "checked_utc": "2026-12-15 10:00",
-   "source": "TNS public catalogue (daily and hourly CSV files)"
+   "checked_utc": "2026-12-15 12:43",
+   "source": "TNS public object page",
+   "later_reports": [
+    {
+     "group": "Lasair",
+     "name": "",
+     "report_id": "337095",
+     "received_utc": "2026-12-15 05:51:00",
+     "note": "i = 22.79 on 2026-12-15 at 03:29 UT (Rubin detection, sender LVRA, reporters H. F. Stevance, K. W. Smith, S. J. Smartt et al.). Filed under the same Rubin identifier, so the object has no other name. The TNS adopted the coordinates of this report, 0.03 arcsec from those given here."
+    }
+   ]
   },
   "2026anjh": {
-   "checked_utc": "2026-12-15 10:35",
-   "source": "TNS public object page"
+   "checked_utc": "2026-12-15 12:42",
+   "source": "TNS search page"
   },
   "2026anji": {
-   "checked_utc": "2026-12-15 10:35",
-   "source": "TNS public object page"
+   "checked_utc": "2026-12-15 12:42",
+   "source": "TNS search page"
   },
   "2026anjj": {
-   "checked_utc": "2026-12-15 10:36",
-   "source": "TNS public object page"
+   "checked_utc": "2026-12-15 12:42",
+   "source": "TNS search page"
   },
   "2026anjn": {
    "prefix": "AT",
@@ -188,8 +199,8 @@
    "redshift": "",
    "other_names": [],
    "discovery_bibcode": "",
-   "checked_utc": "2026-12-15 10:00",
-   "source": "TNS public catalogue (daily and hourly CSV files)"
+   "checked_utc": "2026-12-15 12:42",
+   "source": "TNS search page"
   },
   "2026anjo": {
    "prefix": "AT",
@@ -197,8 +208,8 @@
    "redshift": "",
    "other_names": [],
    "discovery_bibcode": "",
-   "checked_utc": "2026-12-15 10:00",
-   "source": "TNS public catalogue (daily and hourly CSV files)"
+   "checked_utc": "2026-12-15 12:42",
+   "source": "TNS search page"
   },
   "2026anjq": {
    "prefix": "AT",
@@ -206,12 +217,21 @@
    "redshift": "",
    "other_names": [],
    "discovery_bibcode": "",
-   "checked_utc": "2026-12-15 10:00",
-   "source": "TNS public catalogue (daily and hourly CSV files)"
+   "checked_utc": "2026-12-15 12:43",
+   "source": "TNS public object page",
+   "later_reports": [
+    {
+     "group": "Lasair",
+     "name": "",
+     "report_id": "337087",
+     "received_utc": "2026-12-15 05:43:27",
+     "note": "g = 19.99 on 2026-12-15 at 02:21 UT (Rubin detection, sender LVRA, reporters H. F. Stevance, K. W. Smith, S. J. Smartt et al.). Filed under the same Rubin identifier, so the object has no other name. The TNS adopted the coordinates of this report, 0.02 arcsec from those given here."
+    }
+   ]
   },
   "2026anjr": {
-   "checked_utc": "2026-12-15 10:36",
-   "source": "TNS public object page"
+   "checked_utc": "2026-12-15 12:42",
+   "source": "TNS search page"
   },
   "2026anjs": {
    "prefix": "AT",
@@ -219,8 +239,17 @@
    "redshift": "",
    "other_names": [],
    "discovery_bibcode": "",
-   "checked_utc": "2026-12-15 10:00",
-   "source": "TNS public catalogue (daily and hourly CSV files)"
+   "checked_utc": "2026-12-15 12:43",
+   "source": "TNS public object page",
+   "later_reports": [
+    {
+     "group": "Lasair",
+     "name": "",
+     "report_id": "337088",
+     "received_utc": "2026-12-15 05:44:27",
+     "note": "g = 21.49 on 2026-12-15 at 02:21 UT (Rubin detection, sender LVRA, reporters H. F. Stevance, K. W. Smith, S. J. Smartt et al.). Filed under the same Rubin identifier, so the object has no other name. The TNS adopted the coordinates of this report, 0.01 arcsec from those given here."
+    }
+   ]
   },
   "2026anjt": {
    "prefix": "AT",
@@ -228,8 +257,8 @@
    "redshift": "",
    "other_names": [],
    "discovery_bibcode": "",
-   "checked_utc": "2026-12-15 10:00",
-   "source": "TNS public catalogue (daily and hourly CSV files)"
+   "checked_utc": "2026-12-15 12:42",
+   "source": "TNS search page"
   },
   "2026anju": {
    "prefix": "AT",
@@ -237,8 +266,8 @@
    "redshift": "",
    "other_names": [],
    "discovery_bibcode": "",
-   "checked_utc": "2026-12-15 10:00",
-   "source": "TNS public catalogue (daily and hourly CSV files)"
+   "checked_utc": "2026-12-15 12:42",
+   "source": "TNS search page"
   },
   "2026anjv": {
    "prefix": "AT",
@@ -246,12 +275,12 @@
    "redshift": "",
    "other_names": [],
    "discovery_bibcode": "",
-   "checked_utc": "2026-12-15 10:00",
-   "source": "TNS public catalogue (daily and hourly CSV files)"
+   "checked_utc": "2026-12-15 12:42",
+   "source": "TNS search page"
   },
   "2026ankm": {
-   "checked_utc": "2026-12-15 10:00",
-   "source": "TNS public catalogue (daily and hourly CSV files)",
+   "checked_utc": "2026-12-15 12:42",
+   "source": "TNS search page",
    "prefix": "AT",
    "type": "",
    "redshift": "",
@@ -259,8 +288,8 @@
    "discovery_bibcode": ""
   },
   "2026ankn": {
-   "checked_utc": "2026-12-15 10:00",
-   "source": "TNS public catalogue (daily and hourly CSV files)",
+   "checked_utc": "2026-12-15 12:42",
+   "source": "TNS search page",
    "prefix": "AT",
    "type": "",
    "redshift": "",
@@ -268,8 +297,8 @@
    "discovery_bibcode": ""
   },
   "2026anko": {
-   "checked_utc": "2026-12-15 10:00",
-   "source": "TNS public catalogue (daily and hourly CSV files)",
+   "checked_utc": "2026-12-15 12:42",
+   "source": "TNS search page",
    "prefix": "AT",
    "type": "",
    "redshift": "",
@@ -277,8 +306,8 @@
    "discovery_bibcode": ""
   },
   "2026ankp": {
-   "checked_utc": "2026-12-15 10:00",
-   "source": "TNS public catalogue (daily and hourly CSV files)",
+   "checked_utc": "2026-12-15 12:42",
+   "source": "TNS search page",
    "prefix": "AT",
    "type": "",
    "redshift": "",
@@ -286,8 +315,8 @@
    "discovery_bibcode": ""
   },
   "2026ankq": {
-   "checked_utc": "2026-12-15 10:00",
-   "source": "TNS public catalogue (daily and hourly CSV files)",
+   "checked_utc": "2026-12-15 12:42",
+   "source": "TNS search page",
    "prefix": "AT",
    "type": "",
    "redshift": "",
@@ -295,8 +324,8 @@
    "discovery_bibcode": ""
   },
   "2026ankr": {
-   "checked_utc": "2026-12-15 10:00",
-   "source": "TNS public catalogue (daily and hourly CSV files)",
+   "checked_utc": "2026-12-15 12:42",
+   "source": "TNS search page",
    "prefix": "AT",
    "type": "",
    "redshift": "",
@@ -304,8 +333,8 @@
    "discovery_bibcode": ""
   },
   "2026anks": {
-   "checked_utc": "2026-12-15 10:00",
-   "source": "TNS public catalogue (daily and hourly CSV files)",
+   "checked_utc": "2026-12-15 12:42",
+   "source": "TNS search page",
    "prefix": "AT",
    "type": "",
    "redshift": "",
@@ -313,8 +342,8 @@
    "discovery_bibcode": ""
   },
   "2026ankt": {
-   "checked_utc": "2026-12-15 10:00",
-   "source": "TNS public catalogue (daily and hourly CSV files)",
+   "checked_utc": "2026-12-15 12:42",
+   "source": "TNS search page",
    "prefix": "AT",
    "type": "",
    "redshift": "",
@@ -322,8 +351,8 @@
    "discovery_bibcode": ""
   },
   "2026anku": {
-   "checked_utc": "2026-12-15 10:00",
-   "source": "TNS public catalogue (daily and hourly CSV files)",
+   "checked_utc": "2026-12-15 12:42",
+   "source": "TNS search page",
    "prefix": "AT",
    "type": "",
    "redshift": "",
@@ -331,8 +360,8 @@
    "discovery_bibcode": ""
   },
   "2026ankv": {
-   "checked_utc": "2026-12-15 10:00",
-   "source": "TNS public catalogue (daily and hourly CSV files)",
+   "checked_utc": "2026-12-15 12:42",
+   "source": "TNS search page",
    "prefix": "AT",
    "type": "",
    "redshift": "",
@@ -340,8 +369,8 @@
    "discovery_bibcode": ""
   },
   "2026ankw": {
-   "checked_utc": "2026-12-15 10:00",
-   "source": "TNS public catalogue (daily and hourly CSV files)",
+   "checked_utc": "2026-12-15 12:42",
+   "source": "TNS search page",
    "prefix": "AT",
    "type": "",
    "redshift": "",
@@ -349,8 +378,8 @@
    "discovery_bibcode": ""
   },
   "2026ankx": {
-   "checked_utc": "2026-12-15 10:00",
-   "source": "TNS public catalogue (daily and hourly CSV files)",
+   "checked_utc": "2026-12-15 12:42",
+   "source": "TNS search page",
    "prefix": "AT",
    "type": "",
    "redshift": "",
@@ -358,8 +387,8 @@
    "discovery_bibcode": ""
   },
   "2026anky": {
-   "checked_utc": "2026-12-15 10:00",
-   "source": "TNS public catalogue (daily and hourly CSV files)",
+   "checked_utc": "2026-12-15 12:42",
+   "source": "TNS search page",
    "prefix": "AT",
    "type": "",
    "redshift": "",
@@ -367,8 +396,8 @@
    "discovery_bibcode": ""
   },
   "2026anlc": {
-   "checked_utc": "2026-12-15 10:00",
-   "source": "TNS public catalogue (daily and hourly CSV files)",
+   "checked_utc": "2026-12-15 12:42",
+   "source": "TNS search page",
    "prefix": "AT",
    "type": "",
    "redshift": "",
@@ -376,8 +405,8 @@
    "discovery_bibcode": ""
   },
   "2026anld": {
-   "checked_utc": "2026-12-15 10:00",
-   "source": "TNS public catalogue (daily and hourly CSV files)",
+   "checked_utc": "2026-12-15 12:42",
+   "source": "TNS search page",
    "prefix": "AT",
    "type": "",
    "redshift": "",
@@ -385,8 +414,8 @@
    "discovery_bibcode": ""
   },
   "2026anle": {
-   "checked_utc": "2026-12-15 10:00",
-   "source": "TNS public catalogue (daily and hourly CSV files)",
+   "checked_utc": "2026-12-15 12:42",
+   "source": "TNS search page",
    "prefix": "AT",
    "type": "",
    "redshift": "",
