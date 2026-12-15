@@ -1,6 +1,6 @@
 {
  "_comment": "Version of the catalogue. Change it here when cutting a release; build_catalog.py and build_site.py copy it into the data files, the pages, CITATION.cff and .zenodo.json. version_dois: the DOI that Zenodo gives to each archived version, added after the release.",
- "version": "1.0.0",
+ "version": "1.0.1",
  "date": "2026-12-15",
  "title": "The Idov Mamane Transient Catalog (IMTC): 2026 Astronomical Transient Candidates from Rubin Observatory Data",
  "version_dois": {
