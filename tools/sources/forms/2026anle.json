@@ -1,0 +1,27 @@
+{
+ "tns_name": "2026anle",
+ "dia_object_id": "171343546779436325",
+ "fields": {
+  "ra[value]": "148.926543",
+  "decl[value]": "3.503057",
+  "reporter": "Idov Mamane",
+  "discovery_datetime": "2026-12-15 06:54:58",
+  "internal_name": "LSST-AP-DO-171343546779436325",
+  "remarks": "Found in the public Rubin/LSST alert stream (ALeRCE and Fink brokers), COSMOS deep field. New source 0.7 arcsec from the core of a bright galaxy, found on its first night. 7 detections on 2026-12-15 between 06:55 and 07:05 UT (6 in r on 3 CCDs, 1 in i on a fourth), S/N 6.5-11.5, all positive, no dipole or pixel flag, real/bogus 0.51-0.69. Mean of the six r visits: r = 23.22 +/- 0.05; i = 23.11 +/- 0.17. It adds about 20 per cent (16 to 28) to the template flux at its position. In each of the six r images the residual lies 0.6 to 1.0 arcsec (median 0.70) from the galaxy core measured on the Rubin template stamp, always on the same side, with no significant negative lobe: not a registration dipole, and not at the nucleus. Host: Legacy DR10 type REX, g=21.53, r=20.43, i=20.03, z=19.69, half-light radius 0.51 arcsec, Legacy DR8 photo-z 0.43 +/- 0.08, i.e. a projected offset of 4 kpc and M_r about -18.3 (-17.8 to -18.6). No alert at this position in 44 r-band visits on four earlier nights (Dec 6 to 14). Only 10 min of data: motion below about 5 arcsec/h; no known solar-system body within 1.8 arcmin (JPL). No X-ray source within 15 arcsec in the XMM-Newton, Chandra and eRASS1 source catalogues, not in Milliquas or MORX. Two isolated single-epoch alerts within 4 arcsec in January and February 2026, both classified bogus. ALeRCE stamp classifier: AGN (0.66). Supernova candidate, as bright as a Type Ia about a week before maximum at the host photo-z; needs a second night.",
+  "non_detection[archival_remarks]": "No measured non-detection: the public alert stream gives no photometry before the first detection. No Rubin alert at this position in the r-band visits of the area on 2026-12-14 (2 visits, 5-sigma depth about 23.5 from neighbouring alerts), 2026-12-08 (7 visits, about 23.8), 2026-12-07 (16 visits, about 23.5) and 2026-12-06 (19 visits, about 23.5); these depths hold for isolated sources and are shallower on the galaxy.",
+  "photometry[photometry_group][0][obsdate]": "2026-12-15 06:54:58",
+  "photometry[photometry_group][0][flux]": "23.33",
+  "photometry[photometry_group][0][flux_error]": "0.13",
+  "photometry[photometry_group][0][exptime]": "30",
+  "photometry[photometry_group][0][observer]": "Robot"
+ },
+ "selects": {
+  "reporting_groupid": "None",
+  "data_source_groupid": "Rubin",
+  "at_type": "PSN - Possible SN",
+  "non_detection[archiveid]": "Other",
+  "photometry[photometry_group][0][flux_units]": "ABMag",
+  "photometry[photometry_group][0][filter_value]": "r-LSST",
+  "photometry[photometry_group][0][instrument_value]": "Rubin - LSSTCam"
+ }
+}

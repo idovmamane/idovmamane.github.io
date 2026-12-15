@@ -1,0 +1,27 @@
+{
+ "tns_name": "2026ankw",
+ "dia_object_id": "171185213552459833",
+ "fields": {
+  "ra[value]": "52.638085",
+  "decl[value]": "-27.386370",
+  "reporter": "Idov Mamane",
+  "discovery_datetime": "2026-11-09 05:46:20",
+  "internal_name": "LSST-AP-DO-171185213552459833",
+  "remarks": "Found in the public Rubin/LSST alert stream (ALeRCE and Fink brokers), Extended Chandra Deep Field South. Fading transient 0.42 arcsec from the centre of a galaxy. 25 detections on 10 nights (2026-11-09 to 12-09), 16 CCDs, all positive, real/bogus 0.52 to 0.95, no dipole flag, position stable to 0.07 arcsec (same centroid in r, i and z). First detected on 2026-11-09 at i = 22.75 +/- 0.09 (05:46:20 UT) and r = 22.83 +/- 0.08 (07:48:13 UT), probably the first night this area was observed this season. Nightly means (AB): r = 22.83 (Nov 9), 22.95 (Nov 12), 23.04 (Nov 14), 23.03 (Nov 30), 23.55 +/- 0.06 (Dec 6), 23.52 (Dec 8); i = 22.75 (Nov 9), 22.87 (Nov 11), 22.87 (Nov 13), 23.31 (Nov 29), 23.28 (Dec 7), 23.18 +/- 0.09 (Dec 9); z = 22.86 (Nov 12), 23.06 (Dec 6), 22.86 (Dec 8). Nearly constant for the first week, then a decline of 0.7 mag in r in four weeks, with r-i going from +0.1 to +0.3. Clean point source in the difference images. Host: Legacy DR10 type SER, g=21.92, r=21.19, i=20.93, z=20.73, half-light radius 1.0 arcsec, Legacy DR8 photo-z 0.31 +/- 0.09, i.e. a projected offset of 1.9 kpc and M_r about -17.9 when first seen (-17.2 to -18.5). No Gaia source within 2.5 arcsec, no X-ray source within 15 arcsec in the XMM-Newton, Chandra and eRASS1 source catalogues, not in Milliquas or MORX, no other object within 4 arcsec in the ALeRCE Rubin database. ALeRCE stamp classifier: SN (0.60). Supernova candidate, probably discovered after maximum.",
+  "non_detection[archival_remarks]": "No measured non-detection: the public alert stream gives no photometry before the first detection. No source within 2.5 arcmin has an alert before 2026-11-09 this season, so the area was probably not observed earlier. No object within 4 arcsec among the earlier Rubin alerts held by ALeRCE (since January 2026).",
+  "photometry[photometry_group][0][obsdate]": "2026-11-09 05:46:20",
+  "photometry[photometry_group][0][flux]": "22.75",
+  "photometry[photometry_group][0][flux_error]": "0.09",
+  "photometry[photometry_group][0][exptime]": "30",
+  "photometry[photometry_group][0][observer]": "Robot"
+ },
+ "selects": {
+  "reporting_groupid": "None",
+  "data_source_groupid": "Rubin",
+  "at_type": "PSN - Possible SN",
+  "non_detection[archiveid]": "Other",
+  "photometry[photometry_group][0][flux_units]": "ABMag",
+  "photometry[photometry_group][0][filter_value]": "i-LSST",
+  "photometry[photometry_group][0][instrument_value]": "Rubin - LSSTCam"
+ }
+}

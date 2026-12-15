@@ -1,0 +1,27 @@
+{
+ "tns_name": "2026anjj",
+ "dia_object_id": "171167620944363574",
+ "fields": {
+  "ra[value]": "51.232095",
+  "decl[value]": "-27.297867",
+  "reporter": "Idov Mamane",
+  "discovery_datetime": "2026-11-05 06:01:31",
+  "internal_name": "LSST-AP-DO-171167620944363574",
+  "remarks": "Found in the public Rubin/LSST alert stream (Fink and ALeRCE brokers). 7 detections on 7 nights between Nov 5 and Dec 6: i=21.92 (Nov 5), peak i=21.30 (Nov 15), z=22.43 (Dec 6). Position stable to 0.05 arcsec, 0.19 arcsec from a Euclid Q1 galaxy (photo-z 0.38), i.e. M about -19.9 at peak.",
+  "non_detection[archival_remarks]": "No measured non-detection: the public alert stream gives no photometry before the first detection. No earlier Rubin alert at this position.",
+  "photometry[photometry_group][0][obsdate]": "2026-11-05 06:01:31",
+  "photometry[photometry_group][0][flux]": "21.92",
+  "photometry[photometry_group][0][flux_error]": "0.07",
+  "photometry[photometry_group][0][exptime]": "30",
+  "photometry[photometry_group][0][observer]": "Robot"
+ },
+ "selects": {
+  "reporting_groupid": "None",
+  "data_source_groupid": "Rubin",
+  "at_type": "PSN - Possible SN",
+  "non_detection[archiveid]": "Other",
+  "photometry[photometry_group][0][flux_units]": "ABMag",
+  "photometry[photometry_group][0][filter_value]": "i-LSST",
+  "photometry[photometry_group][0][instrument_value]": "Rubin - LSSTCam"
+ }
+}

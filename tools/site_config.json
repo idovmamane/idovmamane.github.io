@@ -1,0 +1,26 @@
+{
+ "_comment": "Settings of the site generator (tools/build_site.py). Empty values are simply left out of the pages. custom_domain: a domain such as example.org; when set it replaces base_url and a CNAME file is written.",
+ "site_name": "IMTC",
+ "site_title": "Idov Mamane Transient Catalog",
+ "author": "Idov Mamane",
+ "author_citation": "Mamane, I.",
+ "author_status": "Independent researcher",
+ "base_url": "https://idovmamane.github.io",
+ "custom_domain": "",
+ "repo_url": "https://github.com/idovmamane/idovmamane.github.io",
+ "github_profile": "https://github.com/idovmamane",
+ "orcid": "",
+ "contact_email": "",
+ "zenodo_doi": "",
+ "home_featured": [
+  "2026ajpf",
+  "2026anjr",
+  "2026anjb",
+  "2026aniz",
+  "2026anjq",
+  "2026anjn"
+ ],
+ "aladin_script": "https://aladin.cds.unistra.fr/AladinLite/api/v3/latest/aladin.js",
+ "aladin_survey": "CDS/P/DESI-Legacy-Surveys/DR10/color",
+ "aladin_survey_wide": "P/DSS2/color"
+}

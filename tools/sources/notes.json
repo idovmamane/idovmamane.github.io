@@ -1,0 +1,560 @@
+{
+ "_comment": "Curated, human-readable notes for each object. Every statement comes from the remarks submitted to the TNS or from the photometry in data/. 'hypothesis' is an unverified interpretation and is always displayed as such.",
+ "2026ajpe": {
+  "kind": "Supernova candidate",
+  "summary": "Rising transient in the Euclid Deep Field South, brightening from r = 23.1 to r = 22.1 in nine days at the time of the report, 1.6 arcsec from a small galaxy. Brightest in i on Nov 27 (i = 21.88); it has faded since, to i = 22.85 and g = 24.16 on Dec 15.",
+  "host": {
+   "name": "WISEA J041922.75-470506.7",
+   "sep_arcsec": 1.6,
+   "z": 0.4,
+   "z_type": "photometric",
+   "z_source": "Legacy Surveys DR10",
+   "note": "r = 22.0"
+  },
+  "hypothesis": ""
+ },
+ "2026ajpf": {
+  "kind": "Type Ia supernova",
+  "summary": "First detected at g = 24.04, about 18 days before maximum light, and reported three days later while it was brightening by 1.3 mag in two days in r. Classified as a Type Ia supernova at z = 0.11 by the GeminiClass team from a Gemini-South/GMOS-S spectrum. Later detected independently by GOTO and ATLAS.",
+  "host": {
+   "name": "",
+   "sep_arcsec": 0.3,
+   "z": 0.11,
+   "z_type": "spectroscopic",
+   "z_source": "SN spectrum (GeminiClass, TNS Classification Report 2026-4948)",
+   "note": "Faint anonymous galaxy, Legacy Surveys DR10 r = 23.1, i.e. M_r of about -15.3 at z = 0.11: a dwarf host. Its photometric redshift (0.52 +/- 0.12), quoted in the discovery report, was wrong."
+  },
+  "hypothesis": "",
+  "featured": true
+ },
+ "2026ajph": {
+  "kind": "Supernova candidate",
+  "summary": "Transient in the ELAIS-S1 deep field, rising from g = 23.2 to g = 22.4 in two days at the time of the report, on a very faint source.",
+  "host": {
+   "name": "",
+   "sep_arcsec": 0.37,
+   "z": null,
+   "note": "Faint Legacy Surveys DR10 source (type REX, g = 24.3, r = 24.1), no redshift; the transient is about 2 mag brighter."
+  },
+  "hypothesis": ""
+ },
+ "2026ajpi": {
+  "kind": "Supernova candidate",
+  "summary": "Transient detected 23 times over two nights in a field observed many times per night (nightly means i = 22.57 and 22.46), 1.4 arcsec from an anonymous galaxy.",
+  "host": {
+   "name": "",
+   "sep_arcsec": 1.4,
+   "z": 0.3,
+   "z_decimals": 2,
+   "z_err": 0.1,
+   "z_type": "photometric",
+   "z_source": "Legacy Surveys DR10",
+   "note": "r = 21.17"
+  },
+  "hypothesis": ""
+ },
+ "2026ajpj": {
+  "kind": "Supernova candidate",
+  "summary": "Faint transient seen once in each of r, i and z over two nights (r = 22.61, i = 22.55, z = 22.51), 1.4 arcsec from a galaxy; a second galaxy lies 2.2 arcsec away.",
+  "host": {
+   "name": "SDSS J232233.97-063536.2",
+   "sep_arcsec": 1.4,
+   "z": 0.29,
+   "z_err": 0.08,
+   "z_type": "photometric",
+   "z_source": "Legacy Surveys DR10",
+   "note": "r = 20.98; a second galaxy (r = 21.3, photo-z 0.51) lies 2.2 arcsec away."
+  },
+  "hypothesis": ""
+ },
+ "2026ajpl": {
+  "kind": "Supernova candidate",
+  "summary": "Slowly declining transient (r = 21.06 on Nov 7, 21.18 on Nov 11), 0.9 arcsec from the centre of a galaxy.",
+  "host": {
+   "name": "SDSS J233717.33-063155.5",
+   "sep_arcsec": 0.92,
+   "z": 0.12,
+   "z_err": 0.06,
+   "z_type": "photometric",
+   "z_source": "Legacy Surveys DR10",
+   "note": "r = 20.82"
+  },
+  "hypothesis": ""
+ },
+ "2026ajpm": {
+  "kind": "Supernova candidate",
+  "summary": "Transient seen on three nights (z = 20.73 on Oct 31, g = 21.08 and 21.11 on Nov 8-9), 1.3 arcsec from a galaxy; the Rubin template shows only the galaxy.",
+  "host": {
+   "name": "",
+   "sep_arcsec": 1.26,
+   "z": 0.52,
+   "z_err": 0.14,
+   "z_type": "photometric",
+   "z_source": "Legacy Surveys DR10",
+   "note": "r = 21.19"
+  },
+  "hypothesis": ""
+ },
+ "2026ajpn": {
+  "kind": "Hostless transient candidate",
+  "summary": "Fading and reddening transient with no catalogued host: r = 21.06 on Oct 30, r = 21.86 on Nov 11. First seen on the night Rubin alerts resumed in this area, so its age is unknown.",
+  "host": {
+   "name": "",
+   "sep_arcsec": null,
+   "z": null,
+   "note": "No Legacy Surveys DR10 source within 12 arcsec (5-sigma depth r of about 24.9); the galaxy LEDA 1117074 (photo-z 0.12-0.13) lies 17 arcsec away."
+  },
+  "hypothesis": "Hostless extragalactic transient; a Galactic dwarf nova is not excluded."
+ },
+ "2026ajpo": {
+  "kind": "Nuclear transient candidate",
+  "summary": "Red, roughly flat source detected eight times over three nights, 0.6 arcsec from the centre of a compact galaxy. Photometry on the galaxy core is uncertain at the 0.3 mag level; this is the least secure object of the catalogue.",
+  "host": {
+   "name": "WISEA J235326.78-011517.0",
+   "sep_arcsec": 0.57,
+   "z": 0.19,
+   "z_type": "photometric",
+   "z_source": "Legacy Surveys DR10 (0.18-0.20)",
+   "note": "Compact galaxy, r = 19.8"
+  },
+  "hypothesis": "Possibly nuclear transient; variability of an active nucleus cannot be excluded."
+ },
+ "2026aniz": {
+  "kind": "Supernova candidate",
+  "summary": "Blue, cooling transient in a dwarf galaxy of the COSMOS field, followed in five bands from Dec 6 to Dec 15: u - r went from -0.14 to +0.36 in eight days while r and i stayed nearly flat. By Dec 15 it had faded to r = 22.12 and g = 22.18, 0.2 and 0.4 mag fainter than on the first night, while i was unchanged at 22.00.",
+  "host": {
+   "name": "COSMOS2020 1341159",
+   "sep_arcsec": 0.21,
+   "z": 0.203,
+   "z_type": "photometric",
+   "z_source": "COSMOS2020 (0.19-0.21)",
+   "note": "Dwarf galaxy, log M* = 8.1, resolved in HST/ACS"
+  },
+  "hypothesis": "Young supernova in a dwarf galaxy; about M = -18.0 at first detection if at the host photometric redshift.",
+  "featured": true
+ },
+ "2026anja": {
+  "kind": "Luminous transient candidate",
+  "summary": "Red, long-lived and slowly evolving transient (more than 31 days, i of about 22.8), 2.3 mag brighter than its very faint host; undetected in u.",
+  "host": {
+   "name": "COSMOS2020 1583759",
+   "sep_arcsec": 0.16,
+   "z": 1.08,
+   "z_type": "photometric",
+   "z_source": "COSMOS2020 (0.99-1.22)",
+   "note": "i = 25.1, log M* = 8.3; no Chandra COSMOS-Legacy or AllWISE source"
+  },
+  "hypothesis": "Superluminous supernova candidate: about M = -20.8 if the host photometric redshift (1.08) is right.",
+  "featured": true
+ },
+ "2026anjb": {
+  "kind": "Nuclear transient candidate",
+  "summary": "Blue transient with a flat spectrum, coincident (0.05 arcsec) with the nucleus of a massive galaxy and still brightening 32 days after its first detection (r = 22.92 on Dec 6, 22.59 on Dec 15).",
+  "host": {
+   "name": "COSMOS2020 1700863",
+   "sep_arcsec": 0.05,
+   "z": 0.86,
+   "z_type": "photometric",
+   "z_source": "COSMOS2020 (0.82-0.90)",
+   "note": "i = 20.06, log M* = 11.1; AllWISE W1 - W2 = 0.47; outside the Chandra COSMOS footprint"
+  },
+  "hypothesis": "Tidal disruption event candidate or flare of an active nucleus; about M = -20.4 at the host photometric redshift.",
+  "featured": true
+ },
+ "2026anjc": {
+  "kind": "Supernova candidate",
+  "summary": "Red transient that rose by 0.9 mag in eight days (r = 23.35 on Dec 6, 22.43 on Dec 14) and was at the same level the next night (r = 22.43, g = 23.27 on Dec 15), undetected in u, on a faint galaxy seen in the Rubin template.",
+  "host": {
+   "name": "",
+   "sep_arcsec": null,
+   "z": null,
+   "note": "Faint galaxy in the Rubin template (r = 23.3, i = 23.1 at the position)"
+  },
+  "hypothesis": ""
+ },
+ "2026anjd": {
+  "kind": "Hostless transient candidate",
+  "summary": "Red transient (g - r of about 1.3, r - i of about 0.5), fading slowly (r = 23.76 on Dec 6, 24.08 on Dec 15), with no host in the Rubin template.",
+  "host": {
+   "name": "",
+   "sep_arcsec": null,
+   "z": null,
+   "note": "No source in the Rubin template (fainter than r = 27)"
+  },
+  "hypothesis": "Apparently hostless supernova candidate."
+ },
+ "2026anje": {
+  "kind": "Supernova candidate",
+  "summary": "Blue at peak (g - i = -0.1), then fading fast in g while reddening: 1.0 mag in ten days and 1.4 mag in sixteen (g = 23.62, g - i = +0.9 on Dec 15). About 30 times brighter than the template flux at its position.",
+  "host": {
+   "name": "",
+   "sep_arcsec": 0.05,
+   "z": null,
+   "note": "Faint Euclid Q1 source (VIS = 24.75), photometric redshift unconstrained"
+  },
+  "hypothesis": ""
+ },
+ "2026anjf": {
+  "kind": "Hostless transient candidate",
+  "summary": "Faint, slowly evolving transient with no host in the Rubin template nor in Euclid Q1: it brightened from i = 23.8 to 22.9 in eight days and has stayed near that level since (r = 23.5 on Dec 14, i = 22.79 on Dec 15).",
+  "host": {
+   "name": "",
+   "sep_arcsec": null,
+   "z": null,
+   "note": "No source in the Rubin template (fainter than r = 26.5); no Euclid Q1 source within 2.5 arcsec"
+  },
+  "hypothesis": "Apparently hostless supernova candidate."
+ },
+ "2026anjh": {
+  "kind": "Supernova candidate",
+  "summary": "Supernova-like light curve followed on 14 nights: a rise of 1.2 mag in eight days to g = 21.85 (Nov 7), then a slow decline with reddening. Reported six weeks after its first detection.",
+  "host": {
+   "name": "",
+   "sep_arcsec": null,
+   "z": null,
+   "note": "Faint galaxy in the Rubin template (r = 22.5)"
+  },
+  "hypothesis": ""
+ },
+ "2026anji": {
+  "kind": "Supernova candidate",
+  "summary": "Transient brightening by about 1 mag in i over twelve days, then flat for more than a week (r = 22.0 on Dec 6 and 14, i = 22.03 on Dec 15), coincident with a galaxy.",
+  "host": {
+   "name": "",
+   "sep_arcsec": 0.05,
+   "z": 0.52,
+   "z_type": "photometric",
+   "z_source": "Euclid Q1",
+   "note": "Euclid Q1 galaxy"
+  },
+  "hypothesis": ""
+ },
+ "2026anjj": {
+  "kind": "Supernova candidate",
+  "summary": "Transient that peaked at i = 21.30 on Nov 15, ten days after its first detection, and has faded by 1.3 mag in the month since (i = 22.59 on Dec 15).",
+  "host": {
+   "name": "",
+   "sep_arcsec": 0.19,
+   "z": 0.38,
+   "z_type": "photometric",
+   "z_source": "Euclid Q1",
+   "note": "Euclid Q1 galaxy"
+  },
+  "hypothesis": "About M = -19.9 at peak if at the host photometric redshift."
+ },
+ "2026anjn": {
+  "kind": "Young blue transient candidate",
+  "summary": "Very blue source (u - r = -0.50 +/- 0.11) first detected on Dec 14, six times in 14 minutes on five different CCDs, at the edge of a faint galaxy. It was not seen when the same area was observed on Dec 6-9. Reported 18 hours after its first detection. Seen again on Dec 15 in g, r, i and z (g = 23.03 +/- 0.04, r = 23.12 +/- 0.04, i = 23.30 +/- 0.04): still blue, and 0.16 +/- 0.11 mag brighter in r than the night before.",
+  "host": {
+   "name": "",
+   "sep_arcsec": 0.87,
+   "z": null,
+   "note": "Faint extended galaxy (Legacy Surveys DR10: type EXP, r = 23.27, half-light radius 0.56 arcsec)"
+  },
+  "hypothesis": "Hot, young extragalactic transient (infant supernova or fast blue transient). A flare from an undetected faint star, possible after the first night, no longer fits: the source was as bright, or brighter, 22 hours later.",
+  "featured": true
+ },
+ "2026anjo": {
+  "kind": "Young blue transient candidate",
+  "summary": "Very blue source (u - r = -0.38 +/- 0.12) first detected on Dec 14, five times in 11 minutes on four different CCDs, in the outskirts of a disc galaxy. It was not seen when the same area was observed on Dec 6-9. Reported 18 hours after its first detection. Seen again on Dec 15 in g, r, i and z, as bright in r as the night before (23.27 +/- 0.02, against 23.37 +/- 0.10) and still blue (g = 23.07 +/- 0.03, i = 23.48 +/- 0.04).",
+  "host": {
+   "name": "",
+   "sep_arcsec": 3.1,
+   "z": 0.34,
+   "z_err": 0.08,
+   "z_type": "photometric",
+   "z_source": "SDSS",
+   "note": "Disc galaxy (Legacy Surveys DR10: type EXP, r = 20.78, half-light radius 1.5 arcsec)"
+  },
+  "hypothesis": "Hot, young extragalactic transient (infant supernova or fast blue transient); about M_u = -18.0 (M_r = -17.6) if at the host photometric redshift. A flare from an undetected faint star, possible after the first night, no longer fits: the source was as bright 22 hours later.",
+  "featured": true
+ },
+ "2026anjq": {
+  "kind": "Supernova candidate",
+  "summary": "Fast-rising blue transient, 2.1 mag brighter in g after eight days (g = 20.00 on Dec 15) and still rising, 5.5 arcsec from the centre of an edge-on galaxy, along its long axis. It was not seen six days before its first detection.",
+  "host": {
+   "name": "",
+   "sep_arcsec": 5.5,
+   "z": 0.158,
+   "z_err": 0.022,
+   "z_type": "photometric",
+   "z_source": "Legacy Surveys DR8",
+   "note": "Edge-on galaxy, r = 17.99; 15 kpc projected offset"
+  },
+  "hypothesis": "Young supernova; about M_g = -19.2 on Dec 15 if associated with the galaxy.",
+  "featured": true
+ },
+ "2026anjr": {
+  "kind": "Nuclear transient candidate",
+  "summary": "Blue transient rising steadily for 17 days (g = 23.07 to 21.99) at the centre of a compact star-forming dwarf galaxy, with a nearly constant colour. It now outshines its host in g. The host is not an X-ray source and is not flagged as an active nucleus.",
+  "host": {
+   "name": "",
+   "sep_arcsec": 0.09,
+   "z": 0.4,
+   "z_decimals": 2,
+   "z_type": "photometric",
+   "z_source": "Zou et al. 2022 (0.35-0.42)",
+   "note": "Compact blue galaxy (Legacy Surveys DR10: type REX, r = 21.65), stellar mass of about 2e9 Msun, SFR of about 2 Msun/yr; no source within 4 arcsec in XMM-SERVS ELAIS-S1, 4XMM-DR13 or Milliquas"
+  },
+  "hypothesis": "Superluminous (or other luminous) supernova, or tidal disruption event: about M = -19.3 in the rest-frame near-UV at the host photometric redshift, and still rising. A flare from a previously quiet low-luminosity active nucleus is not excluded.",
+  "featured": true
+ },
+ "2026anjs": {
+  "kind": "Supernova candidate",
+  "summary": "Young transient, 2.5 mag brighter in g after eight days (g = 24.03 to 21.49) and still rising, on a faint disc galaxy. It was not seen six days before its first detection.",
+  "host": {
+   "name": "",
+   "sep_arcsec": 0.6,
+   "z": null,
+   "note": "Faint disc galaxy (Legacy Surveys DR10: type EXP, r = 22.90); a brighter galaxy with photo-z 0.22 +/- 0.05 lies 4.9 arcsec away"
+  },
+  "hypothesis": ""
+ },
+ "2026anjt": {
+  "kind": "Luminous transient candidate",
+  "summary": "Long-lived transient on a very faint, compact host: it rose in the first week of November, when it was blue (g - i = -0.26 +/- 0.15 on Nov 5), then stayed on a plateau for more than five weeks (r of about 22.8, i = 22.69 on Dec 15) while cooling: g has faded by 0.8 mag since Nov 7 (g = 23.47 on Dec 15). About 2 mag brighter than its host. It was already detected on Oct 30, the first night of the current season in the public alert stream (the report's \"first Rubin visit of this field\" means that night; a few isolated alerts of this field date from February 2026).",
+  "host": {
+   "name": "",
+   "sep_arcsec": 0.04,
+   "z": 1.4,
+   "z_err": 0.7,
+   "z_type": "photometric",
+   "z_source": "Legacy Surveys DR8 (poorly constrained)",
+   "note": "Point-like in Legacy Surveys DR10 (r = 24.56), compact in Euclid Q1; no source within 4 arcsec in 4XMM-DR13, Milliquas or MORX"
+  },
+  "hypothesis": "Slowly evolving supernova (Type II/IIn), or superluminous supernova if the host is at a redshift of order 1; a flare of an active nucleus is not excluded.",
+  "featured": true
+ },
+ "2026anju": {
+  "kind": "Nuclear transient candidate",
+  "summary": "Blue transient rising at the centre of a red early-type galaxy: 2.0 mag brighter in g after eight days. Only two nights of data, and a faint first detection.",
+  "host": {
+   "name": "",
+   "sep_arcsec": 0.11,
+   "z": 0.342,
+   "z_err": 0.019,
+   "z_type": "photometric",
+   "z_source": "Legacy Surveys DR8",
+   "note": "Red galaxy (Legacy Surveys DR10: type DEV, r = 19.52); WISE colour not AGN-like; no source within 4 arcsec in 4XMM-DR13, Milliquas or MORX"
+  },
+  "hypothesis": "Supernova near the nucleus (bluer than a Type Ia at maximum at this redshift) or tidal disruption event; about M_g = -18.7 if associated. Variability of an active nucleus is not excluded."
+ },
+ "2026anjv": {
+  "kind": "Supernova candidate",
+  "summary": "Transient on a very faint galaxy, blue at first (g - i = -0.47), brightening by 0.7 mag in i in eight days; five to ten times brighter than its host.",
+  "host": {
+   "name": "",
+   "sep_arcsec": 0.2,
+   "z": null,
+   "note": "Faint galaxy (Legacy Surveys DR10: type REX, r = 24.05)"
+  },
+  "hypothesis": ""
+ },
+ "2026ankm": {
+  "kind": "Nuclear transient candidate",
+  "summary": "Blue transient rising for two weeks close to the core of a compact red galaxy: 1.6 mag brighter in g in 14 days (g = 23.78 on Dec 1, 22.22 on Dec 15) and still rising on Dec 15. In g, where the host is faint, its position lies 0.28 arcsec from the core on all three nights.",
+  "host": {
+   "name": "",
+   "sep_arcsec": 0.26,
+   "z": 0.403,
+   "z_err": 0.174,
+   "z_type": "photometric",
+   "z_source": "Legacy Surveys DR8",
+   "note": "Compact red galaxy (Legacy Surveys DR10: type REX, r = 20.11); WISE colour not AGN-like; no X-ray source within 15 arcsec in the XMM-Newton, Chandra and eRASS1 source catalogues; not in Milliquas or MORX"
+  },
+  "hypothesis": "Supernova close to the nucleus (a Type Ia before maximum would fit; about M_g = -19.1 on Dec 15 at the host photometric redshift). A tidal disruption event or a flare of an active nucleus is not excluded.",
+  "featured": true
+ },
+ "2026ankn": {
+  "kind": "Supernova candidate",
+  "summary": "Transient 0.25 arcsec from the centre of a compact galaxy, caught young: first detected on Nov 14 (r = 23.12), with no alert in deeper r-band visits on the two previous nights. The i band has then stayed constant to within 0.1 mag for 18 days (i = 22.86 on Nov 27, 22.91 on Dec 15).",
+  "host": {
+   "name": "",
+   "sep_arcsec": 0.25,
+   "z": 0.342,
+   "z_err": 0.088,
+   "z_type": "photometric",
+   "z_source": "Legacy Surveys DR8",
+   "note": "Compact galaxy (Legacy Surveys DR10: type REX, r = 20.93); 1.2 kpc projected offset; no X-ray source within 15 arcsec in the XMM-Newton, Chandra and eRASS1 source catalogues"
+  },
+  "hypothesis": "Type II supernova, as the fast rise and the plateau suggest; about M_r = -18.4 at maximum at the host photometric redshift."
+ },
+ "2026anko": {
+  "kind": "Supernova candidate",
+  "summary": "Transient 0.4 arcsec from the core of a bright galaxy. It rose by about 1.2 mag in r in 16 days (r of about 22.5 on Nov 14 and 21.3 on Nov 30), peaked around Nov 29-30 and has faded by about 0.5 mag since. On this bright core the visits of a single night differ by 0.1 to 0.4 mag, so the nightly means are good to about 0.15 mag.",
+  "host": {
+   "name": "",
+   "sep_arcsec": 0.41,
+   "z": 0.235,
+   "z_err": 0.014,
+   "z_type": "photometric",
+   "z_source": "Legacy Surveys DR8",
+   "note": "Bright galaxy (Legacy Surveys DR10: type SER, r = 18.86); 1.5 kpc projected offset; WISE colour not AGN-like; no X-ray source within 15 arcsec in the XMM-Newton, Chandra and eRASS1 source catalogues"
+  },
+  "hypothesis": "Type Ia supernova, given the time scale and the luminosity (about M = -18.9 at maximum at the host photometric redshift)."
+ },
+ "2026ankp": {
+  "kind": "Supernova candidate",
+  "summary": "Transient 0.27 arcsec from the centre of a faint disc galaxy, first seen close to maximum on Nov 27. The g band has faded by 0.8 mag in two weeks (g = 22.45 on Dec 1, 23.21 on Dec 15) while r, i and z stayed within 0.2 mag, so the colour reddened from g - i = +0.3 to +1.0.",
+  "host": {
+   "name": "",
+   "sep_arcsec": 0.27,
+   "z": 0.383,
+   "z_err": 0.093,
+   "z_type": "photometric",
+   "z_source": "Legacy Surveys DR8",
+   "note": "Faint disc galaxy (Legacy Surveys DR10: type EXP, r = 21.60); 1.4 kpc projected offset; no X-ray source within 15 arcsec in the XMM-Newton, Chandra and eRASS1 source catalogues"
+  },
+  "hypothesis": "Type Ia supernova near maximum at a redshift of about 0.4: about M_r = -19.2 at maximum, with the fast fading in g expected at that redshift."
+ },
+ "2026ankq": {
+  "kind": "Supernova candidate",
+  "summary": "Long-lived transient on a faint compact galaxy, followed for 45 days: a rise of two weeks (r = 22.85 on Oct 31, 22.07 on Nov 14), then a decline (r = 23.16 on Dec 8, i = 23.15 on Dec 15), with steady reddening (g - i from +0.5 to +1.8). At maximum it was about five times brighter than its host.",
+  "host": {
+   "name": "",
+   "sep_arcsec": 0.08,
+   "z": 0.634,
+   "z_err": 0.125,
+   "z_type": "photometric",
+   "z_source": "Legacy Surveys DR8 (uncertain for so faint a galaxy)",
+   "note": "Faint compact galaxy (Legacy Surveys DR10: type REX, r = 23.70); no X-ray source within 15 arcsec in the XMM-Newton, Chandra and eRASS1 source catalogues; not in Milliquas or MORX"
+  },
+  "hypothesis": "Luminous supernova if the host photometric redshift is right (about M_i = -20.5 at maximum; -19.4 if z = 0.4)."
+ },
+ "2026ankr": {
+  "kind": "Supernova candidate",
+  "summary": "Red transient 0.27 arcsec from the centre of a red early-type galaxy: a rise of three weeks (r = 24.05 on Nov 8, 22.83 on Nov 30), then a plateau in i (22.58 on Nov 29, 22.68 on Dec 15). Very red: g - r of about +1.7 on Dec 9.",
+  "host": {
+   "name": "",
+   "sep_arcsec": 0.27,
+   "z": 0.466,
+   "z_err": 0.049,
+   "z_type": "photometric",
+   "z_source": "Legacy Surveys DR8",
+   "note": "Red early-type galaxy (Legacy Surveys DR10: type DEV, r = 22.09); 1.6 kpc projected offset; no X-ray source within 15 arcsec in the XMM-Newton, Chandra and eRASS1 source catalogues; not in Milliquas or MORX"
+  },
+  "hypothesis": "Type Ia supernova near maximum at a redshift of about 0.47 (about M_i = -19.1), as the red early-type host, the colour and the luminosity suggest."
+ },
+ "2026anks": {
+  "kind": "Supernova candidate",
+  "summary": "Slowly evolving red transient 0.35 arcsec from a faint compact source: a rise of 25 days (r = 23.49 on Nov 5, 22.36 on Nov 30), then a slow decline (i = 22.27 on Nov 29, 22.70 on Dec 15), reddening from g - r = +0.55 to +1.3. From Nov 6 onwards the offset from the compact source is constant, which argues against variability of that source itself.",
+  "host": {
+   "name": "",
+   "sep_arcsec": 0.35,
+   "z": 0.645,
+   "z_err": 0.185,
+   "z_type": "photometric",
+   "z_source": "Legacy Surveys DR8 (uncertain)",
+   "note": "Point-like source in Legacy Surveys DR10 (r = 23.18); the alerts are classified as AGN by the ALeRCE stamp classifier; no X-ray source within 15 arcsec in the XMM-Newton, Chandra and eRASS1 source catalogues; not in Milliquas or MORX"
+  },
+  "hypothesis": "Supernova 2.4 kpc from a compact host at a redshift of about 0.65 (about M_i = -20.1 at maximum). Variability of an active nucleus is not excluded."
+ },
+ "2026ankt": {
+  "kind": "Supernova candidate",
+  "summary": "Slowly evolving transient on a very faint galaxy: a slow rise for three weeks (i = 23.24 on Nov 9, 22.84 on Nov 27), then a decline (i = 23.26 on Dec 15), with a nearly constant colour (r - i between -0.2 and +0.2). At maximum it was nine times brighter than its host in r.",
+  "host": {
+   "name": "",
+   "sep_arcsec": 0.12,
+   "z": null,
+   "note": "Very faint compact galaxy (Legacy Surveys DR10: type REX, r = 24.60); no usable redshift (Legacy Surveys DR8 photo-z 1.3 +/- 0.6); no X-ray source within 15 arcsec in the XMM-Newton, Chandra and eRASS1 source catalogues; not in Milliquas or MORX"
+  },
+  "hypothesis": ""
+ },
+ "2026anku": {
+  "kind": "Supernova candidate",
+  "summary": "Transient on a very faint galaxy, seen rising, peaking and fading: i = 23.58 on Nov 11, 22.74 on Nov 27 (maximum around Nov 27-30), 23.38 on Dec 15. At maximum it was ten times brighter than its host in r.",
+  "host": {
+   "name": "",
+   "sep_arcsec": 0.25,
+   "z": null,
+   "note": "Very faint galaxy (Legacy Surveys DR10: type REX, r = 24.66), no photometric redshift; no X-ray source within 15 arcsec in the XMM-Newton, Chandra and eRASS1 source catalogues; not in Milliquas or MORX"
+  },
+  "hypothesis": ""
+ },
+ "2026ankv": {
+  "kind": "Supernova candidate",
+  "summary": "Off-centre transient in a galaxy, 0.8 arcsec from its centre. Already detected on Oct 30, the first night of the current season in the public alert stream; maximum around Nov 5 (r = 22.50), then a slow decline of about 1 mag (r = 23.56 on Dec 14).",
+  "host": {
+   "name": "",
+   "sep_arcsec": 0.8,
+   "z": 0.28,
+   "z_err": 0.098,
+   "z_type": "photometric",
+   "z_source": "Legacy Surveys DR8",
+   "note": "Galaxy (Legacy Surveys DR10: type SER, r = 20.46); 3.4 kpc projected offset; no X-ray source within 15 arcsec in the XMM-Newton, Chandra and eRASS1 source catalogues; not in Milliquas or MORX"
+  },
+  "hypothesis": "Supernova; about M_r = -18.0 at maximum at the host photometric redshift (-17.0 to -18.7)."
+ },
+ "2026ankw": {
+  "kind": "Supernova candidate",
+  "summary": "Fading transient 0.42 arcsec from the centre of a galaxy, probably discovered after maximum: nearly constant for the first week (r = 22.83 on Nov 9), then a decline of 0.7 mag in r in four weeks (r = 23.55 on Dec 6).",
+  "host": {
+   "name": "",
+   "sep_arcsec": 0.42,
+   "z": 0.309,
+   "z_err": 0.086,
+   "z_type": "photometric",
+   "z_source": "Legacy Surveys DR8",
+   "note": "Galaxy (Legacy Surveys DR10: type SER, r = 21.19); 1.9 kpc projected offset; no X-ray source within 15 arcsec in the XMM-Newton, Chandra and eRASS1 source catalogues; not in Milliquas or MORX"
+  },
+  "hypothesis": "Supernova discovered after maximum; about M_r = -17.9 when first seen."
+ },
+ "2026ankx": {
+  "kind": "Supernova candidate",
+  "summary": "Fading transient on a very faint host, already at its brightest on Oct 30, the first night of the current season in the public alert stream (i = 21.92). Steady decline since: 1.7 mag in i in 46 days (i = 23.64 on Dec 15), reddening from r - i = +0.3 to +0.7. On Oct 30 it was ten times brighter than its host in i.",
+  "host": {
+   "name": "",
+   "sep_arcsec": 0.16,
+   "z": null,
+   "note": "Point-like source in Legacy Surveys DR10 (r = 24.41), with a second faint galaxy 1.2 arcsec away; no usable redshift; no X-ray source within 15 arcsec in the XMM-Newton, Chandra and eRASS1 source catalogues; not in Milliquas or MORX"
+  },
+  "hypothesis": "Supernova discovered after maximum."
+ },
+ "2026anky": {
+  "kind": "Hostless transient candidate",
+  "summary": "Red transient with almost no visible host, already detected on Oct 30, the first night of the current season in the public alert stream. Maximum around Nov 8-13 (r = 22.74 on Nov 8), then a decline of 1.2 mag in r in 30 days (r = 23.97 on Dec 8) while reddening (g - r from +0.8 to +1.6). No alert after Dec 8.",
+  "host": {
+   "name": "",
+   "sep_arcsec": null,
+   "z": null,
+   "note": "Nothing in the Rubin g and r templates; only a marginal source in Legacy Surveys DR10, 0.19 arcsec away (r = 26.2); no X-ray source within 15 arcsec in the XMM-Newton, Chandra and eRASS1 source catalogues; not in Milliquas or MORX"
+  },
+  "hypothesis": "Supernova in a very faint host."
+ },
+ "2026anlc": {
+  "kind": "Hostless transient candidate",
+  "summary": "New point source with no visible host, reported less than four hours after its first image: 17 detections on ten different CCDs in under two hours on Dec 15, with no change in brightness (r = 23.57) and no motion. Nothing at its position in the Rubin templates: any host is at least ten times fainter than the transient. No alert in the g and i visits of the area on Dec 7-9.",
+  "host": {
+   "name": "",
+   "sep_arcsec": null,
+   "z": null,
+   "note": "Rubin template flux at the position: 21 +/- 11 nJy in r (fainter than r of about 27); no Legacy Surveys DR10 source within 3.3 arcsec; no X-ray source within 15 arcsec in the XMM-Newton, Chandra and eRASS1 source catalogues; not in Milliquas or MORX"
+  },
+  "hypothesis": "Supernova in a very faint galaxy. From a single night, an outburst of a very faint star or a very distant solar-system body near its stationary point cannot be excluded."
+ },
+ "2026anld": {
+  "kind": "Supernova candidate",
+  "summary": "New source 0.6 arcsec from the centre of a faint galaxy, reported about three hours after its first image: eight detections in i on seven different CCDs in 75 minutes on Dec 15, with no change in brightness (i = 23.32) and no motion. It is 1.5 times brighter than its whole host in i. No alert at this position when the area was observed on Dec 8.",
+  "host": {
+   "name": "",
+   "sep_arcsec": 0.58,
+   "z": null,
+   "note": "Faint galaxy (Legacy Surveys DR10: type EXP, r = 24.17, half-light radius 0.52 arcsec); no redshift; no X-ray source within 15 arcsec in the XMM-Newton, Chandra and eRASS1 source catalogues; not in Milliquas or MORX"
+  },
+  "hypothesis": "Young supernova."
+ },
+ "2026anle": {
+  "kind": "Supernova candidate",
+  "summary": "New source 0.7 arcsec from the core of a bright galaxy, reported two hours after its first image, from ten minutes of data: six detections in r (r = 23.22) and one in i on Dec 15, always on the same side of the core. No alert at this position in 44 r-band visits on four earlier nights (Dec 6 to 14). The least secure of the three single-night reports of that morning: it needs a second night.",
+  "host": {
+   "name": "",
+   "sep_arcsec": 0.71,
+   "z": 0.428,
+   "z_err": 0.078,
+   "z_type": "photometric",
+   "z_source": "Legacy Surveys DR8",
+   "note": "Galaxy (Legacy Surveys DR10: type REX, r = 20.43); 4 kpc projected offset; no X-ray source within 15 arcsec in the XMM-Newton, Chandra and eRASS1 source catalogues; not in Milliquas or MORX"
+  },
+  "hypothesis": "Supernova; about M_r = -18.3 at the host photometric redshift, as bright as a Type Ia about a week before maximum."
+ }
+}

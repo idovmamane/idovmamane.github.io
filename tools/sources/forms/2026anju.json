@@ -1,0 +1,27 @@
+{
+ "tns_name": "2026anju",
+ "dia_object_id": "171308319346524229",
+ "fields": {
+  "ra[value]": "9.445802",
+  "decl[value]": "-45.144153",
+  "reporter": "Idov Mamane",
+  "discovery_datetime": "2026-12-07 01:50:58",
+  "internal_name": "LSST-AP-DO-171308319346524229",
+  "remarks": "Found in the public Rubin/LSST alert stream (ALeRCE and Fink brokers), ELAIS-S1 deep field. Blue transient rising at the centre of a red early-type galaxy: g = 24.26 +/- 0.13 on 2026-12-07 01:51 UT (S/N 8, real/bogus 0.53), then i = 22.18, 22.14 (+/- 0.10) and g = 22.25 +/- 0.05 on 2026-12-15 (02:01-02:20 UT; S/N 11 to 20, real/bogus 0.66-0.69 in i and 0.94 in g): 2.0 mag brighter in g after 8.0 days, g-i = +0.09 +/- 0.11. No dipole flag, position stable to 0.08 arcsec; point-like excess at the galaxy centre in the g and i difference images. It lies 0.11 arcsec from the centre of a red galaxy (Legacy DR10: type DEV, g=21.20, r=19.52, i=18.95, z=18.62, half-light radius 0.77 arcsec; Legacy DR8 photo-z 0.342 +/- 0.019; WISE W1-W2 colour not AGN-like), i.e. M_g about -18.7 on Dec 15 if associated. No source within 4 arcsec in 4XMM-DR13, Milliquas or MORX. No earlier Rubin alert at this position since October 2025, including the g and i visits of 2026-12-01. ALeRCE stamp classifier: AGN. Only two nights so far. Candidate supernova near the nucleus (bluer than a Type Ia at maximum at this redshift) or tidal disruption event; AGN variability is not excluded.",
+  "non_detection[archival_remarks]": "No measured non-detection: the public alert stream gives no photometry before the first detection. No Rubin alert at this position in the visits of 2026-12-01 01:10-01:14 UT (g and i, 5-sigma depths about 23.5 from neighbouring alerts) and of 2026-11-29 and 2026-11-30 (g, r, i, z).",
+  "photometry[photometry_group][0][obsdate]": "2026-12-07 01:50:58",
+  "photometry[photometry_group][0][flux]": "24.26",
+  "photometry[photometry_group][0][flux_error]": "0.13",
+  "photometry[photometry_group][0][exptime]": "30",
+  "photometry[photometry_group][0][observer]": "Robot"
+ },
+ "selects": {
+  "reporting_groupid": "None",
+  "data_source_groupid": "Rubin",
+  "at_type": "NUC - Possibly nuclear",
+  "non_detection[archiveid]": "Other",
+  "photometry[photometry_group][0][flux_units]": "ABMag",
+  "photometry[photometry_group][0][filter_value]": "g-LSST",
+  "photometry[photometry_group][0][instrument_value]": "Rubin - LSSTCam"
+ }
+}

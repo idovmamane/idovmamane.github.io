@@ -1,0 +1,28 @@
+{
+ "tns_name": "2026ajpl",
+ "dia_object_id": "171176391681769513",
+ "fields": {
+  "ra[value]": "354.322320",
+  "decl[value]": "-6.532331",
+  "reporter": "Idov Mamane",
+  "discovery_datetime": "2026-11-07 02:05:52",
+  "internal_name": "LSST-AP-DO-171176391681769513",
+  "remarks": "Found in the public Rubin/LSST alert stream (Fink broker). 4 detections on 3 nights as of 2026-11-14: r=21.06 (Nov 7), r=21.17 and 21.18 (Nov 11), z=21.40 (Nov 12); slow decline in r. Position stable to 0.03 arcsec. Offset 0.92 arcsec from the galaxy SDSS J233717.33-063155.5 (Legacy Survey DR10 r=20.82, photo-z 0.12+/-0.06). No point source at this position in Legacy Survey DR10.",
+  "non_detection[archival_remarks]": "No measured non-detection: the public alert stream provides no photometry before the first detection. No earlier Rubin alert at this position (first alert 2026-11-07).",
+  "photometry[photometry_group][0][obsdate]": "2026-11-07 02:05:52",
+  "photometry[photometry_group][0][flux]": "21.06",
+  "photometry[photometry_group][0][flux_error]": "0.03",
+  "photometry[photometry_group][0][exptime]": "30",
+  "photometry[photometry_group][0][observer]": "Robot",
+  "host_name": "SDSS J233717.33-063155.5"
+ },
+ "selects": {
+  "reporting_groupid": "None",
+  "data_source_groupid": "Rubin",
+  "at_type": "PSN - Possible SN",
+  "non_detection[archiveid]": "Other",
+  "photometry[photometry_group][0][flux_units]": "ABMag",
+  "photometry[photometry_group][0][filter_value]": "r-LSST",
+  "photometry[photometry_group][0][instrument_value]": "Rubin - LSSTCam"
+ }
+}

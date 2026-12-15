@@ -1,0 +1,27 @@
+{
+ "tns_name": "2026ankp",
+ "dia_object_id": "171264337933500426",
+ "fields": {
+  "ra[value]": "64.889301",
+  "decl[value]": "-48.004145",
+  "reporter": "Idov Mamane",
+  "discovery_datetime": "2026-11-27 06:22:48",
+  "internal_name": "LSST-AP-DO-171264337933500426",
+  "remarks": "Found in the public Rubin/LSST alert stream (ALeRCE and Fink brokers), Euclid Deep Field South. Transient 0.27 arcsec from the centre of a faint disc galaxy. 18 detections on 9 nights (2026-11-27 to 12-15), 16 different CCDs, all positive, real/bogus 0.73 to 1.00, no dipole flag, position stable to 0.06 arcsec (same centroid in g, r, i and z). First seen on 2026-11-27 at i = 22.18, 22.25 and g = 22.55 +/- 0.13, close to maximum. Nightly means (AB): g = 22.46 (Nov 29), 22.45 (Dec 1), 22.92 (Dec 9), 23.21 +/- 0.07 (Dec 15); r = 22.09 (Nov 30), 22.03 (Dec 6), 22.04 (Dec 8); i = 22.13 (Nov 29), 22.05 (Dec 1), 22.04 (Dec 9), 22.24 +/- 0.06 (Dec 15); z = 22.06 (Nov 30), 21.96 (Dec 6), 22.17 (Dec 14). The g band has faded by 0.8 mag in two weeks while r, i and z stayed within 0.2 mag: g-i went from +0.3 to +1.0. Clean point source in the difference images. Host: Legacy DR10 type EXP, g=22.51, r=21.60, i=21.32, z=21.13, half-light radius 0.75 arcsec, Legacy DR8 photo-z 0.38 +/- 0.09, i.e. a projected offset of 1.4 kpc and M_r about -19.2 at maximum (-18.6 to -19.7). No Gaia source within 2.5 arcsec, no X-ray source within 15 arcsec in the XMM-Newton, Chandra and eRASS1 source catalogues, no other object within 4 arcsec in the ALeRCE Rubin database (alerts since January 2026). ALeRCE stamp classifier: SN (0.83). Supernova candidate; the luminosity and the fast fading in g would suit a Type Ia near maximum at z of about 0.4.",
+  "non_detection[archival_remarks]": "No measured non-detection: the public alert stream gives no photometry before the first detection. No Rubin alert at this position in the visits of the area on 11 nights between 2026-10-30 and 2026-11-15 (single visits, 5-sigma depths about 22.2 to 24.0 from neighbouring alerts; the last ones on Nov 14 in r, depth about 22.9, and on Nov 15 in i, depth about 22.2).",
+  "photometry[photometry_group][0][obsdate]": "2026-11-27 06:22:48",
+  "photometry[photometry_group][0][flux]": "22.18",
+  "photometry[photometry_group][0][flux_error]": "0.08",
+  "photometry[photometry_group][0][exptime]": "30",
+  "photometry[photometry_group][0][observer]": "Robot"
+ },
+ "selects": {
+  "reporting_groupid": "None",
+  "data_source_groupid": "Rubin",
+  "at_type": "PSN - Possible SN",
+  "non_detection[archiveid]": "Other",
+  "photometry[photometry_group][0][flux_units]": "ABMag",
+  "photometry[photometry_group][0][filter_value]": "i-LSST",
+  "photometry[photometry_group][0][instrument_value]": "Rubin - LSSTCam"
+ }
+}

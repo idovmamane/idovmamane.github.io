@@ -1,0 +1,108 @@
+<!-- Data & Methods page. Markers filled in by tools/build_site.py: {{n_objects}}, {{n_confirmed}}, {{n_candidates}}, {{n_visits}},
+     {{n_alerts}}, {{as_of}}, {{version}}, {{root}}, {{dict:catalog}}, {{dict:photometry}}, {{dict:nightly}}, {{cite}}, {{downloads}}. -->
+<div class="prose">
+
+<h2 id="status">Three levels of confidence</h2>
+<p>Every statement about an object belongs to one of three levels, and the site keeps them apart.</p>
+<ul>
+<li><strong>Confirmed.</strong> The object has been classified from a spectrum and the classification is published on the Transient Name Server (TNS). The team who took the spectrum is credited on the object page. {{n_confirmed}} of {{n_objects}} objects.</li>
+<li><strong>Candidate.</strong> The object has been reported to the TNS and received an “AT” designation. It is a real, stationary source that appeared or brightened; its nature is not established. {{n_candidates}} of {{n_objects}} objects.</li>
+<li><strong>Research hypothesis.</strong> My interpretation of a candidate (for example “tidal disruption event candidate”). It is shown in a dashed box, it is not a classification, and it may be wrong.</li>
+</ul>
+<p>“Possibly nuclear” is not a fourth level: it is the type under which a candidate was reported (TNS type NUC) when it coincides with the centre of a galaxy.</p>
+
+<h2 id="sources">Data sources</h2>
+<p>All objects were found in the public alert stream of the NSF–DOE Vera C. Rubin Observatory: difference-image detections from the LSST Camera on the Simonyi Survey Telescope, distributed within minutes of each exposure. The alerts are read through two community brokers. <a href="https://fink-broker.org/" rel="noopener">Fink</a> provides classification tags used for a first selection. <a href="https://alerce.science/" rel="noopener">ALeRCE</a> gives access to every alert of a night and to forced photometry; the light curves published here were downloaded from its public API on {{as_of}}.</p>
+<p>The objects come from the deep-drilling fields (COSMOS, ECDFS, EDFS, ELAIS-S1) and from the part of the wide survey observed between 30 October and 15 November 2026.</p>
+
+<h2 id="search">How the candidates are found</h2>
+<p>The search starts from the complete list of alert objects, not from a classifier. A few simple tests on positions and light curves reduce that list to a small number of candidates, and each of them is then examined one by one. The figures below describe the searches run up to {{as_of}}.</p>
+<ol>
+<li><strong>Census of the alerts.</strong> For each night, every alert object is listed from ALeRCE with its first and last detection, its number of detections and its mean position; the number of objects received is checked against the number announced by the service. The first search, in November 2026, started instead from the alerts tagged by Fink. Classifier labels are recorded but they do not decide: a stamp classifier judges one faint image at a time. Of the sixteen most recent objects of this catalogue (IMTC-028 to IMTC-043), six carry the label “bogus” from the ALeRCE stamp classifier (a beta version), three of them in spite of more than twenty detections on fourteen or more different CCDs (<a href="{{root}}objects/2026anky/">AT 2026anky</a>, <a href="{{root}}objects/2026ankt/">AT 2026ankt</a>, <a href="{{root}}objects/2026anku/">AT 2026anku</a>).</li>
+<li><strong>Repetition at a fixed position.</strong> A source is considered only when it has been detected several times, in different exposures and usually on different CCDs, always as a positive residual, at a position stable to a fraction of an arcsecond (0.05 to 0.2″ rms for most objects of this catalogue). Cosmic rays, satellite trails, optical ghosts and detector defects do not come back at the same sky position in different exposures. Subtraction residuals on stars and galaxy cores can: they are dealt with in the checks below.</li>
+<li><strong>Three light-curve searches.</strong> <em>New sources:</em> the first detection must follow earlier visits of the same area that gave no alert at that position, so that the source is new and not merely newly covered. <em>Slow sources:</em> always positive, followed over weeks, rising or declining smoothly; the nightly means of each band give the rise time, the ratio of the maximum to the first night and the colour near maximum. <em>Young sources:</em> first seen during the last one or two nights, or still rising; the rate of rise between neighbouring nights in the same band and the colours (<i>u</i> − <i>r</i>, <i>g</i> − <i>r</i>, <i>g</i> − <i>i</i>) point to the youngest and bluest ones.</li>
+<li><strong>Single-night sources and moving objects.</strong> COSMOS lies near the ecliptic and is crossed by more than a thousand asteroids in a night: a new source seen on one night only is most often one of them. A straight-line motion is therefore fitted to the detections of every such object, and its position is compared with the known solar-system bodies (JPL Small-Body Identification service, as seen from Rubin). An example: in COSMOS on 15 December 2026, a series of nearly two hours produced 8925 new alert objects; 1712 had three detections or more, with a median apparent motion of 15″ per hour; 226 were followed for eight minutes or more, and 17 of those moved by less than 2″ per hour. Eight drifted at about 1″ per hour, as distant solar-system bodies do; nine showed no significant motion. Six of the nine coincided with a star, a quasar-like point source, a galaxy nucleus or a source already present in the template; the other three were reported less than four hours after their first image (<a href="{{root}}objects/2026anlc/">AT 2026anlc</a>, <a href="{{root}}objects/2026anld/">AT 2026anld</a>, <a href="{{root}}objects/2026anle/">AT 2026anle</a>).</li>
+</ol>
+
+<h2 id="vetting">Checks before a report</h2>
+<p>A candidate is kept only if it is a positive, point-like source in the difference images, stationary to a fraction of an arcsecond over all its detections, and absent from archival catalogues as a star. Before a report, the following are examined:</p>
+<ul>
+<li><strong>The detections.</strong> The light curve in all bands, with the real/bogus score and the flags of each detection, the CCD of each exposure and the scatter of the positions. The first detection quoted in a report is read from both brokers.</li>
+<li><strong>The images.</strong> The science, template and difference stamps. The residual must be a single positive peak: a negative lobe beside it betrays a registration error or a star with a high proper motion.</li>
+<li><strong>What lies at the position.</strong> Legacy Surveys DR10 (which includes Gaia) within 6″, and Gaia DR3 and DES DR2 for some objects: a point source means a variable star or a quasar, a galaxy is a possible host. When nothing is catalogued, the flux of the Rubin template at the position, given in each alert, limits the brightness of any host.</li>
+<li><strong>The offset from a galaxy core.</strong> For a source close to the centre of a galaxy, the distance between the residual and the core is measured on the Rubin template stamp of each alert, in the same pixel frame, without relying on catalogue astrometry. A residual that sits on the core may be variability of the nucleus: the source is then reported as possibly nuclear, or discarded after the next check.</li>
+<li><strong>Known active nuclei.</strong> X-ray catalogues (4XMM-DR13, XMM-SERVS, Chandra COSMOS-Legacy, the Chandra Source Catalog, eRASS1), active-nucleus catalogues (Milliquas, MORX) and AllWISE colours.</li>
+<li><strong>Earlier coverage.</strong> The public stream gives, with rare exceptions, no photometry before a first detection. Whether a position was observed earlier, and how deeply, is reconstructed from the measurements of neighbouring alert objects within 150″ (detections and forced photometry): for each earlier night and band they give the number of visits of the area and, from their flux uncertainties, the 5σ depth of those visits. Other alert objects within 4″ are listed too: earlier alerts at the same place can reveal a recurrent subtraction residual or a variable source.</li>
+<li><strong>Host redshift.</strong> From Legacy Surveys, COSMOS2020, Euclid Q1, SDSS or Zou et al. (2022).</li>
+<li><strong>The TNS.</strong> The public TNS catalogue and its hourly updates, then a search within 10″ on the TNS immediately before submission.</li>
+</ul>
+<p>Not every check was applied to every object; the remarks of each report, reproduced on the object pages, say what was verified in that case. The reasons for which candidates are discarded are listed in the <a href="{{root}}research/#rejected">research notes</a>.</p>
+<p>The selection is neither complete nor uniform. The catalogue is a list of individual objects, not a statistical sample, and should not be used to derive rates.</p>
+
+<h2 id="reporting">Reporting</h2>
+<p>Each report is submitted to the TNS under my name, following the <a href="https://prompt-products.lsst.io/cite.html" rel="noopener">Rubin guidelines</a>: instrument LSSTCam, LSST filters, and the internal name <span class="mono">LSST-AP-DO-</span> followed by the Rubin <span class="mono">diaObjectId</span>. The discovery date is the time of the first Rubin detection. The public alert stream gives, with rare exceptions, no photometry before a first detection, so the reports carry no measured last non-detection; the remarks state when the position was last observed without an alert.</p>
+
+<h2 id="photometry">Photometry</h2>
+<p>Fluxes are point-spread-function fluxes measured by the Rubin pipelines on difference images (new image minus template), in nanojanskys. Magnitudes are AB, <i>m</i> = 31.4 − 2.5 log<sub>10</sub>(<i>f</i> / nJy). Rubin time stamps are TAI; dates on this site are UTC (TAI − 37 s).</p>
+<ul>
+<li><strong>Per visit.</strong> One row per exposure. When an exposure has both an alert measurement and a forced measurement, the alert measurement is kept. The file contains {{n_visits}} measurements, of which {{n_alerts}} triggered an alert.</li>
+<li><strong>Nightly means.</strong> Inverse-variance weighted mean flux per band and per night. These are the points plotted on the site, except for objects observed on a single night, which are plotted visit by visit.</li>
+<li><strong>Outliers.</strong> On a night with five visits or more in a band, a visit whose flux lies more than 5σ from the median of that night is flagged in the per-visit file (column <span class="mono">outlier</span>) and left out of the nightly mean; σ is the error of the visit, or the robust scatter of the night when that is larger. Nothing is flagged when more than a tenth of the visits of a night disagree, since that points to a variable source rather than to a few bad measurements. A forced measurement is also flagged when it is more than five times brighter than the brightest alert of the object, at more than 20σ, in a visit that issued no alert: a source that bright would have triggered one, so the value comes from a defect in that exposure and not from the transient.</li>
+<li><strong>Upper limits.</strong> A measurement with a signal-to-noise ratio below 3 is given as a 3σ upper limit.</li>
+<li><strong>Errors.</strong> Statistical errors from the pipeline. For the brightest points they are below 0.01 mag, less than the true uncertainty, which includes calibration and template subtraction.</li>
+</ul>
+{{photometry_check}}
+<p>Because the fluxes are differences from a template, a source on a galaxy nucleus is measured relative to the nucleus as it was when the template was built. No correction for Galactic or host extinction is applied.</p>
+
+<h2 id="hosts">Host galaxies and redshifts</h2>
+<p>The host given for an object is the catalogued galaxy that most plausibly contains it, with its angular offset. Almost all redshifts are photometric, quoted with their source. They can be badly wrong, especially for faint dwarf galaxies: for SN 2026ajpf the photometric value was 0.52 and the spectroscopic one is 0.11.</p>
+
+<h2 id="absmag">Absolute magnitudes</h2>
+<p>Where an absolute magnitude is quoted, it is <i>M</i> = <i>m</i> − <i>μ</i>(<i>z</i>) + 2.5 log<sub>10</sub>(1 + <i>z</i>), with the distance modulus <i>μ</i> of a flat ΛCDM cosmology (<i>H</i><sub>0</sub> = 70 km s<sup>−1</sup> Mpc<sup>−1</sup>, Ω<sub>m</sub> = 0.3). It refers to the rest-frame wavelength sampled by the observed band; there is no spectral K-correction and no extinction correction. Its uncertainty is dominated by the redshift.</p>
+
+<h2 id="limits">Limitations</h2>
+<ul>
+<li>No spectra of my own. The classifications ({{n_confirmed}} so far) come from other teams.</li>
+<li>The first Rubin detection is not the explosion date. In several areas alerts resumed on 30 October 2026 after a gap of months: an object first seen that night may be much older.</li>
+<li>Some objects have few detections, or only two nights of data.</li>
+<li>Photometry on the core of a bright galaxy can be off by a few tenths of a magnitude.</li>
+<li>This work has not been peer reviewed.</li>
+</ul>
+
+<h2 id="downloads">Downloads</h2>
+{{downloads}}
+<h3>Catalogue columns</h3>
+</div>
+{{dict:catalog}}
+<div class="prose">
+<h3>Per-visit photometry columns</h3>
+</div>
+{{dict:photometry}}
+<div class="prose">
+<h3>Nightly-mean photometry columns</h3>
+</div>
+{{dict:nightly}}
+<div class="prose">
+
+<h2 id="updates">Updates and versions</h2>
+<p>The site is generated from the data files by the scripts kept in the <span class="mono">tools/</span> directory of the repository: one script downloads the photometry again, one reads the public TNS catalogue for new classifications, and two rebuild the data files and the pages. The catalogue carries a version number; this is version {{version}}, with light curves as of {{as_of}}. Changes are recorded in the repository.</p>
+
+<h2 id="cite">How to cite</h2>
+{{cite}}
+
+<h2 id="credits">Credits and acknowledgments</h2>
+<p>This work is based on public data and services, with thanks to the people who build and run them.</p>
+<ul>
+<li><strong>Rubin Observatory.</strong> NSF–DOE Vera C. Rubin Observatory (2026), <i>Alert Production with the Vera C. Rubin Observatory</i>, <a href="https://doi.org/10.71929/rubin/3019817" rel="noopener">doi:10.71929/rubin/3019817</a>, and <i>Legacy Survey of Space and Time Prompt Products</i>, <a href="https://doi.org/10.71929/rubin/3020138" rel="noopener">doi:10.71929/rubin/3020138</a>; SLAC National Accelerator Laboratory &amp; NSF–DOE Vera C. Rubin Observatory (2025), <i>The LSST Camera (LSSTCam)</i>, <a href="https://doi.org/10.71929/rubin/2571927" rel="noopener">doi:10.71929/rubin/2571927</a>.</li>
+<li><strong>Brokers.</strong> Fink (Möller et al. 2021), ALeRCE (Förster et al. 2021) and Lasair.</li>
+<li><strong>Transient Name Server</strong>, the official IAU mechanism for reporting transients (Gal-Yam 2021).</li>
+<li><strong>Classification of SN 2026ajpf.</strong> P. Pessi and the GeminiClass team, with the International Gemini Observatory (TNS Classification Report 2026-4948; AstroNote 2026-351).</li>
+<li><strong>Images.</strong> DESI Legacy Imaging Surveys DR10 (Dey et al. 2019; <a href="https://www.legacysurvey.org/acknowledgment/" rel="noopener">acknowledgment</a>); sky viewer by D. Lang.</li>
+<li><strong>Catalogues.</strong> Gaia DR3 (Gaia Collaboration 2023), DES DR2 (Abbott et al. 2021), COSMOS2020 (Weaver et al. 2022), Euclid Q1 (Euclid Collaboration 2025), Zou et al. (2022), XMM-SERVS (Ni et al. 2021), 4XMM-DR13 (Webb et al. 2020), Chandra COSMOS-Legacy (Civano et al. 2016), the Chandra Source Catalog 2.0 (Evans et al. 2024), eRASS1 (Merloni et al. 2024), Milliquas and MORX (Flesch 2023, 2024), AllWISE (Cutri et al. 2013), Legacy Surveys DR8 photometric redshifts (Duncan 2022), SDSS.</li>
+<li><strong>Services.</strong> CDS, Strasbourg (Aladin Lite, SIMBAD, VizieR), the NASA/IPAC Infrared Science Archive, the JPL Solar System Dynamics Small-Body Identification service and the NASA Astrophysics Data System.</li>
+<li><strong>Typefaces.</strong> Source Serif 4 (Adobe) and IBM Plex (IBM), under the SIL Open Font License.</li>
+</ul>
+
+<h2 id="licence">Licence</h2>
+<p>The catalogue compilation, the notes, the figures and the texts of this site are released under the <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener">Creative Commons Attribution 4.0</a> licence. The underlying measurements come from the Rubin Observatory alert stream through ALeRCE, and the images from the Legacy Surveys: they remain under the terms of their providers and should be credited as above. The scripts are released under the MIT licence.</p>
+</div>

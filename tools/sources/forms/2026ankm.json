@@ -1,0 +1,27 @@
+{
+ "tns_name": "2026ankm",
+ "dia_object_id": "171281928964014090",
+ "fields": {
+  "ra[value]": "8.654044",
+  "decl[value]": "-44.224951",
+  "reporter": "Idov Mamane",
+  "discovery_datetime": "2026-12-01 01:10:44",
+  "internal_name": "LSST-AP-DO-171281928964014090",
+  "remarks": "Found in the public Rubin/LSST alert stream (ALeRCE and Fink brokers), ELAIS-S1 deep field. Blue transient rising for two weeks close to the core of a compact red galaxy. 13 detections on 4 nights (2026-12-01 to 12-15) on 9 CCDs, real/bogus 0.58-0.98, no dipole flag. Nightly means (AB) on Dec 1, 7 and 15: g = 23.78 +/- 0.07, 22.49 +/- 0.02, 22.22 +/- 0.03; i = 23.22 +/- 0.11, 22.50 +/- 0.04, 22.06 +/- 0.06; r = 22.10 and z = 22.43 on Dec 8. It brightened by 1.6 mag in g in 14 days and was still rising on Dec 15; g-i went from +0.6 to 0.0, then +0.2. Forced photometry on Nov 30: marginal r flux (1345 +/- 468 nJy), none in z; no alert here in the visits of the area on 14 nights from Oct 30 to Nov 30. Host: Legacy DR10 type REX, g=21.73, r=20.11, i=19.63, z=19.38, Legacy DR8 photo-z 0.40 +/- 0.17; its Gaia DR3 entry (G=21.5, no parallax or proper motion) marks the core. The g-band centroids (host faint in g) lie 0.28 arcsec from that core on all three nights; in i, where the host is 8 times brighter, they fall between that point and the core. At z = 0.40, M_g is about -19.1 on Dec 15. Host WISE colour not AGN-like (W1-W2 = 0.06 +/- 0.07); no X-ray source within 15 arcsec in the XMM-Newton, Chandra and eRASS1 source catalogues, none within 4 arcsec in XMM-SERVS; not in Milliquas or MORX. ALeRCE stamp classifier: AGN (0.44). Candidate supernova close to the nucleus (a Type Ia before maximum would fit); a tidal disruption event or AGN flare is not excluded.",
+  "non_detection[archival_remarks]": "Forced photometry in the alert packets for 2026-11-30 01:45 UT: marginal r-band flux of 1345 +/- 468 nJy (2.9 sigma; 3-sigma limit r > 23.5) and 311 +/- 723 nJy in z (z > 23.1). No Rubin alert here in the visits of the area on 14 nights from 2026-10-30 to 2026-11-30 (5-sigma depths from neighbouring alerts: r about 23.6 on Nov 28, g about 23.6 and i about 23.3 on Nov 29).",
+  "photometry[photometry_group][0][obsdate]": "2026-12-01 01:10:44",
+  "photometry[photometry_group][0][flux]": "23.74",
+  "photometry[photometry_group][0][flux_error]": "0.10",
+  "photometry[photometry_group][0][exptime]": "30",
+  "photometry[photometry_group][0][observer]": "Robot"
+ },
+ "selects": {
+  "reporting_groupid": "None",
+  "data_source_groupid": "Rubin",
+  "at_type": "NUC - Possibly nuclear",
+  "non_detection[archiveid]": "Other",
+  "photometry[photometry_group][0][flux_units]": "ABMag",
+  "photometry[photometry_group][0][filter_value]": "g-LSST",
+  "photometry[photometry_group][0][instrument_value]": "Rubin - LSSTCam"
+ }
+}

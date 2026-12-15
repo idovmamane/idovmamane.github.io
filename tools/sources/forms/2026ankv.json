@@ -1,0 +1,27 @@
+{
+ "tns_name": "2026ankv",
+ "dia_object_id": "171141252757585924",
+ "fields": {
+  "ra[value]": "52.737691",
+  "decl[value]": "-28.279469",
+  "reporter": "Idov Mamane",
+  "discovery_datetime": "2026-10-30 07:11:27",
+  "internal_name": "LSST-AP-DO-171141252757585924",
+  "remarks": "Found in the public Rubin/LSST alert stream (ALeRCE and Fink brokers), Extended Chandra Deep Field South. Off-centre transient in a galaxy, 0.8 arcsec from its centre. 22 detections on 12 nights (2026-10-30 to 12-15), 10 different CCDs, all positive, real/bogus 0.53 to 0.87, no dipole flag, position stable to 0.08 arcsec (same centroid in r and i). First detected on 2026-10-30 07:11:27 UT at i = 22.76 +/- 0.11, the first night of this season in the alert stream; maximum around Nov 5, then a slow decline (nightly means, AB): i = 22.58 (Nov 5), 22.70 (Nov 11), 23.04 (Nov 27), 23.08 (Nov 29), 23.20 (Dec 7), 23.44 +/- 0.12 (Dec 9); r = 22.50 +/- 0.08 (Nov 5), 22.75 (Nov 9), 22.91 (Nov 14), 23.36 (Nov 30), 23.51 (Dec 6), 23.40 (Dec 8), 23.56 +/- 0.23 (Dec 14); z = 22.85 (Nov 12), 22.97 (Nov 14), 23.13 (Dec 6). It has faded by 0.9 mag in i and about 1 mag in r; the two i visits of Dec 15 disagree (23.20 +/- 0.14 and no detection). Clean point source in the difference images. Host: Legacy DR10 type SER, g=20.80, r=20.46, i=20.23, z=20.28, half-light radius 0.73 arcsec, Legacy DR8 photo-z 0.28 +/- 0.10, i.e. a projected offset of 3.4 kpc and M_r about -18.0 at maximum (-17.0 to -18.7). No Gaia source within 2.5 arcsec, no X-ray source within 15 arcsec in the XMM-Newton, Chandra and eRASS1 source catalogues, not in Milliquas or MORX, no other object within 4 arcsec in the ALeRCE Rubin database. ALeRCE classifiers: SN (0.86), off-nuclear. Supernova candidate.",
+  "non_detection[archival_remarks]": "No measured non-detection: first detected on the first night on which this field appears in the public Rubin alert stream this season (2026-10-30). Two i-band visits of the area earlier that night (5-sigma depth about 23.1 from neighbouring alerts) gave no alert here; whether they covered the position is not known. No earlier Rubin alert within 4 arcsec (ALeRCE, since January 2026).",
+  "photometry[photometry_group][0][obsdate]": "2026-10-30 07:11:27",
+  "photometry[photometry_group][0][flux]": "22.76",
+  "photometry[photometry_group][0][flux_error]": "0.11",
+  "photometry[photometry_group][0][exptime]": "30",
+  "photometry[photometry_group][0][observer]": "Robot"
+ },
+ "selects": {
+  "reporting_groupid": "None",
+  "data_source_groupid": "Rubin",
+  "at_type": "PSN - Possible SN",
+  "non_detection[archiveid]": "Other",
+  "photometry[photometry_group][0][flux_units]": "ABMag",
+  "photometry[photometry_group][0][filter_value]": "i-LSST",
+  "photometry[photometry_group][0][instrument_value]": "Rubin - LSSTCam"
+ }
+}

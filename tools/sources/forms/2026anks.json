@@ -1,0 +1,27 @@
+{
+ "tns_name": "2026anks",
+ "dia_object_id": "171167608094588988",
+ "fields": {
+  "ra[value]": "58.058947",
+  "decl[value]": "-49.258528",
+  "reporter": "Idov Mamane",
+  "discovery_datetime": "2026-11-05 04:38:31",
+  "internal_name": "LSST-AP-DO-171167608094588988",
+  "remarks": "Found in the public Rubin/LSST alert stream (ALeRCE and Fink brokers), Euclid Deep Field South. Slowly evolving red transient 0.35 arcsec from a faint compact source. 24 detections on 15 nights (2026-11-05 to 12-15), 20 different CCDs, all positive, median real/bogus 0.99, no dipole flag. Rise of 25 days, then a slow decline (nightly means, AB): r = 23.49 +/- 0.13 (Nov 5), 23.63 (Nov 6), 23.07 (Nov 8), 22.80 (Nov 12), 22.50 (Nov 14), 22.36 +/- 0.04 (Nov 30), 22.55 (Dec 6); i = 23.09 (Nov 9), 23.03 (Nov 11), 22.32 (Nov 27), 22.27 (Nov 29), 22.36 (Dec 1), 22.65 (Dec 9), 22.70 +/- 0.09 (Dec 15); g = 23.85 (Nov 9), 23.05 (Nov 13), 23.69 (Dec 1). It reddened from g-r = +0.55 (Nov 13-14) to +1.3 (Nov 30-Dec 1). The 22 detections from Nov 6 onwards agree in position to 0.07 arcsec rms, with the same centroid in g, r, i and z; the two discovery-night detections (S/N 6) lie 0.5 arcsec to the east, towards the compact source. That source is point-like in Legacy DR10 (g=24.31, r=23.18, i=22.82, z=22.68; DR8 photo-z 0.65 +/- 0.19, uncertain); if it is the host at that redshift, the offset is 2.4 kpc and M_i about -20.1 at maximum. No Gaia source within 2.5 arcsec, no X-ray source within 15 arcsec in the XMM-Newton, Chandra and eRASS1 source catalogues, not in Milliquas or MORX. ALeRCE stamp classifier: AGN (0.80). Supernova candidate; the constant 0.35 arcsec offset argues against variability of the compact source itself.",
+  "non_detection[archival_remarks]": "No measured non-detection: the public alert stream gives no photometry before the first detection. No Rubin alert at this position in the visits of the area on 2026-10-31 (r, 5-sigma depth about 23.8 from neighbouring alerts; z, about 22.7) and on 2026-10-30 (g, about 23.7; i, about 22.7).",
+  "photometry[photometry_group][0][obsdate]": "2026-11-05 04:38:31",
+  "photometry[photometry_group][0][flux]": "23.48",
+  "photometry[photometry_group][0][flux_error]": "0.18",
+  "photometry[photometry_group][0][exptime]": "30",
+  "photometry[photometry_group][0][observer]": "Robot"
+ },
+ "selects": {
+  "reporting_groupid": "None",
+  "data_source_groupid": "Rubin",
+  "at_type": "PSN - Possible SN",
+  "non_detection[archiveid]": "Other",
+  "photometry[photometry_group][0][flux_units]": "ABMag",
+  "photometry[photometry_group][0][filter_value]": "r-LSST",
+  "photometry[photometry_group][0][instrument_value]": "Rubin - LSSTCam"
+ }
+}

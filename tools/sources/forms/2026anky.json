@@ -1,0 +1,27 @@
+{
+ "tns_name": "2026anky",
+ "dia_object_id": "171141218470199337",
+ "fields": {
+  "ra[value]": "63.127875",
+  "decl[value]": "-48.971497",
+  "reporter": "Idov Mamane",
+  "discovery_datetime": "2026-10-30 03:23:14",
+  "internal_name": "LSST-AP-DO-171141218470199337",
+  "remarks": "Found in the public Rubin/LSST alert stream (ALeRCE and Fink brokers), Euclid Deep Field South. Red transient with almost no visible host. 25 detections on 15 nights (2026-10-30 to 12-08), 20 CCDs, all positive, median real/bogus 0.91, no dipole flag, position stable to 0.14 arcsec (same centroid in g, r, i and z). First detected on 2026-10-30, the first night of this season in the alert stream: g = 23.71 +/- 0.19 (03:23:14 UT), then i = 22.96 and 22.85 (+/- 0.17) three minutes later. Nightly means (AB): r = 23.15 (Oct 31), 22.74 +/- 0.05 (Nov 8), 22.90 (Nov 14), 23.48 (Nov 30), 23.97 +/- 0.16 (Dec 8); i = 22.90 (Oct 30), 22.77 (Nov 5), 22.65 +/- 0.09 (Nov 13), 23.08 (Nov 27), 23.48 (Nov 29), 23.38 (Dec 1); g = 23.57 (Nov 7), 24.29 (Nov 11), 25.1 +/- 0.3 (Nov 29 and Dec 1). Maximum around Nov 8-13, then a decline of 1.2 mag in r in 30 days; g-r went from +0.8 at maximum to +1.6. No alert after Dec 8. Host: nothing in the Rubin g and r templates and only a marginal source in Legacy DR10 at 0.19 arcsec (r=26.2, i=25.3); at maximum the transient was more than 100 times brighter than any host in r. No Gaia source within 2.5 arcsec, no X-ray source within 15 arcsec in the XMM-Newton, Chandra and eRASS1 source catalogues, not in Milliquas or MORX. One isolated single-epoch alert 3.3 arcsec away in February 2026, classified bogus. ALeRCE stamp classifier: bogus (0.87), in spite of 25 detections on 20 CCDs. Supernova candidate in a very faint host.",
+  "non_detection[archival_remarks]": "No measured non-detection: the object is already detected on the first night on which this field appears in the public Rubin alert stream this season (2026-10-30). Nothing at this position in the Rubin g and r templates, and only a marginal source (r = 26.2) in Legacy Survey DR10.",
+  "photometry[photometry_group][0][obsdate]": "2026-10-30 03:23:14",
+  "photometry[photometry_group][0][flux]": "23.71",
+  "photometry[photometry_group][0][flux_error]": "0.19",
+  "photometry[photometry_group][0][exptime]": "30",
+  "photometry[photometry_group][0][observer]": "Robot"
+ },
+ "selects": {
+  "reporting_groupid": "None",
+  "data_source_groupid": "Rubin",
+  "at_type": "PSN - Possible SN",
+  "non_detection[archiveid]": "Other",
+  "photometry[photometry_group][0][flux_units]": "ABMag",
+  "photometry[photometry_group][0][filter_value]": "g-LSST",
+  "photometry[photometry_group][0][instrument_value]": "Rubin - LSSTCam"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "tns_name": "2026anjh",
+ "dia_object_id": "171141211865743413",
+ "fields": {
+  "ra[value]": "9.127534",
+  "decl[value]": "-42.517157",
+  "reporter": "Idov Mamane",
+  "discovery_datetime": "2026-10-30 02:38:18",
+  "internal_name": "LSST-AP-DO-171141211865743413",
+  "remarks": "Found in the public Rubin/LSST alert stream (Fink and ALeRCE brokers). 20 detections; measured on 14 nights (detections and forced photometry). g=23.07 (Oct 30), r=22.29 (Nov 6), g=21.85 (Nov 7, peak), r=21.86 (Nov 8), g=22.23 (Nov 15), g=22.93 (Nov 27), g=23.51 and i=22.71 (Dec 1). Rise of 1.2 mag in 8 days then slow decline with reddening: supernova-like light curve. Position stable to 0.07 arcsec, on a faint galaxy seen in the Rubin template (r=22.5).",
+  "non_detection[archival_remarks]": "No measured non-detection. The first detection falls on the night Rubin alert production resumed (2026-10-30), so the object may have been present earlier.",
+  "photometry[photometry_group][0][obsdate]": "2026-10-30 02:38:18",
+  "photometry[photometry_group][0][flux]": "23.02",
+  "photometry[photometry_group][0][flux_error]": "0.07",
+  "photometry[photometry_group][0][exptime]": "30",
+  "photometry[photometry_group][0][observer]": "Robot"
+ },
+ "selects": {
+  "reporting_groupid": "None",
+  "data_source_groupid": "Rubin",
+  "at_type": "PSN - Possible SN",
+  "non_detection[archiveid]": "Other",
+  "photometry[photometry_group][0][flux_units]": "ABMag",
+  "photometry[photometry_group][0][filter_value]": "g-LSST",
+  "photometry[photometry_group][0][instrument_value]": "Rubin - LSSTCam"
+ }
+}

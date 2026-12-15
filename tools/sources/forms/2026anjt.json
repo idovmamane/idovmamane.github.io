@@ -1,0 +1,27 @@
+{
+ "tns_name": "2026anjt",
+ "dia_object_id": "171141218456043619",
+ "fields": {
+  "ra[value]": "64.264061",
+  "decl[value]": "-48.324647",
+  "reporter": "Idov Mamane",
+  "discovery_datetime": "2026-10-30 03:23:14",
+  "internal_name": "LSST-AP-DO-171141218456043619",
+  "remarks": "Found in the public Rubin/LSST alert stream (ALeRCE and Fink brokers), Euclid Deep Field South. Long-lived blue transient on a very faint compact host. 37 detections on 17 nights from 2026-10-30 to 2026-12-08 in g, r, i, z, all positive, median real/bogus 0.99, no dipole flag, position stable to 0.07 arcsec. Already present in the first Rubin visit of this field (2026-10-30: g = 23.25 +/- 0.11, 23.11 +/- 0.10); it rose to g = 22.73, r = 22.85, i = 22.98 on Nov 5-9 and has stayed on a plateau for 5 weeks: r = 22.77 (Nov 11-15), 22.81 (Nov 30-Dec 1), 22.87 +/- 0.04 (Dec 6-8). Slow cooling: g fades (22.83, then 22.94 on Nov 30-Dec 1) while i and z brighten slightly (i = 22.69 on Nov 30-Dec 1, z = 22.67 on Dec 6-8); g-r from -0.12 to +0.13 in 25 days. No significant variation within a night. Host: point-like source at 0.04 arcsec in Legacy DR10 (g=24.58, r=24.56, i=24.19, z=23.50), also compact in Euclid Q1; the Rubin template fluxes agree, so the transient is about 2 mag brighter than its host in g, r and i. Legacy DR8 photo-z of the host: 1.4 +/- 0.7 (poorly constrained). No source within 4 arcsec in 4XMM-DR13, Milliquas or MORX. ALeRCE stamp classifier: bogus. Slowly evolving supernova candidate (Type II/IIn, or superluminous if the host is at z of order 1); an AGN flare is not excluded.",
+  "non_detection[archival_remarks]": "No measured non-detection: the object is already detected in the first visit of this field in the public Rubin alert stream (2026-10-30). Legacy Survey DR10 images (2013-2019) and the Rubin template show only the faint host (r = 24.6).",
+  "photometry[photometry_group][0][obsdate]": "2026-10-30 03:23:14",
+  "photometry[photometry_group][0][flux]": "23.25",
+  "photometry[photometry_group][0][flux_error]": "0.11",
+  "photometry[photometry_group][0][exptime]": "30",
+  "photometry[photometry_group][0][observer]": "Robot"
+ },
+ "selects": {
+  "reporting_groupid": "None",
+  "data_source_groupid": "Rubin",
+  "at_type": "PSN - Possible SN",
+  "non_detection[archiveid]": "Other",
+  "photometry[photometry_group][0][flux_units]": "ABMag",
+  "photometry[photometry_group][0][filter_value]": "g-LSST",
+  "photometry[photometry_group][0][instrument_value]": "Rubin - LSSTCam"
+ }
+}

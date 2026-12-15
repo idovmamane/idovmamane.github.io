@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data and methods · IMTC</title>
+<meta name="description" content="Sources, selection, photometry conventions, limitations, data dictionary, downloads and credits of the Idov Mamane Transient Catalog.">
+<meta name="author" content="Idov Mamane">
+
+<link rel="canonical" href="https://idovmamane.github.io/methods/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Idov Mamane Transient Catalog">
+<meta property="og:title" content="Data and methods · IMTC">
+<meta property="og:description" content="Sources, selection, photometry conventions, limitations, data dictionary, downloads and credits of the Idov Mamane Transient Catalog.">
+<meta property="og:url" content="https://idovmamane.github.io/methods/">
+<meta property="og:image" content="https://idovmamane.github.io/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Light curve of SN 2026ajpf from the Idov Mamane Transient Catalog">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f5f4ef" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0a0e1a" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/site.css">
+<script>try{var t=localStorage.getItem("imtc-theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap">
+<a class="brand" href="../"><b>IMTC</b><span>Idov Mamane Transient Catalog</span></a>
+<nav class="nav" aria-label="Main"><a href="../discoveries/">Discoveries</a><a href="../atlas/">Sky Atlas</a><a href="../research/">Research</a><a href="../methods/" aria-current="page">Data &amp; Methods</a><a href="../certificates/">Certificates</a><a href="../about/">About</a></nav>
+<button class="theme-btn" type="button" aria-label="Switch between light and dark theme" title="Light / dark">
+<svg class="sun" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="3" fill="currentColor"/><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3 3l1.4 1.4M11.6 11.6 13 13M3 13l1.4-1.4M11.6 4.4 13 3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+<svg class="moon" viewBox="0 0 16 16" aria-hidden="true"><path d="M13.2 9.8A5.6 5.6 0 0 1 6.2 2.8a5.6 5.6 0 1 0 7 7Z" fill="currentColor"/></svg>
+</button>
+</div></header>
+<main id="main">
+<div class="wrap page-head"><p class="eyebrow">Data &amp; Methods</p><h1>Data and methods</h1><p class="lede">Where the data come from, how candidates are selected and reported, what the files contain, and what the catalogue cannot tell you.</p></div><div class="wrap"><div class="prose">
+
+<h2 id="status">Three levels of confidence</h2>
+<p>Every statement about an object belongs to one of three levels, and the site keeps them apart.</p>
+<ul>
+<li><strong>Confirmed.</strong> The object has been classified from a spectrum and the classification is published on the Transient Name Server (TNS). The team who took the spectrum is credited on the object page. 1 of 43 objects.</li>
+<li><strong>Candidate.</strong> The object has been reported to the TNS and received an “AT” designation. It is a real, stationary source that appeared or brightened; its nature is not established. 42 of 43 objects.</li>
+<li><strong>Research hypothesis.</strong> My interpretation of a candidate (for example “tidal disruption event candidate”). It is shown in a dashed box, it is not a classification, and it may be wrong.</li>
+</ul>
+<p>“Possibly nuclear” is not a fourth level: it is the type under which a candidate was reported (TNS type NUC) when it coincides with the centre of a galaxy.</p>
+
+<h2 id="sources">Data sources</h2>
+<p>All objects were found in the public alert stream of the NSF–DOE Vera C. Rubin Observatory: difference-image detections from the LSST Camera on the Simonyi Survey Telescope, distributed within minutes of each exposure. The alerts are read through two community brokers. <a href="https://fink-broker.org/" rel="noopener">Fink</a> provides classification tags used for a first selection. <a href="https://alerce.science/" rel="noopener">ALeRCE</a> gives access to every alert of a night and to forced photometry; the light curves published here were downloaded from its public API on 2026-12-15.</p>
+<p>The objects come from the deep-drilling fields (COSMOS, ECDFS, EDFS, ELAIS-S1) and from the part of the wide survey observed between 30 October and 15 November 2026.</p>
+
+<h2 id="search">How the candidates are found</h2>
+<p>The search starts from the complete list of alert objects, not from a classifier. A few simple tests on positions and light curves reduce that list to a small number of candidates, and each of them is then examined one by one. The figures below describe the searches run up to 2026-12-15.</p>
+<ol>
+<li><strong>Census of the alerts.</strong> For each night, every alert object is listed from ALeRCE with its first and last detection, its number of detections and its mean position; the number of objects received is checked against the number announced by the service. The first search, in November 2026, started instead from the alerts tagged by Fink. Classifier labels are recorded but they do not decide: a stamp classifier judges one faint image at a time. Of the sixteen most recent objects of this catalogue (IMTC-028 to IMTC-043), six carry the label “bogus” from the ALeRCE stamp classifier (a beta version), three of them in spite of more than twenty detections on fourteen or more different CCDs (<a href="../objects/2026anky/">AT 2026anky</a>, <a href="../objects/2026ankt/">AT 2026ankt</a>, <a href="../objects/2026anku/">AT 2026anku</a>).</li>
+<li><strong>Repetition at a fixed position.</strong> A source is considered only when it has been detected several times, in different exposures and usually on different CCDs, always as a positive residual, at a position stable to a fraction of an arcsecond (0.05 to 0.2″ rms for most objects of this catalogue). Cosmic rays, satellite trails, optical ghosts and detector defects do not come back at the same sky position in different exposures. Subtraction residuals on stars and galaxy cores can: they are dealt with in the checks below.</li>
+<li><strong>Three light-curve searches.</strong> <em>New sources:</em> the first detection must follow earlier visits of the same area that gave no alert at that position, so that the source is new and not merely newly covered. <em>Slow sources:</em> always positive, followed over weeks, rising or declining smoothly; the nightly means of each band give the rise time, the ratio of the maximum to the first night and the colour near maximum. <em>Young sources:</em> first seen during the last one or two nights, or still rising; the rate of rise between neighbouring nights in the same band and the colours (<i>u</i> − <i>r</i>, <i>g</i> − <i>r</i>, <i>g</i> − <i>i</i>) point to the youngest and bluest ones.</li>
+<li><strong>Single-night sources and moving objects.</strong> COSMOS lies near the ecliptic and is crossed by more than a thousand asteroids in a night: a new source seen on one night only is most often one of them. A straight-line motion is therefore fitted to the detections of every such object, and its position is compared with the known solar-system bodies (JPL Small-Body Identification service, as seen from Rubin). An example: in COSMOS on 15 December 2026, a series of nearly two hours produced 8925 new alert objects; 1712 had three detections or more, with a median apparent motion of 15″ per hour; 226 were followed for eight minutes or more, and 17 of those moved by less than 2″ per hour. Eight drifted at about 1″ per hour, as distant solar-system bodies do; nine showed no significant motion. Six of the nine coincided with a star, a quasar-like point source, a galaxy nucleus or a source already present in the template; the other three were reported less than four hours after their first image (<a href="../objects/2026anlc/">AT 2026anlc</a>, <a href="../objects/2026anld/">AT 2026anld</a>, <a href="../objects/2026anle/">AT 2026anle</a>).</li>
+</ol>
+
+<h2 id="vetting">Checks before a report</h2>
+<p>A candidate is kept only if it is a positive, point-like source in the difference images, stationary to a fraction of an arcsecond over all its detections, and absent from archival catalogues as a star. Before a report, the following are examined:</p>
+<ul>
+<li><strong>The detections.</strong> The light curve in all bands, with the real/bogus score and the flags of each detection, the CCD of each exposure and the scatter of the positions. The first detection quoted in a report is read from both brokers.</li>
+<li><strong>The images.</strong> The science, template and difference stamps. The residual must be a single positive peak: a negative lobe beside it betrays a registration error or a star with a high proper motion.</li>
+<li><strong>What lies at the position.</strong> Legacy Surveys DR10 (which includes Gaia) within 6″, and Gaia DR3 and DES DR2 for some objects: a point source means a variable star or a quasar, a galaxy is a possible host. When nothing is catalogued, the flux of the Rubin template at the position, given in each alert, limits the brightness of any host.</li>
+<li><strong>The offset from a galaxy core.</strong> For a source close to the centre of a galaxy, the distance between the residual and the core is measured on the Rubin template stamp of each alert, in the same pixel frame, without relying on catalogue astrometry. A residual that sits on the core may be variability of the nucleus: the source is then reported as possibly nuclear, or discarded after the next check.</li>
+<li><strong>Known active nuclei.</strong> X-ray catalogues (4XMM-DR13, XMM-SERVS, Chandra COSMOS-Legacy, the Chandra Source Catalog, eRASS1), active-nucleus catalogues (Milliquas, MORX) and AllWISE colours.</li>
+<li><strong>Earlier coverage.</strong> The public stream gives, with rare exceptions, no photometry before a first detection. Whether a position was observed earlier, and how deeply, is reconstructed from the measurements of neighbouring alert objects within 150″ (detections and forced photometry): for each earlier night and band they give the number of visits of the area and, from their flux uncertainties, the 5σ depth of those visits. Other alert objects within 4″ are listed too: earlier alerts at the same place can reveal a recurrent subtraction residual or a variable source.</li>
+<li><strong>Host redshift.</strong> From Legacy Surveys, COSMOS2020, Euclid Q1, SDSS or Zou et al. (2022).</li>
+<li><strong>The TNS.</strong> The public TNS catalogue and its hourly updates, then a search within 10″ on the TNS immediately before submission.</li>
+</ul>
+<p>Not every check was applied to every object; the remarks of each report, reproduced on the object pages, say what was verified in that case. The reasons for which candidates are discarded are listed in the <a href="../research/#rejected">research notes</a>.</p>
+<p>The selection is neither complete nor uniform. The catalogue is a list of individual objects, not a statistical sample, and should not be used to derive rates.</p>
+
+<h2 id="reporting">Reporting</h2>
+<p>Each report is submitted to the TNS under my name, following the <a href="https://prompt-products.lsst.io/cite.html" rel="noopener">Rubin guidelines</a>: instrument LSSTCam, LSST filters, and the internal name <span class="mono">LSST-AP-DO-</span> followed by the Rubin <span class="mono">diaObjectId</span>. The discovery date is the time of the first Rubin detection. The public alert stream gives, with rare exceptions, no photometry before a first detection, so the reports carry no measured last non-detection; the remarks state when the position was last observed without an alert.</p>
+
+<h2 id="photometry">Photometry</h2>
+<p>Fluxes are point-spread-function fluxes measured by the Rubin pipelines on difference images (new image minus template), in nanojanskys. Magnitudes are AB, <i>m</i> = 31.4 − 2.5 log<sub>10</sub>(<i>f</i> / nJy). Rubin time stamps are TAI; dates on this site are UTC (TAI − 37 s).</p>
+<ul>
+<li><strong>Per visit.</strong> One row per exposure. When an exposure has both an alert measurement and a forced measurement, the alert measurement is kept. The file contains 3210 measurements, of which 2006 triggered an alert.</li>
+<li><strong>Nightly means.</strong> Inverse-variance weighted mean flux per band and per night. These are the points plotted on the site, except for objects observed on a single night, which are plotted visit by visit.</li>
+<li><strong>Outliers.</strong> On a night with five visits or more in a band, a visit whose flux lies more than 5σ from the median of that night is flagged in the per-visit file (column <span class="mono">outlier</span>) and left out of the nightly mean; σ is the error of the visit, or the robust scatter of the night when that is larger. Nothing is flagged when more than a tenth of the visits of a night disagree, since that points to a variable source rather than to a few bad measurements. A forced measurement is also flagged when it is more than five times brighter than the brightest alert of the object, at more than 20σ, in a visit that issued no alert: a source that bright would have triggered one, so the value comes from a defect in that exposure and not from the transient.</li>
+<li><strong>Upper limits.</strong> A measurement with a signal-to-noise ratio below 3 is given as a 3σ upper limit.</li>
+<li><strong>Errors.</strong> Statistical errors from the pipeline. For the brightest points they are below 0.01 mag, less than the true uncertainty, which includes calibration and template subtraction.</li>
+</ul>
+<p>As a consistency check, in the 103 night-and-band groups with five visits or more the scatter of the single measurements agrees with the quoted errors (median reduced χ² = 1.06). 2 measurements out of 3210 were flagged as outliers and left out.</p>
+<p>Because the fluxes are differences from a template, a source on a galaxy nucleus is measured relative to the nucleus as it was when the template was built. No correction for Galactic or host extinction is applied.</p>
+
+<h2 id="hosts">Host galaxies and redshifts</h2>
+<p>The host given for an object is the catalogued galaxy that most plausibly contains it, with its angular offset. Almost all redshifts are photometric, quoted with their source. They can be badly wrong, especially for faint dwarf galaxies: for SN 2026ajpf the photometric value was 0.52 and the spectroscopic one is 0.11.</p>
+
+<h2 id="absmag">Absolute magnitudes</h2>
+<p>Where an absolute magnitude is quoted, it is <i>M</i> = <i>m</i> − <i>μ</i>(<i>z</i>) + 2.5 log<sub>10</sub>(1 + <i>z</i>), with the distance modulus <i>μ</i> of a flat ΛCDM cosmology (<i>H</i><sub>0</sub> = 70 km s<sup>−1</sup> Mpc<sup>−1</sup>, Ω<sub>m</sub> = 0.3). It refers to the rest-frame wavelength sampled by the observed band; there is no spectral K-correction and no extinction correction. Its uncertainty is dominated by the redshift.</p>
+
+<h2 id="limits">Limitations</h2>
+<ul>
+<li>No spectra of my own. The classifications (1 so far) come from other teams.</li>
+<li>The first Rubin detection is not the explosion date. In several areas alerts resumed on 30 October 2026 after a gap of months: an object first seen that night may be much older.</li>
+<li>Some objects have few detections, or only two nights of data.</li>
+<li>Photometry on the core of a bright galaxy can be off by a few tenths of a magnitude.</li>
+<li>This work has not been peer reviewed.</li>
+</ul>
+
+<h2 id="downloads">Downloads</h2>
+<ul class="links" style="max-width:40rem"><li><a href="../data/imtc_catalog.csv" download>Catalogue (CSV)</a><small>one row per object · 43 rows, 29 kB</small></li><li><a href="../data/imtc_catalog.json" download>Catalogue (JSON)</a><small>the same, with the report remarks, host notes and classification credits · 156 kB</small></li><li><a href="../data/imtc_photometry.csv" download>Photometry, per visit (CSV)</a><small>every Rubin measurement of every object · 3210 rows, 386 kB</small></li><li><a href="../data/imtc_photometry_nightly.csv" download>Photometry, nightly means (CSV)</a><small>the points plotted on this site · 640 rows, 59 kB</small></li><li>Per-object photometry<small>data/photometry/&lt;name&gt;.csv, linked from each object page</small></li></ul><p class="note" style="margin-top:.8rem">CSV files are UTF-8 with a header row and empty cells for missing values.</p>
+<h3>Catalogue columns</h3>
+</div>
+<div class="table-scroll" style="max-width:52rem"><table class="data"><caption class="visually-hidden">Columns of imtc_catalog.csv</caption><thead><tr><th scope="col">Column</th><th scope="col">Meaning</th></tr></thead><tbody><tr><td class="mono">imtc_id</td><td class="wrapok">Identifier in this catalogue, in order of reception by the TNS</td></tr><tr><td class="mono">designation</td><td class="wrapok">Official TNS designation with its prefix (AT: unclassified; SN: classified supernova)</td></tr><tr><td class="mono">tns_name</td><td class="wrapok">TNS name without prefix</td></tr><tr><td class="mono">status</td><td class="wrapok">confirmed (spectroscopic classification published on the TNS) or candidate</td></tr><tr><td class="mono">classification</td><td class="wrapok">TNS object type, when classified</td></tr><tr><td class="mono">redshift</td><td class="wrapok">Redshift published on the TNS, when classified</td></tr><tr><td class="mono">redshift_type</td><td class="wrapok">How that redshift was obtained</td></tr><tr><td class="mono">kind</td><td class="wrapok">Short description used on the site; for candidates this is an interpretation, not a classification</td></tr><tr><td class="mono">possibly_nuclear</td><td class="wrapok">yes when reported under the TNS type NUC (coincident with a galaxy centre)</td></tr><tr><td class="mono">ra_deg, dec_deg</td><td class="wrapok">J2000 position in decimal degrees, as reported</td></tr><tr><td class="mono">ra_hms, dec_dms</td><td class="wrapok">The same position in sexagesimal form</td></tr><tr><td class="mono">gal_l_deg, gal_b_deg</td><td class="wrapok">Galactic longitude and latitude in degrees</td></tr><tr><td class="mono">field</td><td class="wrapok">Rubin deep-drilling field, or Wide survey</td></tr><tr><td class="mono">discovery_utc, discovery_mjd</td><td class="wrapok">Time of the first Rubin detection (UTC, and MJD in UTC)</td></tr><tr><td class="mono">discovery_mag, discovery_mag_err</td><td class="wrapok">AB magnitude of the first detection and its 1-sigma error</td></tr><tr><td class="mono">discovery_filter</td><td class="wrapok">Band of the first detection</td></tr><tr><td class="mono">instrument</td><td class="wrapok">Instrument, as named by the TNS</td></tr><tr><td class="mono">at_type</td><td class="wrapok">Type under which the object was reported (PSN: possible supernova; NUC: possibly nuclear)</td></tr><tr><td class="mono">reporter, data_source</td><td class="wrapok">Reporter and discovery data source, as recorded by the TNS</td></tr><tr><td class="mono">tns_report_id, tns_received_utc</td><td class="wrapok">Number of the TNS discovery report and time of reception (UTC)</td></tr><tr><td class="mono">discovery_bibcode</td><td class="wrapok">Bibliographic code of the TNS discovery report, when assigned</td></tr><tr><td class="mono">internal_name, dia_object_id</td><td class="wrapok">Rubin designation (LSST-AP-DO-…) and the diaObjectId it contains</td></tr><tr><td class="mono">other_names</td><td class="wrapok">Names given by other groups who reported the same object later</td></tr><tr><td class="mono">n_alerts</td><td class="wrapok">Number of Rubin alerts (detections) in the photometry file</td></tr><tr><td class="mono">n_visits</td><td class="wrapok">Number of exposures with a measurement (alerts plus forced photometry)</td></tr><tr><td class="mono">n_nights</td><td class="wrapok">Number of nights with at least one alert</td></tr><tr><td class="mono">bands</td><td class="wrapok">Bands with at least one measurement</td></tr><tr><td class="mono">first_alert_utc, last_alert_utc</td><td class="wrapok">Times of the first and last alerts (UTC)</td></tr><tr><td class="mono">peak_mag, peak_band, peak_utc</td><td class="wrapok">Brightest nightly mean so far: AB magnitude, band and time</td></tr><tr><td class="mono">host_name</td><td class="wrapok">Catalogued name of the likely host galaxy, when it has one</td></tr><tr><td class="mono">host_sep_arcsec</td><td class="wrapok">Angular offset between the transient and the host centre</td></tr><tr><td class="mono">host_z, host_z_err, host_z_type, host_z_source</td><td class="wrapok">Host redshift, its error, its kind (photometric or spectroscopic) and its source</td></tr><tr><td class="mono">hypothesis</td><td class="wrapok">Research hypothesis: an unverified interpretation</td></tr><tr><td class="mono">tns_url, certificate_url</td><td class="wrapok">Official TNS object page and discovery certificate</td></tr><tr><td class="mono">status_checked_utc</td><td class="wrapok">When the official status was last read from the TNS</td></tr><tr><td class="mono">photometry_file</td><td class="wrapok">Path of the per-visit photometry of this object</td></tr><tr><td class="mono">lightcurve_as_of</td><td class="wrapok">Date at which the photometry was downloaded</td></tr></tbody></table></div>
+<div class="prose">
+<h3>Per-visit photometry columns</h3>
+</div>
+<div class="table-scroll" style="max-width:52rem"><table class="data"><caption class="visually-hidden">Columns of imtc_photometry.csv</caption><thead><tr><th scope="col">Column</th><th scope="col">Meaning</th></tr></thead><tbody><tr><td class="mono">tns_name, dia_object_id</td><td class="wrapok">TNS name and Rubin diaObjectId</td></tr><tr><td class="mono">visit</td><td class="wrapok">Rubin visit (exposure) identifier</td></tr><tr><td class="mono">band</td><td class="wrapok">LSST band: u, g, r, i, z or y</td></tr><tr><td class="mono">mjd_tai</td><td class="wrapok">Mid-exposure time, MJD in TAI as distributed by Rubin</td></tr><tr><td class="mono">utc</td><td class="wrapok">The same time in UTC (TAI − 37 s)</td></tr><tr><td class="mono">flux_njy, flux_err_njy</td><td class="wrapok">Difference-image PSF flux and its 1-sigma error, in nJy</td></tr><tr><td class="mono">snr</td><td class="wrapok">Signal-to-noise ratio</td></tr><tr><td class="mono">mag_ab, mag_err</td><td class="wrapok">AB magnitude and error, when the signal-to-noise ratio is at least 3</td></tr><tr><td class="mono">limit_3sigma_mag</td><td class="wrapok">3-sigma upper limit (AB), when it is below 3</td></tr><tr><td class="mono">kind</td><td class="wrapok">alert (the measurement triggered an alert) or forced (forced photometry at the object position)</td></tr><tr><td class="mono">reliability</td><td class="wrapok">Real/bogus score of the detection given by the Rubin pipeline, between 0 and 1 (alerts only)</td></tr><tr><td class="mono">outlier</td><td class="wrapok">1 when the measurement is set aside as an outlier (see Methods): more than 5σ from the median of its night and band (nights of five visits or more), or a forced measurement more than five times brighter than any alert of the object in a visit that issued no alert; it is left out of the nightly mean</td></tr></tbody></table></div>
+<div class="prose">
+<h3>Nightly-mean photometry columns</h3>
+</div>
+<div class="table-scroll" style="max-width:52rem"><table class="data"><caption class="visually-hidden">Columns of imtc_photometry_nightly.csv</caption><thead><tr><th scope="col">Column</th><th scope="col">Meaning</th></tr></thead><tbody><tr><td class="mono">tns_name</td><td class="wrapok">TNS name</td></tr><tr><td class="mono">night</td><td class="wrapok">Date of the night (UTC date of its start in Chile)</td></tr><tr><td class="mono">band</td><td class="wrapok">LSST band</td></tr><tr><td class="mono">mjd_utc, utc</td><td class="wrapok">Weighted mean time of the measurements</td></tr><tr><td class="mono">n_visits, n_alerts</td><td class="wrapok">Number of exposures averaged, and how many of them triggered an alert</td></tr><tr><td class="mono">n_rejected</td><td class="wrapok">Number of exposures of that night and band left out of the mean as outliers</td></tr><tr><td class="mono">flux_njy, flux_err_njy</td><td class="wrapok">Inverse-variance weighted mean flux and its error, in nJy</td></tr><tr><td class="mono">snr</td><td class="wrapok">Signal-to-noise ratio of the mean</td></tr><tr><td class="mono">mag_ab, mag_err</td><td class="wrapok">AB magnitude and error, when the signal-to-noise ratio is at least 3</td></tr><tr><td class="mono">limit_3sigma_mag</td><td class="wrapok">3-sigma upper limit (AB), when it is below 3</td></tr></tbody></table></div>
+<div class="prose">
+
+<h2 id="updates">Updates and versions</h2>
+<p>The site is generated from the data files by the scripts kept in the <span class="mono">tools/</span> directory of the repository: one script downloads the photometry again, one reads the public TNS catalogue for new classifications, and two rebuild the data files and the pages. The catalogue carries a version number; this is version 1.0.0, with light curves as of 2026-12-15. Changes are recorded in the repository.</p>
+
+<h2 id="cite">How to cite</h2>
+<p>If you use the catalogue, please cite it as:</p><p class="quote">Mamane, I. 2026, The Idov Mamane Transient Catalog (IMTC), version 1.0.0, https://idovmamane.github.io/</p><pre class="quote">@misc{imtc_2026,
+  author  = {Mamane, Idov},
+  title   = {The Idov Mamane Transient Catalog (IMTC)},
+  year    = {2026},
+  version = {1.0.0},
+  url     = {https://idovmamane.github.io/},
+}</pre><p class="note">The catalogue has no DOI yet; one will be added when a version is archived.</p><p>For an individual object, please cite its TNS discovery report as well (given on the object page), and the classification report of the team who classified it when there is one. The photometry is Rubin Observatory data: please also cite the Rubin references listed in the credits below.</p>
+
+<h2 id="credits">Credits and acknowledgments</h2>
+<p>This work is based on public data and services, with thanks to the people who build and run them.</p>
+<ul>
+<li><strong>Rubin Observatory.</strong> NSF–DOE Vera C. Rubin Observatory (2026), <i>Alert Production with the Vera C. Rubin Observatory</i>, <a href="https://doi.org/10.71929/rubin/3019817" rel="noopener">doi:10.71929/rubin/3019817</a>, and <i>Legacy Survey of Space and Time Prompt Products</i>, <a href="https://doi.org/10.71929/rubin/3020138" rel="noopener">doi:10.71929/rubin/3020138</a>; SLAC National Accelerator Laboratory &amp; NSF–DOE Vera C. Rubin Observatory (2025), <i>The LSST Camera (LSSTCam)</i>, <a href="https://doi.org/10.71929/rubin/2571927" rel="noopener">doi:10.71929/rubin/2571927</a>.</li>
+<li><strong>Brokers.</strong> Fink (Möller et al. 2021), ALeRCE (Förster et al. 2021) and Lasair.</li>
+<li><strong>Transient Name Server</strong>, the official IAU mechanism for reporting transients (Gal-Yam 2021).</li>
+<li><strong>Classification of SN 2026ajpf.</strong> P. Pessi and the GeminiClass team, with the International Gemini Observatory (TNS Classification Report 2026-4948; AstroNote 2026-351).</li>
+<li><strong>Images.</strong> DESI Legacy Imaging Surveys DR10 (Dey et al. 2019; <a href="https://www.legacysurvey.org/acknowledgment/" rel="noopener">acknowledgment</a>); sky viewer by D. Lang.</li>
+<li><strong>Catalogues.</strong> Gaia DR3 (Gaia Collaboration 2023), DES DR2 (Abbott et al. 2021), COSMOS2020 (Weaver et al. 2022), Euclid Q1 (Euclid Collaboration 2025), Zou et al. (2022), XMM-SERVS (Ni et al. 2021), 4XMM-DR13 (Webb et al. 2020), Chandra COSMOS-Legacy (Civano et al. 2016), the Chandra Source Catalog 2.0 (Evans et al. 2024), eRASS1 (Merloni et al. 2024), Milliquas and MORX (Flesch 2023, 2024), AllWISE (Cutri et al. 2013), Legacy Surveys DR8 photometric redshifts (Duncan 2022), SDSS.</li>
+<li><strong>Services.</strong> CDS, Strasbourg (Aladin Lite, SIMBAD, VizieR), the NASA/IPAC Infrared Science Archive, the JPL Solar System Dynamics Small-Body Identification service and the NASA Astrophysics Data System.</li>
+<li><strong>Typefaces.</strong> Source Serif 4 (Adobe) and IBM Plex (IBM), under the SIL Open Font License.</li>
+</ul>
+
+<h2 id="licence">Licence</h2>
+<p>The catalogue compilation, the notes, the figures and the texts of this site are released under the <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener">Creative Commons Attribution 4.0</a> licence. The underlying measurements come from the Rubin Observatory alert stream through ALeRCE, and the images from the Legacy Surveys: they remain under the terms of their providers and should be credited as above. The scripts are released under the MIT licence.</p>
+</div>
+</div>
+</main>
+<footer class="site-foot"><div class="wrap">
+<div class="cols">
+<div><h2>Idov Mamane Transient Catalog</h2>
+<p style="max-width:30rem;margin:0">Transients found in the public Rubin Observatory alert stream and reported to the IAU Transient Name Server by Idov Mamane, independent researcher. Not peer reviewed.</p></div>
+<div><h2>Catalogue</h2><ul>
+<li>Version 1.0.0, 43 objects</li>
+<li>Light curves as of 2026-12-15</li>
+<li><a href="../methods/#downloads">Download the data</a></li>
+<li><a href="../methods/#cite">How to cite</a></li></ul></div>
+<div><h2>Elsewhere</h2><ul>
+<li><a href="https://www.wis-tns.org/" rel="noopener">Transient Name Server</a></li>
+<li><a href="https://github.com/idovmamane/idovmamane.github.io">Source code and data on GitHub</a></li><li><a href="../about/">About and contact</a></li></ul></div>
+</div>
+<p class="fine">Catalogue and texts © 2026 Idov Mamane, <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener">CC BY 4.0</a>; source data remain under the terms of their providers (<a href="../methods/#credits">credits</a>). This site sets no cookies and has no analytics; the Sky Atlas loads Aladin Lite and sky images from CDS, Strasbourg.</p>
+</div></footer>
+<script src="../assets/js/site.js" defer></script>
+
+</body>
+</html>

@@ -1,0 +1,27 @@
+{
+ "tns_name": "2026ankt",
+ "dia_object_id": "171185213381542044",
+ "fields": {
+  "ra[value]": "54.380833",
+  "decl[value]": "-27.841568",
+  "reporter": "Idov Mamane",
+  "discovery_datetime": "2026-11-09 05:45:40",
+  "internal_name": "LSST-AP-DO-171185213381542044",
+  "remarks": "Found in the public Rubin/LSST alert stream (ALeRCE and Fink brokers), Extended Chandra Deep Field South. Slowly evolving transient on a very faint galaxy. 27 detections on 14 nights (2026-11-09 to 12-15), 14 different CCDs, all positive, median real/bogus 0.99, no dipole flag, position stable to 0.12 arcsec (same centroid in r, i and z). Slow rise for three weeks, then a decline (nightly means, AB): i = 23.24 +/- 0.09 (Nov 9), 23.33 (Nov 11), 22.84 (Nov 27), 22.84 (Nov 29), 22.82 +/- 0.05 (Dec 7), 23.05 (Dec 9), 23.26 +/- 0.14 (Dec 15); r = 23.17 (Nov 12), 23.02 (Nov 13), 23.03 (Nov 14), 22.69 +/- 0.08 (Nov 30), 22.99 (Dec 6), 22.98 (Dec 8), 23.42 +/- 0.18 (Dec 14); z = 23.49 (Nov 12), 23.24 (Nov 14), 22.96 (Dec 6), 22.88 (Dec 8). Colour nearly constant (r-i between -0.2 and +0.2). Clean point source in the difference images. Host: Legacy DR10 type REX at 0.12 arcsec, g=25.33, r=24.60, i=24.05, z=23.82, half-light radius 0.2 arcsec; the Rubin template fluxes agree (about 320 nJy in r, 650 nJy in i), so at maximum the transient was 9 times brighter than its host in r and 4 times in i. No usable redshift (Legacy DR8 photo-z 1.3 +/- 0.6). No Gaia source within 2.5 arcsec, no X-ray source within 15 arcsec in the XMM-Newton, Chandra and eRASS1 source catalogues, not in Milliquas or MORX, no other object within 4 arcsec in the ALeRCE Rubin database. ALeRCE stamp classifier: bogus (0.78), in spite of 27 detections on 14 CCDs. Supernova candidate.",
+  "non_detection[archival_remarks]": "No measured non-detection: the public alert stream gives no photometry before the first detection. No Rubin alert at this position in the i-band visits of the area on 2026-10-30 and 2026-11-05 (5-sigma depths about 23.2 from neighbouring alerts, i.e. no deeper than the discovery magnitude).",
+  "photometry[photometry_group][0][obsdate]": "2026-11-09 05:45:40",
+  "photometry[photometry_group][0][flux]": "23.30",
+  "photometry[photometry_group][0][flux_error]": "0.13",
+  "photometry[photometry_group][0][exptime]": "30",
+  "photometry[photometry_group][0][observer]": "Robot"
+ },
+ "selects": {
+  "reporting_groupid": "None",
+  "data_source_groupid": "Rubin",
+  "at_type": "PSN - Possible SN",
+  "non_detection[archiveid]": "Other",
+  "photometry[photometry_group][0][flux_units]": "ABMag",
+  "photometry[photometry_group][0][filter_value]": "i-LSST",
+  "photometry[photometry_group][0][instrument_value]": "Rubin - LSSTCam"
+ }
+}

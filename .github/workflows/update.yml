@@ -1,0 +1,44 @@
+# Refreshes the light curves and, on request, the official status, then pushes the result to a branch.
+# Nothing reaches main, and therefore the site, without a person merging that branch.
+name: Update catalogue
+
+on:
+  workflow_dispatch:
+    inputs:
+      tns:
+        description: "Also read the TNS catalogue (needs the repository variable TNS_MARKER_NAME)"
+        type: boolean
+        default: false
+  # To run it by itself, uncomment these two lines (every Monday at 06:30 UTC):
+  # schedule:
+  #   - cron: "30 6 * * 1"
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Download and rebuild
+        env:
+          TNS_MARKER_NAME: ${{ inputs.tns && vars.TNS_MARKER_NAME || '' }}
+        run: python3 tools/update.py
+      - name: Push the result to a branch for review
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "Nothing has changed." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          branch="update/$(date -u +%Y%m%d-%H%M)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$branch"
+          git add -A
+          git commit -m "Update light curves and status ($(date -u +%Y-%m-%d))"
+          git push origin "$branch"
+          echo "Changes are on the branch \`$branch\`. Review them, then merge into main to publish." >> "$GITHUB_STEP_SUMMARY"

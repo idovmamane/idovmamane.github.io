@@ -1,0 +1,27 @@
+{
+ "tns_name": "2026anku",
+ "dia_object_id": "171194007997644861",
+ "fields": {
+  "ra[value]": "54.317475",
+  "decl[value]": "-28.650843",
+  "reporter": "Idov Mamane",
+  "discovery_datetime": "2026-11-11 05:39:18",
+  "internal_name": "LSST-AP-DO-171194007997644861",
+  "remarks": "Found in the public Rubin/LSST alert stream (ALeRCE and Fink brokers), Extended Chandra Deep Field South. Transient on a very faint galaxy, seen rising, peaking and fading. 25 detections on 12 nights (2026-11-11 to 12-15), 14 different CCDs, all positive, median real/bogus 0.97, no dipole flag, position stable to 0.09 arcsec (same centroid in r, i and z). First detected on 2026-11-11 at i = 23.80 +/- 0.21 and 23.44 +/- 0.14 (05:39:18 and 05:39:57 UT, two CCDs). Nightly means (AB): i = 23.58 (Nov 11), 22.74 +/- 0.09 (Nov 27), 22.88 (Nov 29), 23.06 (Dec 7), 23.38 +/- 0.11 (Dec 15); r = 23.39 (Nov 12), 23.24 (Nov 14), 22.82 +/- 0.09 (Nov 30), 23.16 (Dec 6), 23.51 +/- 0.19 (Dec 14); z = 23.32 (Nov 12), 22.57 +/- 0.13 (Dec 1), 22.72 (Dec 8). Maximum around Nov 27-30, 0.8 mag above discovery, then a decline of 0.6-0.7 mag in r and i by Dec 14-15. Clean point source in the difference images. Host: Legacy DR10 type REX at 0.25 arcsec, g=25.42, r=24.66, i=23.96, z=24.07, no photometric redshift; the Rubin template fluxes agree (about 250 nJy in r, 650 nJy in i), so at maximum the transient was 10 times brighter than its host in r and 4 times in i. No Gaia source within 2.5 arcsec, no X-ray source within 15 arcsec in the XMM-Newton, Chandra and eRASS1 source catalogues, not in Milliquas or MORX, no other object within 4 arcsec in the ALeRCE Rubin database. ALeRCE stamp classifier: bogus (0.62), in spite of 25 detections on 14 CCDs. Supernova candidate.",
+  "non_detection[archival_remarks]": "No measured non-detection: the public alert stream gives no photometry before the first detection. No Rubin alert at this position in the r-band visit of the area on 2026-11-05 (5-sigma depth about 23.6 from neighbouring alerts).",
+  "photometry[photometry_group][0][obsdate]": "2026-11-11 05:39:18",
+  "photometry[photometry_group][0][flux]": "23.80",
+  "photometry[photometry_group][0][flux_error]": "0.21",
+  "photometry[photometry_group][0][exptime]": "30",
+  "photometry[photometry_group][0][observer]": "Robot"
+ },
+ "selects": {
+  "reporting_groupid": "None",
+  "data_source_groupid": "Rubin",
+  "at_type": "PSN - Possible SN",
+  "non_detection[archiveid]": "Other",
+  "photometry[photometry_group][0][flux_units]": "ABMag",
+  "photometry[photometry_group][0][filter_value]": "i-LSST",
+  "photometry[photometry_group][0][instrument_value]": "Rubin - LSSTCam"
+ }
+}

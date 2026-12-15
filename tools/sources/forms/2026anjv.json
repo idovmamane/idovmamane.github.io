@@ -1,0 +1,27 @@
+{
+ "tns_name": "2026anjv",
+ "dia_object_id": "171303936514850824",
+ "fields": {
+  "ra[value]": "8.313234",
+  "decl[value]": "-43.546979",
+  "reporter": "Idov Mamane",
+  "discovery_datetime": "2026-12-06 03:19:19",
+  "internal_name": "LSST-AP-DO-171303936514850824",
+  "remarks": "Found in the public Rubin/LSST alert stream (ALeRCE and Fink brokers), ELAIS-S1 deep field. Transient on a very faint galaxy: z = 22.84 +/- 0.21 on 2026-12-06 03:19 UT; i = 22.93, 22.87 and g = 22.45, 22.40 on Dec 7 (S/N 19 to 46); z = 22.68 on Dec 8; i = 22.23 +/- 0.09 and g = 22.25, 22.28 (+/- 0.05) on 2026-12-15 (02:01-02:21 UT). 9 detections on 4 nights, real/bogus 0.97-1.00, no dipole flag, position stable to 0.03 arcsec; clean point source in the g difference image. Blue at first (g-i = -0.47 on Dec 7), now g-i = +0.03, after brightening by 0.7 mag in i in 8 days. It lies 0.2 arcsec from a faint galaxy (Legacy DR10: type REX, g=24.56, r=24.05, i=23.93, z=23.74); the Rubin template fluxes (about 450 nJy in g and 930 nJy in i) confirm that the transient is 5 to 10 times brighter than its host. No source within 4 arcsec in 4XMM-DR13, Milliquas or MORX. No earlier Rubin alert at this position since October 2025. ALeRCE stamp classifier: bogus (0.95). Supernova candidate.",
+  "non_detection[archival_remarks]": "No measured non-detection: the public alert stream gives no photometry before the first detection. No Rubin alert at this position in the visits of 2026-11-27 to 2026-11-30 (5-sigma depths from neighbouring alerts: r about 24.3 on Nov 28, i about 23.3 on Nov 29).",
+  "photometry[photometry_group][0][obsdate]": "2026-12-06 03:19:19",
+  "photometry[photometry_group][0][flux]": "22.84",
+  "photometry[photometry_group][0][flux_error]": "0.21",
+  "photometry[photometry_group][0][exptime]": "30",
+  "photometry[photometry_group][0][observer]": "Robot"
+ },
+ "selects": {
+  "reporting_groupid": "None",
+  "data_source_groupid": "Rubin",
+  "at_type": "PSN - Possible SN",
+  "non_detection[archiveid]": "Other",
+  "photometry[photometry_group][0][flux_units]": "ABMag",
+  "photometry[photometry_group][0][filter_value]": "z-LSST",
+  "photometry[photometry_group][0][instrument_value]": "Rubin - LSSTCam"
+ }
+}

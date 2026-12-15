@@ -1,0 +1,27 @@
+{
+ "tns_name": "2026ankx",
+ "dia_object_id": "171141216569131080",
+ "fields": {
+  "ra[value]": "51.884237",
+  "decl[value]": "-28.757845",
+  "reporter": "Idov Mamane",
+  "discovery_datetime": "2026-10-30 03:15:01",
+  "internal_name": "LSST-AP-DO-171141216569131080",
+  "remarks": "Found in the public Rubin/LSST alert stream (ALeRCE and Fink brokers), Extended Chandra Deep Field South. Fading transient on a very faint host, already present and at its brightest on the first night of this season in the alert stream. 32 detections on 13 nights (2026-10-30 to 12-15), 19 CCDs, all positive, median real/bogus 0.99, no dipole flag, position stable to 0.07 arcsec (same centroid in r, i and z). Four i-band detections within one minute on 2026-10-30 (03:15:01 to 03:16:02 UT): i = 22.00, 21.98, 21.84, 21.88 (+/- 0.07). Steady decline since (nightly means, AB): i = 21.92 (Oct 30), 22.05 (Nov 5), 22.37 (Nov 9), 22.85 (Nov 27), 23.55 (Dec 7), 23.64 +/- 0.14 (Dec 15); r = 22.39 (Nov 5), 22.82 (Nov 12), 23.50 (Nov 30), 24.32 +/- 0.18 (Dec 8). It has faded by 1.7 mag in i in 46 days and by 1.9 mag in r in 33 days, reddening from r-i = +0.3 to +0.7. Host: point-like source at 0.16 arcsec in Legacy DR10 (g=25.54, r=24.41, i=24.64, z=24.28), with a second faint galaxy 1.2 arcsec away (r=24.98); the Rubin template fluxes agree (about 470 nJy in r, 610 nJy in i), so on Oct 30 the transient was 10 times brighter than its host in i. No usable redshift. No Gaia source within 2.5 arcsec, no X-ray source within 15 arcsec in the XMM-Newton, Chandra and eRASS1 source catalogues, not in Milliquas or MORX, no other object within 4 arcsec in the ALeRCE Rubin database. ALeRCE stamp classifier: SN (0.72). Supernova candidate, discovered after maximum.",
+  "non_detection[archival_remarks]": "No measured non-detection: the object is already detected, at its brightest, on the first night on which this field appears in the public Rubin alert stream this season (2026-10-30). No object within 4 arcsec of this position among the earlier Rubin alerts held by ALeRCE (since January 2026). Legacy Survey DR10 and the Rubin template show only the faint host (r = 24.4).",
+  "photometry[photometry_group][0][obsdate]": "2026-10-30 03:15:01",
+  "photometry[photometry_group][0][flux]": "22.00",
+  "photometry[photometry_group][0][flux_error]": "0.08",
+  "photometry[photometry_group][0][exptime]": "30",
+  "photometry[photometry_group][0][observer]": "Robot"
+ },
+ "selects": {
+  "reporting_groupid": "None",
+  "data_source_groupid": "Rubin",
+  "at_type": "PSN - Possible SN",
+  "non_detection[archiveid]": "Other",
+  "photometry[photometry_group][0][flux_units]": "ABMag",
+  "photometry[photometry_group][0][filter_value]": "i-LSST",
+  "photometry[photometry_group][0][instrument_value]": "Rubin - LSSTCam"
+ }
+}

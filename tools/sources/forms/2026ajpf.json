@@ -1,0 +1,27 @@
+{
+ "tns_name": "2026ajpf",
+ "dia_object_id": "171194008855904310",
+ "fields": {
+  "ra[value]": "60.671205",
+  "decl[value]": "-47.921664",
+  "reporter": "Idov Mamane",
+  "discovery_datetime": "2026-11-11 05:47:42",
+  "internal_name": "LSST-AP-DO-171194008855904310",
+  "remarks": "Found in the public Rubin/LSST alert stream (Fink broker). Deep field EDFS. 4 detections on 3 nights, rising fast: g=24.04 (Nov 11.24 UT), r=23.26 (Nov 12.22), r=22.00 and z=22.32 (Nov 14.20). Position stable to 0.1 arcsec. 0.3 arcsec from the centre of a faint anonymous galaxy (Legacy Survey DR10 r=23.1, photo-z 0.52+/-0.12, no spec-z); the transient is now about 1 mag brighter than the galaxy. No point source at this position in Gaia DR3, DES DR2 or Legacy Survey DR10.",
+  "non_detection[archival_remarks]": "No measured non-detection: the public alert stream provides no photometry before the first detection. No earlier Rubin alert at this position (first alert 2026-11-11), in a deep field with alerts on many earlier nights. Rubin templates built from 2025 Jul-Dec images.",
+  "photometry[photometry_group][0][obsdate]": "2026-11-11 05:47:42",
+  "photometry[photometry_group][0][flux]": "24.04",
+  "photometry[photometry_group][0][flux_error]": "0.12",
+  "photometry[photometry_group][0][exptime]": "30",
+  "photometry[photometry_group][0][observer]": "Robot"
+ },
+ "selects": {
+  "reporting_groupid": "None",
+  "data_source_groupid": "Rubin",
+  "at_type": "PSN - Possible SN",
+  "non_detection[archiveid]": "Other",
+  "photometry[photometry_group][0][flux_units]": "ABMag",
+  "photometry[photometry_group][0][filter_value]": "g-LSST",
+  "photometry[photometry_group][0][instrument_value]": "Rubin - LSSTCam"
+ }
+}

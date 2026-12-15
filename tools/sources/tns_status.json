@@ -1,0 +1,131 @@
+{
+ "_comment": "Official TNS status of each object, with the date and the source of the check. Updated by tools/update_tns_status.py.",
+ "default": {
+  "prefix": "AT",
+  "type": "",
+  "redshift": "",
+  "other_names": [],
+  "discovery_bibcode": "",
+  "classification": null
+ },
+ "batches": {
+  "2026-11-14": {
+   "checked_utc": "2026-12-14 00:00",
+   "source": "TNS public catalogue (daily CSV)",
+   "discovery_bibcode": "2026TNSTR4637....1M"
+  },
+  "2026-12-14": {
+   "checked_utc": "2026-12-14 23:53",
+   "source": "TNS public object page, read after submission"
+  },
+  "2026-12-15": {
+   "checked_utc": "2026-12-15 03:18",
+   "source": "TNS public object page, read after submission"
+  }
+ },
+ "objects": {
+  "2026ajpf": {
+   "prefix": "SN",
+   "type": "SN Ia",
+   "redshift": "0.11",
+   "redshift_type": "spectroscopic (spectral matching)",
+   "other_names": [
+    "GOTO26mxc",
+    "ATLAS26onl"
+   ],
+   "checked_utc": "2026-12-15 03:30",
+   "source": "TNS public object page",
+   "classification": {
+    "type": "SN Ia",
+    "redshift": "0.11",
+    "spectrum": "Gemini-South / GMOS-S, 2026-12-04",
+    "group": "GeminiClass",
+    "classifiers": "P. Pessi (NCBJ), A. Cikota (NSF NOIRLab/Gemini), R. Durgesh, P. Candia, L. Magill, R. Cartier, E. Ishida, S. Panda, J.-E. Heo, P. King, C. Cardenas Uribe, J. Carcamo, V. Kalari, V. Firpo, R. Ruiz-Carmona, S. Cikota",
+    "report": "TNS Classification Report 2026-4948",
+    "bibcode": "2026TNSCR4948....1P",
+    "received_utc": "2026-12-04 17:46:19",
+    "astronote": "TNS AstroNote 2026-351, \"Transient Classification with Gemini\" (Pessi et al.)",
+    "astronote_bibcode": "2026TNSAN.351....1P",
+    "astronote_url": "https://www.wis-tns.org/astronotes/astronote/2026-351"
+   },
+   "later_reports": [
+    {
+     "group": "GOTO",
+     "name": "GOTO26mxc",
+     "received_utc": "2026-11-29 18:23:23",
+     "note": "L = 19.41 on 2026-11-29 (GOTO, with the Kilonova Seekers citizen-science project)"
+    },
+    {
+     "group": "ATLAS",
+     "name": "ATLAS26onl",
+     "received_utc": "2026-12-03 15:43:29",
+     "note": "cyan = 18.68 on 2026-12-02 (ATLAS)"
+    }
+   ]
+  },
+  "2026ankm": {
+   "checked_utc": "2026-12-15 08:25",
+   "source": "TNS reply to the discovery report"
+  },
+  "2026ankn": {
+   "checked_utc": "2026-12-15 08:27",
+   "source": "TNS reply to the discovery report"
+  },
+  "2026anko": {
+   "checked_utc": "2026-12-15 08:29",
+   "source": "TNS reply to the discovery report"
+  },
+  "2026ankp": {
+   "checked_utc": "2026-12-15 08:35",
+   "source": "TNS reply to the discovery report"
+  },
+  "2026ankq": {
+   "checked_utc": "2026-12-15 08:35",
+   "source": "TNS reply to the discovery report"
+  },
+  "2026ankr": {
+   "checked_utc": "2026-12-15 08:35",
+   "source": "TNS reply to the discovery report"
+  },
+  "2026anks": {
+   "checked_utc": "2026-12-15 08:36",
+   "source": "TNS reply to the discovery report"
+  },
+  "2026ankt": {
+   "checked_utc": "2026-12-15 08:36",
+   "source": "TNS reply to the discovery report"
+  },
+  "2026anku": {
+   "checked_utc": "2026-12-15 08:36",
+   "source": "TNS reply to the discovery report"
+  },
+  "2026ankv": {
+   "checked_utc": "2026-12-15 08:36",
+   "source": "TNS reply to the discovery report"
+  },
+  "2026ankw": {
+   "checked_utc": "2026-12-15 08:36",
+   "source": "TNS reply to the discovery report"
+  },
+  "2026ankx": {
+   "checked_utc": "2026-12-15 08:36",
+   "source": "TNS reply to the discovery report"
+  },
+  "2026anky": {
+   "checked_utc": "2026-12-15 08:36",
+   "source": "TNS reply to the discovery report"
+  },
+  "2026anlc": {
+   "checked_utc": "2026-12-15 09:06",
+   "source": "TNS reply to the discovery report"
+  },
+  "2026anld": {
+   "checked_utc": "2026-12-15 09:06",
+   "source": "TNS reply to the discovery report"
+  },
+  "2026anle": {
+   "checked_utc": "2026-12-15 09:06",
+   "source": "TNS reply to the discovery report"
+  }
+ }
+}

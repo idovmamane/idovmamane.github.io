@@ -1,0 +1,27 @@
+{
+ "tns_name": "2026anld",
+ "dia_object_id": "171343536453583642",
+ "fields": {
+  "ra[value]": "148.741873",
+  "decl[value]": "3.093487",
+  "reporter": "Idov Mamane",
+  "discovery_datetime": "2026-12-15 05:57:33",
+  "internal_name": "LSST-AP-DO-171343536453583642",
+  "remarks": "Found in the public Rubin/LSST alert stream (ALeRCE and Fink brokers), COSMOS deep field. New source 0.6 arcsec from the centre of a faint galaxy, found on its first night. 8 detections in i on 2026-12-15 between 05:57 and 07:13 UT, on 7 different CCDs, S/N 5.6-7.2, all positive, real/bogus 0.67-0.99, no dipole or pixel flag. Forced photometry in the 24 following visits: mean i = 23.34 +/- 0.05, constant over 70 min (chi2 25 for 23 dof); the alert magnitudes (22.9-23.3) are biased bright by the detection threshold. Position stable to 0.15 arcsec; no motion (0.09 +/- 0.14 arcsec/h over 75 min); no known solar-system body within 1 arcmin (JPL). Host: Legacy DR10 type EXP, g=24.87, r=24.17, i=23.78, z=23.75, half-light radius 0.52 arcsec, 0.58 arcsec away; the same offset (median 0.6 arcsec) is measured on the Rubin template stamps. The transient is 1.5 times brighter than the whole host in i and about twice the template flux at its position (620-840 nJy). No redshift for the host. Clean point source in the difference images, no negative lobe. No other Legacy DR10 source within 6 arcsec, no X-ray source within 15 arcsec in the XMM-Newton, Chandra and eRASS1 source catalogues, not in Milliquas or MORX, no other object within 4 arcsec in the ALeRCE Rubin database (alerts since January 2026). ALeRCE stamp classifier: bogus (0.90), in spite of 8 detections on 7 CCDs. Young supernova candidate. Single night so far.",
+  "non_detection[archival_remarks]": "No measured non-detection: the public alert stream gives no photometry before the first detection. No Rubin alert at this position in the visits of the area on 2026-12-08 (14 visits in i, 5-sigma depth about 23.7 from neighbouring alerts; 14 visits in r, depth about 24.1), the only earlier night on which neighbouring alerts show this position covered.",
+  "photometry[photometry_group][0][obsdate]": "2026-12-15 05:57:33",
+  "photometry[photometry_group][0][flux]": "23.02",
+  "photometry[photometry_group][0][flux_error]": "0.17",
+  "photometry[photometry_group][0][exptime]": "30",
+  "photometry[photometry_group][0][observer]": "Robot"
+ },
+ "selects": {
+  "reporting_groupid": "None",
+  "data_source_groupid": "Rubin",
+  "at_type": "PSN - Possible SN",
+  "non_detection[archiveid]": "Other",
+  "photometry[photometry_group][0][flux_units]": "ABMag",
+  "photometry[photometry_group][0][filter_value]": "i-LSST",
+  "photometry[photometry_group][0][instrument_value]": "Rubin - LSSTCam"
+ }
+}

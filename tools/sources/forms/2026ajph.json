@@ -1,0 +1,27 @@
+{
+ "tns_name": "2026ajph",
+ "dia_object_id": "171193975782768697",
+ "fields": {
+  "ra[value]": "9.731851",
+  "decl[value]": "-45.748919",
+  "reporter": "Idov Mamane",
+  "discovery_datetime": "2026-11-11 02:25:11",
+  "internal_name": "LSST-AP-DO-171193975782768697",
+  "remarks": "Found in the public Rubin/LSST alert stream (Fink broker). Deep field ELAIS-S1. 2 g-band detections on 2 nights, rising: g=23.18 (Nov 11.10 UT), g=22.40 (Nov 13.11); no other band yet. Position stable to 0.06 arcsec. 0.37 arcsec from a faint Legacy Survey DR10 source (type REX, g=24.3, r=24.1, no redshift); the transient is about 2 mag brighter than it. No Gaia DR3 source within 20 arcsec; no SIMBAD or VSX object within 30 arcsec.",
+  "non_detection[archival_remarks]": "No measured non-detection: the public alert stream provides no photometry before the first detection. No earlier Rubin alert at this position (first alert 2026-11-11); a g-band visit on 2026-11-09 02:18 UT covering the position produced no alert (indicative 5-sigma depth g~24.3, not measured). Rubin template built from 2025 Jul-Nov images.",
+  "photometry[photometry_group][0][obsdate]": "2026-11-11 02:25:11",
+  "photometry[photometry_group][0][flux]": "23.18",
+  "photometry[photometry_group][0][flux_error]": "0.08",
+  "photometry[photometry_group][0][exptime]": "30",
+  "photometry[photometry_group][0][observer]": "Robot"
+ },
+ "selects": {
+  "reporting_groupid": "None",
+  "data_source_groupid": "Rubin",
+  "at_type": "PSN - Possible SN",
+  "non_detection[archiveid]": "Other",
+  "photometry[photometry_group][0][flux_units]": "ABMag",
+  "photometry[photometry_group][0][filter_value]": "g-LSST",
+  "photometry[photometry_group][0][instrument_value]": "Rubin - LSSTCam"
+ }
+}

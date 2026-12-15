@@ -1,0 +1,27 @@
+{
+ "tns_name": "2026anjo",
+ "dia_object_id": "171339190266495000",
+ "fields": {
+  "ra[value]": "150.499058",
+  "decl[value]": "1.389111",
+  "reporter": "Idov Mamane",
+  "discovery_datetime": "2026-12-14 07:37:33",
+  "internal_name": "LSST-AP-DO-171339190266495000",
+  "remarks": "Found in the public Rubin/LSST alert stream (Fink and ALeRCE brokers). New source on 2026-12-14: 5 detections in 11 minutes (07:37-07:49 UT) on four different CCDs, u = 23.01, 22.93, 22.88, 23.10 and r = 23.42 (AB, S/N 6.9 to 8.5), constant within the errors. Very blue: u-r = -0.44 +/- 0.17. Position stable to 0.05 arcsec, no trail: not a solar-system object (2 mag bluer than sunlight). Clean point source in the u and r difference images; template flux at this position about 275 nJy in u and 1170 nJy in r (outskirts of a galaxy). It lies 3.1 arcsec from the centre of a disc galaxy (Legacy Survey DR10: type EXP, g=21.47, r=20.78, i=20.54, z=20.40, half-light radius 1.5 arcsec). No point source in Legacy DR10 (which includes Gaia) within 6 arcsec, and no other object within 4 arcsec in the ALeRCE Rubin database (since January 2026). It was not seen when the area was observed on Dec 6-9, which suggests that it appeared within about 6 days before discovery. Hot, young extragalactic transient candidate (infant supernova or fast blue transient). Only one night of data so far: a long flare from an undetected faint star is not excluded.",
+  "non_detection[archival_remarks]": "No measured non-detection: the public alert stream gives no photometry before the first detection. No earlier Rubin alert at this position; alerts from neighbouring objects show r-band visits of this area on 2026-12-06 and 2026-12-08 with a 5-sigma depth near 23.9.",
+  "photometry[photometry_group][0][obsdate]": "2026-12-14 07:37:33",
+  "photometry[photometry_group][0][flux]": "23.01",
+  "photometry[photometry_group][0][flux_error]": "0.15",
+  "photometry[photometry_group][0][exptime]": "38",
+  "photometry[photometry_group][0][observer]": "Robot"
+ },
+ "selects": {
+  "reporting_groupid": "None",
+  "data_source_groupid": "Rubin",
+  "at_type": "PSN - Possible SN",
+  "non_detection[archiveid]": "Other",
+  "photometry[photometry_group][0][flux_units]": "ABMag",
+  "photometry[photometry_group][0][filter_value]": "u-LSST",
+  "photometry[photometry_group][0][instrument_value]": "Rubin - LSSTCam"
+ }
+}

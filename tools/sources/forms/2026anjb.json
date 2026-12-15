@@ -1,0 +1,27 @@
+{
+ "tns_name": "2026anjb",
+ "dia_object_id": "171202834976997382",
+ "fields": {
+  "ra[value]": "150.454122",
+  "decl[value]": "3.048819",
+  "reporter": "Idov Mamane",
+  "discovery_datetime": "2026-11-13 07:57:04",
+  "internal_name": "LSST-AP-DO-171202834976997382",
+  "remarks": "Found in the public Rubin/LSST alert stream (Fink and ALeRCE brokers). 164 detections on 6 nights (Nov 13 to Dec 14). g=23.80 (Nov 13); g=22.9-23.0, u=22.99, r=22.92 (Dec 6-9); u=22.64, r=22.65 (Dec 14). Blue, flat spectrum, still brightening after 31 days. Position stable, coincident (0.05 arcsec) with the nucleus of COSMOS2020 1700863 (i=20.06, photo-z 0.86 [0.82-0.90], log M*=11.1), i.e. M about -20.4. No Rubin alert at this position in the previous season; AllWISE W1-W2=0.47; outside the Chandra COSMOS footprint. Nuclear transient: TDE candidate or AGN flare.",
+  "non_detection[archival_remarks]": "No measured non-detection: the public alert stream gives no photometry before the first detection. No earlier Rubin alert at this position.",
+  "photometry[photometry_group][0][obsdate]": "2026-11-13 07:57:04",
+  "photometry[photometry_group][0][flux]": "23.8",
+  "photometry[photometry_group][0][flux_error]": "0.19",
+  "photometry[photometry_group][0][exptime]": "30",
+  "photometry[photometry_group][0][observer]": "Robot"
+ },
+ "selects": {
+  "reporting_groupid": "None",
+  "data_source_groupid": "Rubin",
+  "at_type": "NUC - Possibly nuclear",
+  "non_detection[archiveid]": "Other",
+  "photometry[photometry_group][0][flux_units]": "ABMag",
+  "photometry[photometry_group][0][filter_value]": "g-LSST",
+  "photometry[photometry_group][0][instrument_value]": "Rubin - LSSTCam"
+ }
+}

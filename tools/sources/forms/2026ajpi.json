@@ -1,0 +1,27 @@
+{
+ "tns_name": "2026ajpi",
+ "dia_object_id": "171198362871136321",
+ "fields": {
+  "ra[value]": "348.587677",
+  "decl[value]": "-11.187977",
+  "reporter": "Idov Mamane",
+  "discovery_datetime": "2026-11-12 00:22:48",
+  "internal_name": "LSST-AP-DO-171198362871136321",
+  "remarks": "Found in the public Rubin/LSST alert stream (Fink broker). 23 detections on 2 nights (22 in i, 1 in z) in a field observed many times per night: nightly mean i=22.57 (Nov 12.02 UT) and i=22.46 (Nov 13.02). Position stable to 0.1 arcsec across 13 detectors. Offset 1.4 arcsec from an anonymous Legacy Survey DR10 galaxy (r=21.17, photo-z 0.30+/-0.10). No Gaia DR3 source within 9 arcsec; no point source at this position in Legacy Survey DR10 or in the Rubin template.",
+  "non_detection[archival_remarks]": "No measured non-detection: the public alert stream provides no photometry before the first detection. No earlier Rubin alert at this position (first alert 2026-11-12). Rubin i-band template built from 2025 Jul-Nov images.",
+  "photometry[photometry_group][0][obsdate]": "2026-11-12 00:22:48",
+  "photometry[photometry_group][0][flux]": "22.62",
+  "photometry[photometry_group][0][flux_error]": "0.10",
+  "photometry[photometry_group][0][exptime]": "30",
+  "photometry[photometry_group][0][observer]": "Robot"
+ },
+ "selects": {
+  "reporting_groupid": "None",
+  "data_source_groupid": "Rubin",
+  "at_type": "PSN - Possible SN",
+  "non_detection[archiveid]": "Other",
+  "photometry[photometry_group][0][flux_units]": "ABMag",
+  "photometry[photometry_group][0][filter_value]": "i-LSST",
+  "photometry[photometry_group][0][instrument_value]": "Rubin - LSSTCam"
+ }
+}

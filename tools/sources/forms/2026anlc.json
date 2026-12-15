@@ -1,0 +1,27 @@
+{
+ "tns_name": "2026anlc",
+ "dia_object_id": "171343531265228832",
+ "fields": {
+  "ra[value]": "151.617747",
+  "decl[value]": "2.252121",
+  "reporter": "Idov Mamane",
+  "discovery_datetime": "2026-12-15 05:25:10",
+  "internal_name": "LSST-AP-DO-171343531265228832",
+  "remarks": "Found in the public Rubin/LSST alert stream (ALeRCE and Fink brokers), COSMOS deep field. New point source with no visible host, found on its first night. 17 detections on 2026-12-15 between 05:25 and 07:13 UT (16 in r, 1 in i) on 10 different CCDs, S/N 5.3-9.9, all positive, real/bogus 0.51-0.96, no dipole flag. Forced photometry: mean r = 23.57 +/- 0.04 in 13 visits (chi2 9.5 for 12 dof) and i = 23.52 +/- 0.16 in 2 visits, i.e. r-i = 0.05 +/- 0.17. The first two detections, at 05:25 UT, are at r = 23.4 +/- 0.2: no change over 1.6 h. Position stable to 0.14 arcsec; no motion (0.04 +/- 0.10 arcsec/h over 1.8 h), which rules out a main-belt asteroid; no known solar-system body within 3 arcmin (JPL). A single night cannot exclude a very distant body near its stationary point. Nothing at this position in the Rubin templates (template flux 21 +/- 11 nJy in r, i.e. fainter than r of about 27; 74 +/- 14 nJy in i) and no Legacy DR10 source within 3.3 arcsec: any host or quiescent counterpart is at least 10 times fainter than the transient. Clean point source in the difference images. No X-ray source within 15 arcsec in the XMM-Newton, Chandra and eRASS1 source catalogues, not in Milliquas or MORX, no other object within 4 arcsec in the ALeRCE Rubin database. ALeRCE stamp classifier: bogus (0.69). Hostless transient candidate: a supernova in a very faint galaxy is the most likely reading; an outburst of a very faint star is not excluded. Single night so far.",
+  "non_detection[archival_remarks]": "No measured non-detection: the public alert stream gives no photometry before the first detection. No Rubin alert at this position in the earlier visits of the area: g on 2026-12-07, 12-08 and 12-09 (2-3 visits per night, 5-sigma depths about 24.4-24.5 from neighbouring alerts), i on 2026-12-07 (57 visits, depth about 23.2), 12-08 (11 visits, 23.3) and 12-09 (2 visits, 23.9), z on 2026-12-14 (2 visits, 22.7). No earlier r-band visit of this position in the alert stream.",
+  "photometry[photometry_group][0][obsdate]": "2026-12-15 05:25:10",
+  "photometry[photometry_group][0][flux]": "23.41",
+  "photometry[photometry_group][0][flux_error]": "0.19",
+  "photometry[photometry_group][0][exptime]": "30",
+  "photometry[photometry_group][0][observer]": "Robot"
+ },
+ "selects": {
+  "reporting_groupid": "None",
+  "data_source_groupid": "Rubin",
+  "at_type": "PSN - Possible SN",
+  "non_detection[archiveid]": "Other",
+  "photometry[photometry_group][0][flux_units]": "ABMag",
+  "photometry[photometry_group][0][filter_value]": "r-LSST",
+  "photometry[photometry_group][0][instrument_value]": "Rubin - LSSTCam"
+ }
+}

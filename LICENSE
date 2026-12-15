@@ -1,0 +1,25 @@
+Idov Mamane Transient Catalog (IMTC)
+Copyright (c) 2026 Idov Mamane
+
+This repository holds three kinds of material, under three licences.
+
+1. Catalogue, notes, figures and texts
+   Files: data/, the generated pages (*.html), tools/content/, tools/sources/notes.json, README.md
+   Licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+   Text: LICENSES/CC-BY-4.0.txt, https://creativecommons.org/licenses/by/4.0/
+
+   The measurements in data/ come from the public alert stream of the NSF-DOE Vera C. Rubin
+   Observatory, obtained through the ALeRCE broker; official names, types and report numbers come
+   from the IAU Transient Name Server. They remain under the terms of their providers. The credits
+   to give when reusing them are listed in data/README.md and on the Data & Methods page of the site.
+
+2. Software
+   Files: tools/*.py, assets/js/, assets/css/
+   Licence: MIT
+   Text: LICENSES/MIT.txt
+
+3. Material from third parties, redistributed under its own terms
+   assets/fonts/        IBM Plex Sans and IBM Plex Mono (IBM Corp.) and Source Serif 4 (Adobe),
+                        SIL Open Font License 1.1; see the two LICENSE files in that directory.
+   assets/img/finders/  Cutouts from the DESI Legacy Imaging Surveys DR10 sky viewer;
+                        see https://www.legacysurvey.org/acknowledgment/ for the credit to give.

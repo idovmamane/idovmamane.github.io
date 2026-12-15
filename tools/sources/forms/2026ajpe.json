@@ -1,0 +1,28 @@
+{
+ "tns_name": "2026ajpe",
+ "dia_object_id": "171167627140399126",
+ "fields": {
+  "ra[value]": "64.844135",
+  "decl[value]": "-47.084908",
+  "reporter": "Idov Mamane",
+  "discovery_datetime": "2026-11-05 06:43:05",
+  "internal_name": "LSST-AP-DO-171167627140399126",
+  "remarks": "Found in the public Rubin/LSST alert stream (Fink broker). Deep field EDFS. 9 detections on 7 nights (g, r, i, z) as of 2026-11-14, still rising: r=23.13 (Nov 5), 22.40 (Nov 8), 22.30 (Nov 12), 22.06 (Nov 14). Position stable to 0.07 arcsec. Offset 1.6 arcsec from the galaxy WISEA J041922.75-470506.7 (Legacy Survey DR10 r=22.0, photo-z~0.4). No point source at this position in the Rubin template image.",
+  "non_detection[archival_remarks]": "No measured non-detection: the public alert stream provides no photometry before the first detection. No earlier Rubin alert at this position (first alert 2026-11-05).",
+  "photometry[photometry_group][0][obsdate]": "2026-11-05 06:43:05",
+  "photometry[photometry_group][0][flux]": "23.13",
+  "photometry[photometry_group][0][flux_error]": "0.10",
+  "photometry[photometry_group][0][exptime]": "38",
+  "photometry[photometry_group][0][observer]": "Robot",
+  "host_name": "WISEA J041922.75-470506.7"
+ },
+ "selects": {
+  "reporting_groupid": "None",
+  "data_source_groupid": "Rubin",
+  "at_type": "PSN - Possible SN",
+  "non_detection[archiveid]": "Other",
+  "photometry[photometry_group][0][flux_units]": "ABMag",
+  "photometry[photometry_group][0][filter_value]": "r-LSST",
+  "photometry[photometry_group][0][instrument_value]": "Rubin - LSSTCam"
+ }
+}

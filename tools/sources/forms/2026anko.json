@@ -1,0 +1,27 @@
+{
+ "tns_name": "2026anko",
+ "dia_object_id": "171207219852869678",
+ "fields": {
+  "ra[value]": "53.566493",
+  "decl[value]": "-29.058207",
+  "reporter": "Idov Mamane",
+  "discovery_datetime": "2026-11-14 06:24:54",
+  "internal_name": "LSST-AP-DO-171207219852869678",
+  "remarks": "Found in the public Rubin/LSST alert stream (ALeRCE and Fink brokers), Extended Chandra Deep Field South. Transient 0.4 arcsec from the core of a bright galaxy. 21 detections on 11 nights (2026-11-14 to 12-15), 12 CCDs, S/N up to 48, position stable to 0.08 arcsec with the same centroid in r and i; same 0.4 arcsec offset measured on the Rubin template stamps. First detected on 2026-11-14 at r = 22.72 +/- 0.07 and 22.36 +/- 0.05, 38 s apart: on this bright core, visits of one night differ by 0.1-0.4 mag, so the nightly means are good to about 0.15 mag. r = 22.5 (Nov 14), 21.3 (Nov 30), 21.5 (Dec 6), 21.4 (Dec 8), 21.75 (Dec 14); i = 21.3 (Nov 27), 21.2 (Nov 29), 21.35 (Dec 7), 21.56 (Dec 9), 21.7 (Dec 15). It rose by about 1.2 mag in r in 16 days, peaked around Nov 29-30 and has faded by 0.5 mag since. Clean point source in the r and i difference images (z points unreliable, not used). Host: Legacy DR10 type SER, g=20.10, r=18.86, i=18.43, z=18.17, Legacy DR8 photo-z 0.235 +/- 0.014, i.e. a projected offset of 1.5 kpc and M about -18.9 at maximum. The Gaia DR3 entry 0.41 arcsec away (G=21.4, no parallax or proper motion) is its core. Host WISE colour not AGN-like (W1-W2 = 0.27); no X-ray source within 15 arcsec in the XMM-Newton, Chandra and eRASS1 source catalogues. Two single-epoch alerts within 4 arcsec in January 2026, both classified bogus. ALeRCE stamp classifier: SN (0.70). Supernova candidate, possibly a Type Ia given the luminosity and time scale.",
+  "non_detection[archival_remarks]": "No measured non-detection: the public alert stream gives no photometry before the first detection. No Rubin alert at this position in the two i-band visits of the area on 2026-11-11 (5-sigma depth about 23.9 from neighbouring alerts).",
+  "photometry[photometry_group][0][obsdate]": "2026-11-14 06:24:54",
+  "photometry[photometry_group][0][flux]": "22.72",
+  "photometry[photometry_group][0][flux_error]": "0.07",
+  "photometry[photometry_group][0][exptime]": "30",
+  "photometry[photometry_group][0][observer]": "Robot"
+ },
+ "selects": {
+  "reporting_groupid": "None",
+  "data_source_groupid": "Rubin",
+  "at_type": "PSN - Possible SN",
+  "non_detection[archiveid]": "Other",
+  "photometry[photometry_group][0][flux_units]": "ABMag",
+  "photometry[photometry_group][0][filter_value]": "r-LSST",
+  "photometry[photometry_group][0][instrument_value]": "Rubin - LSSTCam"
+ }
+}

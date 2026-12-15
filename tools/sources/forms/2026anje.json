@@ -1,0 +1,27 @@
+{
+ "tns_name": "2026anje",
+ "dia_object_id": "171264337719590923",
+ "fields": {
+  "ra[value]": "58.828681",
+  "decl[value]": "-48.306874",
+  "reporter": "Idov Mamane",
+  "discovery_datetime": "2026-11-27 06:22:05",
+  "internal_name": "LSST-AP-DO-171264337719590923",
+  "remarks": "Found in the public Rubin/LSST alert stream (Fink and ALeRCE brokers). 16 detections on 8 nights. g=22.28, i=22.32 (Nov 27); g=22.19, i=22.27 (Nov 29, peak); g=22.55 (Dec 1); r=22.62 (Dec 6); g=23.26, i=22.72 (Dec 9); r=23.00 (Dec 14). Blue at peak (g-i=-0.1), then fast decline in g (1.1 mag in 10 days) with reddening. Position stable to 0.07 arcsec, coincident (0.05 arcsec) with a faint Euclid Q1 source (VIS=24.75, photo-z unconstrained). The transient is about 30 times brighter than the Rubin template flux at this position (g=25.9, r=24.9).",
+  "non_detection[archival_remarks]": "No measured non-detection: the public alert stream gives no photometry before the first detection. No earlier Rubin alert at this position (the field was observed on several nights between 2026-10-30 and 2026-11-15).",
+  "photometry[photometry_group][0][obsdate]": "2026-11-27 06:22:05",
+  "photometry[photometry_group][0][flux]": "22.33",
+  "photometry[photometry_group][0][flux_error]": "0.09",
+  "photometry[photometry_group][0][exptime]": "30",
+  "photometry[photometry_group][0][observer]": "Robot"
+ },
+ "selects": {
+  "reporting_groupid": "None",
+  "data_source_groupid": "Rubin",
+  "at_type": "PSN - Possible SN",
+  "non_detection[archiveid]": "Other",
+  "photometry[photometry_group][0][flux_units]": "ABMag",
+  "photometry[photometry_group][0][filter_value]": "i-LSST",
+  "photometry[photometry_group][0][instrument_value]": "Rubin - LSSTCam"
+ }
+}

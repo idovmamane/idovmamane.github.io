@@ -1,0 +1,27 @@
+{
+ "tns_name": "2026ankn",
+ "dia_object_id": "171207219867549750",
+ "fields": {
+  "ra[value]": "52.623769",
+  "decl[value]": "-27.795082",
+  "reporter": "Idov Mamane",
+  "discovery_datetime": "2026-11-14 06:24:54",
+  "internal_name": "LSST-AP-DO-171207219867549750",
+  "remarks": "Found in the public Rubin/LSST alert stream (ALeRCE and Fink brokers), Extended Chandra Deep Field South. Transient 0.25 arcsec from the centre of a compact galaxy, caught young and now on a plateau. First detected on 2026-11-14 at r = 23.22 +/- 0.07 and 23.02 +/- 0.06 (06:24:54 and 06:25:32 UT, two CCDs); no alert at this position in the r-band visits of the area on the two previous nights (5-sigma depths about 24.5 on Nov 12 and 24.2 on Nov 13), so it probably brightened by at least 1 mag in a day. 16 detections on 9 nights (to Dec 15), all positive, real/bogus 0.58-0.90, no dipole flag, position stable to 0.06 arcsec (same centroid in r, i and z). Nightly means (AB): r = 23.12 (Nov 14), 22.60 +/- 0.07 (Nov 30), 22.99 (Dec 6), 22.81 (Dec 8); i = 22.86 (Nov 27), 22.83 (Nov 29), 22.82 (Dec 7), 22.86 (Dec 9), 22.91 +/- 0.07 (Dec 15); z = 22.91 (Dec 6), 22.76 (Dec 8). The i band has stayed constant to within 0.1 mag for 18 days. Clean point source in the difference images. Host: Legacy DR10 type REX, g=21.54, r=20.93, i=20.63, z=20.52, Legacy DR8 photo-z 0.34 +/- 0.09, i.e. a projected offset of 1.2 kpc and M_r about -18.4 at maximum (-17.7 to -18.9). No Gaia source within 2.5 arcsec, no X-ray source within 15 arcsec in the XMM-Newton, Chandra and eRASS1 source catalogues, no other object within 4 arcsec in the ALeRCE Rubin database. ALeRCE stamp classifier: SN (0.94). Supernova candidate; the fast rise and the plateau suggest a Type II.",
+  "non_detection[archival_remarks]": "No measured non-detection: the public alert stream gives no photometry before the first detection. No Rubin alert at this position in the visits of the area on 2026-11-13 (r, three visits, 5-sigma depth about 24.2 from neighbouring alerts; i, depth about 23.6) and on 2026-11-12 (r, two visits, depth about 24.5).",
+  "photometry[photometry_group][0][obsdate]": "2026-11-14 06:24:54",
+  "photometry[photometry_group][0][flux]": "23.22",
+  "photometry[photometry_group][0][flux_error]": "0.07",
+  "photometry[photometry_group][0][exptime]": "30",
+  "photometry[photometry_group][0][observer]": "Robot"
+ },
+ "selects": {
+  "reporting_groupid": "None",
+  "data_source_groupid": "Rubin",
+  "at_type": "PSN - Possible SN",
+  "non_detection[archiveid]": "Other",
+  "photometry[photometry_group][0][flux_units]": "ABMag",
+  "photometry[photometry_group][0][filter_value]": "r-LSST",
+  "photometry[photometry_group][0][instrument_value]": "Rubin - LSSTCam"
+ }
+}

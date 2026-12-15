@@ -1,0 +1,27 @@
+{
+ "tns_name": "2026anjf",
+ "dia_object_id": "171273167448834165",
+ "fields": {
+  "ra[value]": "53.628701",
+  "decl[value]": "-28.505015",
+  "reporter": "Idov Mamane",
+  "discovery_datetime": "2026-11-29 05:22:40",
+  "internal_name": "LSST-AP-DO-171273167448834165",
+  "remarks": "Found in the public Rubin/LSST alert stream (Fink and ALeRCE brokers). 11 detections on 6 nights. i=23.81 (Nov 29), z=23.00 (Dec 6), i=22.93 (Dec 7), r=23.08 and z=22.83 (Dec 8), i=22.91 (Dec 9), r=23.48 (Dec 14). Position stable to 0.06 arcsec. Apparently hostless: no source in the Rubin template (fainter than r=26.5) and no Euclid Q1 source within 2.5 arcsec.",
+  "non_detection[archival_remarks]": "No measured non-detection: the public alert stream gives no photometry before the first detection. No earlier Rubin alert at this position (the field was observed on many nights since 2026-10-30).",
+  "photometry[photometry_group][0][obsdate]": "2026-11-29 05:22:40",
+  "photometry[photometry_group][0][flux]": "23.74",
+  "photometry[photometry_group][0][flux_error]": "0.17",
+  "photometry[photometry_group][0][exptime]": "30",
+  "photometry[photometry_group][0][observer]": "Robot"
+ },
+ "selects": {
+  "reporting_groupid": "None",
+  "data_source_groupid": "Rubin",
+  "at_type": "PSN - Possible SN",
+  "non_detection[archiveid]": "Other",
+  "photometry[photometry_group][0][flux_units]": "ABMag",
+  "photometry[photometry_group][0][filter_value]": "i-LSST",
+  "photometry[photometry_group][0][instrument_value]": "Rubin - LSSTCam"
+ }
+}
