@@ -7,7 +7,7 @@ Supernova candidates and other transients found in the public alert stream of th
 **Site: <https://idovmamane.github.io/>**
 
 <!-- status:start -->
-Version 1.0.0 (2026-12-15): **43 objects** reported, **1 classified** from a spectrum (SN 2026ajpf, SN Ia), **42 unclassified** candidates. Light curves as of 2026-12-15.
+Version 1.0.0 (2026-12-15): **43 objects** reported, **1 classified** from a spectrum (SN 2026ajpf, SN Ia), **42 unclassified** candidates. Light curves as of 2026-12-15. DOI: [10.5281/zenodo.25233568](https://doi.org/10.5281/zenodo.25233568).
 <!-- status:end -->
 
 > An "AT" designation means that an object has been reported, not that its nature is known. Only a
@@ -90,9 +90,10 @@ before committing.
 
 1. Set the version and the date in `tools/sources/release.json` and describe the changes in `CHANGELOG.md`.
 2. Run `python3 tools/update.py`, check the pages, commit and tag (`v1.1.0`).
-3. Publish a GitHub release. Once the repository is linked to Zenodo, each release is archived there with
-   the metadata of `.zenodo.json` and receives a DOI.
-4. Put the DOI in `tools/site_config.json` (`zenodo_doi`) and rebuild: the pages and `CITATION.cff` then cite it.
+3. Publish a GitHub release. The repository is linked to Zenodo: each release is archived there with the
+   metadata of `.zenodo.json` and receives a DOI of its own.
+4. Add that DOI to `version_dois` in `tools/sources/release.json` and rebuild: the pages and `CITATION.cff`
+   then cite it. The DOI that stands for all versions (`zenodo_doi` in `tools/site_config.json`) does not change.
 
 ### Preview image and custom domain
 

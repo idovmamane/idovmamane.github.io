@@ -25,6 +25,10 @@ if CFG.get("custom_domain"):                     # a domain of one's own replace
 CAT = json.load(open(os.path.join(ROOT, "data", "imtc_catalog.json"), encoding="utf-8"))
 OG_IMAGE = "assets/img/og.png"                   # preview image for shared links: a screenshot of og.html, 1200 x 630
 META, OBJECTS = CAT["meta"], CAT["objects"]
+RELEASE = json.load(open(os.path.join(TOOLS, "sources", "release.json"), encoding="utf-8"))
+DOI_ALL = CFG.get("zenodo_doi", "")                                       # stands for every version and resolves to the latest
+DOI_VERSION = RELEASE.get("version_dois", {}).get(META["version"], "")    # the DOI of this version, known once it is archived
+DOI_CITE = DOI_VERSION or DOI_ALL                                         # what a citation of this version carries
 BY_NAME = {o["tns_name"]: o for o in OBJECTS}
 NAV = [("discoveries/", "Discoveries"), ("atlas/", "Sky Atlas"), ("research/", "Research"),
        ("methods/", "Data & Methods"), ("certificates/", "Certificates"), ("about/", "About")]
@@ -240,7 +244,7 @@ def layout(path, title, desc, body, *, active="", scripts=(), head="", absolute=
     url = CFG["base_url"].rstrip("/") + "/" + (path[:-10] if path.endswith("index.html") else path)
     full_title = title if title.startswith(CFG["site_name"]) else f'{title} · {CFG["site_name"]}'
     nav = "".join(f'<a href="{root}{href}"{" aria-current=\"page\"" if href == active else ""}>{esc(text)}</a>' for href, text in NAV)
-    doi = (f'<li>DOI: <a href="https://doi.org/{esc(CFG["zenodo_doi"])}">{esc(CFG["zenodo_doi"])}</a></li>' if CFG.get("zenodo_doi") else "")
+    doi = (f'<li>DOI: <a href="https://doi.org/{esc(DOI_ALL or DOI_CITE)}">{esc(DOI_ALL or DOI_CITE)}</a></li>' if DOI_CITE else "")
     repo = f'<li><a href="{esc(CFG["repo_url"])}">Source code and data on GitHub</a></li>' if CFG.get("repo_url") else ""
     return f'''<!doctype html>
 <html lang="en">
@@ -411,8 +415,8 @@ def build_home():
                            {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": CFG["base_url"].rstrip("/") + "/data/imtc_photometry.csv"}]}
     if CFG.get("orcid"):
         ld["creator"]["sameAs"] = "https://orcid.org/" + CFG["orcid"]
-    if CFG.get("zenodo_doi"):
-        ld["identifier"] = "https://doi.org/" + CFG["zenodo_doi"]
+    if DOI_CITE:
+        ld["identifier"] = "https://doi.org/" + DOI_CITE
     head = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>\n"
     desc = (f'{c["n_objects"]} transients found in public Rubin Observatory alerts and reported to the Transient Name Server: positions, light curves, '
             'host galaxies and classification status.')
@@ -582,7 +586,7 @@ def cite_block(o):
     else:
         rep = (f'{esc(CFG["author_citation"])} {year}, Transient Name Server AT report No. {esc(o["tns_report_id"])} '
                '(no bibliographic code assigned yet)')
-    doi = f', doi:{esc(CFG["zenodo_doi"])}' if CFG.get("zenodo_doi") else ""
+    doi = f', doi:{esc(DOI_CITE)}' if DOI_CITE else ""
     cat = f'{esc(CFG["author_citation"])} {META["lightcurve_as_of"][:4]}, {esc(META["name"])}, version {esc(META["version"])}, entry {esc(o["imtc_id"])}{doi}'
     return f'<div class="card panel"><h2 class="sub">How to cite</h2><p class="note" style="margin-bottom:.5rem">Discovery report: {rep}.</p><p class="note" style="margin:0">This entry: {cat}.</p></div>'
 
@@ -777,7 +781,7 @@ def downloads_block(root):
 
 
 def cite_text():
-    doi = CFG.get("zenodo_doi", "")
+    doi = DOI_CITE
     where = f"doi:{doi}" if doi else CFG["base_url"].rstrip("/") + "/"
     year = META["lightcurve_as_of"][:4]
     first, last = CFG["author"].split(" ", 1)
@@ -786,6 +790,9 @@ def cite_text():
            f"  year    = {{{year}}},\n" f"  version = {{{META['version']}}},\n"
            + (f"  doi     = {{{doi}}},\n" if doi else f"  url     = {{{CFG['base_url'].rstrip('/')}/}},\n") + "}")
     nodoi = "" if doi else '<p class="note">The catalogue has no DOI yet; one will be added when a version is archived.</p>'
+    if DOI_VERSION and DOI_ALL and DOI_VERSION != DOI_ALL:
+        nodoi = (f'<p class="note">This DOI is the one of version {esc(META["version"])}, archived on Zenodo. To refer to the catalogue whatever its version, use '
+                 f'<a href="https://doi.org/{esc(DOI_ALL)}">doi:{esc(DOI_ALL)}</a>, which always leads to the latest version.</p>')
     return (f'<p>If you use the catalogue, please cite it as:</p><p class="quote">{esc(plain)}</p><pre class="quote">{esc(bib)}</pre>{nodoi}'
             '<p>For an individual object, please cite its TNS discovery report as well (given on the object page), and the classification report '
             'of the team who classified it when there is one. The photometry is Rubin Observatory data: please also cite the Rubin references listed in the credits below.</p>')
@@ -936,8 +943,8 @@ def build_about():
         ids.append(f'<li>ORCID: {ext("https://orcid.org/" + CFG["orcid"], esc(CFG["orcid"]))}</li>')
     if CFG.get("github_profile"):
         ids.append(f'<li>GitHub: {ext(CFG["github_profile"], esc(CFG["github_profile"].split("//")[-1]))}</li>')
-    if CFG.get("zenodo_doi"):
-        ids.append(f'<li>Catalogue DOI: {ext("https://doi.org/" + CFG["zenodo_doi"], esc(CFG["zenodo_doi"]))}</li>')
+    if DOI_CITE:
+        ids.append(f'<li>Catalogue DOI: {ext("https://doi.org/" + (DOI_ALL or DOI_CITE), esc(DOI_ALL or DOI_CITE))}</li>')
     text = fill(content("about.html"), root, {"contact": contact, "identifiers": "<ul>" + "".join(ids) + "</ul>"})
     body = page_head("About", "About this catalogue", f'An independent project by {esc(CFG["author"])}.') + f'<div class="wrap">{text}</div>'
     desc = f'About the Idov Mamane Transient Catalog and its author, {CFG["author"]}, an independent researcher reporting Rubin Observatory transients.'
@@ -1024,7 +1031,7 @@ def yaml_str(s):
 def build_repo_files():
     """Files of the repository that must agree with the data: data/README.md, CITATION.cff and .zenodo.json."""
     base = CFG["base_url"].rstrip("/") + "/"
-    doi, orcid = CFG.get("zenodo_doi", ""), CFG.get("orcid", "")
+    doi, orcid = DOI_CITE, CFG.get("orcid", "")
     first, last = CFG["author"].split(" ", 1)
     abstract = catalogue_abstract()
 
@@ -1090,6 +1097,9 @@ repository, or the [Data & Methods]({base}methods/#cite) page.
     cff += [f"version: {yaml_str(META['version'])}", f"date-released: {yaml_str(META['release_date'])}"]
     if doi:
         cff.append(f"doi: {yaml_str(doi)}")
+    if DOI_VERSION and DOI_ALL and DOI_VERSION != DOI_ALL:
+        cff += ["identifiers:", "  - type: doi", f"    value: {yaml_str(DOI_VERSION)}", f"    description: {yaml_str('Version ' + META['version'])}",
+                "  - type: doi", f"    value: {yaml_str(DOI_ALL)}", '    description: "All versions; resolves to the latest one"']
     cff += ["license: CC-BY-4.0", f"url: {yaml_str(base)}"]
     if CFG.get("repo_url"):
         cff.append(f"repository-code: {yaml_str(CFG['repo_url'])}")

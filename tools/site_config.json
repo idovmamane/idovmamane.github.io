@@ -1,5 +1,5 @@
 {
- "_comment": "Settings of the site generator (tools/build_site.py). Empty values are simply left out of the pages. custom_domain: a domain such as example.org; when set it replaces base_url and a CNAME file is written.",
+ "_comment": "Settings of the site generator (tools/build_site.py). Empty values are simply left out of the pages. custom_domain: a domain such as example.org; when set it replaces base_url and a CNAME file is written. zenodo_doi: the DOI that stands for all versions of the catalogue; the DOI of each version is in tools/sources/release.json.",
  "site_name": "IMTC",
  "site_title": "Idov Mamane Transient Catalog",
  "author": "Idov Mamane",
@@ -11,7 +11,7 @@
  "github_profile": "https://github.com/idovmamane",
  "orcid": "0009-0004-8016-6672",
  "contact_email": "",
- "zenodo_doi": "",
+ "zenodo_doi": "10.5281/zenodo.25233567",
  "home_featured": [
   "2026ajpf",
   "2026anjr",
