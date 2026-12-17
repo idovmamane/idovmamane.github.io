@@ -134,8 +134,8 @@
   "featured": true
  },
  "2026anja": {
-  "kind": "Luminous transient candidate",
-  "summary": "Red, long-lived and slowly evolving transient (more than 31 days, i of about 22.8), 2.3 mag brighter than its very faint host; undetected in u.",
+  "kind": "Long-lived transient candidate",
+  "summary": "Red, long-lived transient, 2.3 mag brighter than its very faint host and undetected in u. It was as bright on Nov 13 as in early December (i of about 22.8). It may have started to fade slowly since: r = 23.38 on Dec 6-9 and 23.54 on Dec 14-17, i = 22.85 on Dec 15.",
   "host": {
    "name": "COSMOS2020 1583759",
    "sep_arcsec": 0.16,
@@ -144,7 +144,7 @@
    "z_source": "COSMOS2020 (0.99-1.22)",
    "note": "i = 25.1, log M* = 8.3; no Chandra COSMOS-Legacy or AllWISE source"
   },
-  "hypothesis": "Superluminous supernova candidate: about M = -20.8 if the host photometric redshift (1.08) is right.",
+  "hypothesis": "Nature unknown. The report proposed a superluminous supernova (about M = -20.8 if the host photometric redshift of 1.08 is right). That now looks unlikely: the brightness hardly changed between Nov 13 and Dec 9, and the colour is red, where such supernovae are usually blue near maximum light. A Type II supernova on its plateau would look like this if the galaxy is much closer than its photometric redshift suggests. A flare of an active nucleus is not excluded.",
   "featured": true
  },
  "2026anjb": {
@@ -287,7 +287,7 @@
  },
  "2026anjr": {
   "kind": "Nuclear transient candidate",
-  "summary": "Blue transient rising steadily for 17 days (g = 23.07 to 21.99) at the centre of a compact star-forming dwarf galaxy, with a nearly constant colour. It now outshines its host in g. The host is not an X-ray source and is not flagged as an active nucleus.",
+  "summary": "Transient at the centre of a compact star-forming dwarf galaxy. It was blue and rose for 17 days, from g = 23.07 on Nov 29 to 21.99 on Dec 15. On Dec 17 the rise had stopped in g (22.12) while i (22.06) was at least as bright as before, and the colour is turning redder: g - i went from -0.31 on Dec 7 to +0.06. It outshines its host in g. The host is not an X-ray source and is not flagged as an active nucleus.",
   "host": {
    "name": "",
    "sep_arcsec": 0.09,
@@ -297,7 +297,7 @@
    "z_source": "Zou et al. 2022 (0.35-0.42)",
    "note": "Compact blue galaxy (Legacy Surveys DR10: type REX, r = 21.65), stellar mass of about 2e9 Msun, SFR of about 2 Msun/yr; an older photometric redshift is 0.29 (Rowan-Robinson et al. 2008); position observed by XMM-Newton (125 ks) and Chandra (40 ks), with no X-ray source within 4 arcsec in XMM-SERVS ELAIS-S1, 5XMM-DR15 or CSC 2.2 (nearest at 52 arcsec); not in Milliquas"
   },
-  "hypothesis": "Superluminous (or other luminous) supernova, or tidal disruption event: about M = -19.3 in the rest-frame near-UV at the host photometric redshift (M = -18.6 if z = 0.29), and still rising. A flare from a previously quiet low-luminosity active nucleus is not excluded.",
+  "hypothesis": "Luminous supernova, or tidal disruption event. The reddening seen since Dec 7 favours a supernova: tidal disruption events usually stay blue for months. At its brightest it reached about M = -19.3 in the rest-frame near-UV at the host photometric redshift (M = -18.6 if z = 0.29). A flare from a previously quiet low-luminosity active nucleus is not excluded.",
   "featured": true
  },
  "2026anjs": {
@@ -312,7 +312,7 @@
   "hypothesis": ""
  },
  "2026anjt": {
-  "kind": "Luminous transient candidate",
+  "kind": "Long-lived transient candidate",
   "summary": "Long-lived transient on a very faint, compact host: it rose in the first week of November, when it was blue (g - i = -0.26 +/- 0.15 on Nov 5), then stayed on a plateau for more than five weeks (r of about 22.8, i = 22.69 on Dec 15) while cooling: g has faded by 0.8 mag since Nov 7 (g = 23.47 on Dec 15). About 2 mag brighter than its host. It was already detected on Oct 30, the first night of the current season in the public alert stream (the report's \"first Rubin visit of this field\" means that night; a few isolated alerts of this field date from February 2026).",
   "host": {
    "name": "",
@@ -323,7 +323,7 @@
    "z_source": "Legacy Surveys DR8 (poorly constrained)",
    "note": "Point-like in Legacy Surveys DR10 (r = 24.56), compact in Euclid Q1; not in Milliquas or MORX; no archived XMM-Newton or Chandra pointing covers the position, and eRASS1 has no source within 15 arcsec"
   },
-  "hypothesis": "Slowly evolving supernova (Type II/IIn), or superluminous supernova if the host is at a redshift of order 1; a flare of an active nucleus is not excluded.",
+  "hypothesis": "Slowly evolving supernova (Type II/IIn), or flare of an active nucleus. A superluminous supernova, the other possibility given in the report, now looks unlikely: the object rose within about a week, then stayed on an irregular plateau for five weeks, where superluminous supernovae rise and fade slowly and smoothly.",
   "featured": true
  },
  "2026anju": {

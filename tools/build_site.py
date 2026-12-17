@@ -474,7 +474,7 @@ def build_discoveries():
 
     head = "".join([th("Designation", 0, pin=True), th("Status and kind", 1), th("RA (J2000)", 2, True), th("Dec (J2000)", 3, True), th("Field", 4),
                     th("Discovery", 5, True, "UT date of the first Rubin detection"), th("Disc. mag", 6, True, "AB magnitude and band of the first detection"),
-                    th("Peak mag", 7, True, "Brightest nightly mean so far, AB magnitude and band"),
+                    th("Peak mag", 7, True, "Brightest nightly mean so far (5σ or more), AB magnitude and band"),
                     th("Host z", 8, True, "Redshift of the likely host galaxy: phot = photometric, spec = spectroscopic"),
                     th("Nights", 9, True, "Nights with at least one Rubin alert"), th("Light curve")])
     body = page_head("Catalogue", "Discoveries",
@@ -713,7 +713,7 @@ CATALOG_COLUMNS = [
     ("n_nights", "Number of nights with at least one alert"),
     ("bands", "Bands with at least one measurement"),
     ("first_alert_utc, last_alert_utc", "Times of the first and last alerts (UTC)"),
-    ("peak_mag, peak_band, peak_utc", "Brightest nightly mean so far: AB magnitude, band and time"),
+    ("peak_mag, peak_band, peak_utc", "Brightest nightly mean so far, among those at 5σ or more: AB magnitude, band and time"),
     ("host_name", "Catalogued name of the likely host galaxy, when it has one"),
     ("host_sep_arcsec", "Angular offset between the transient and the host centre"),
     ("host_z, host_z_err, host_z_type, host_z_source", "Host redshift, its error, its kind (photometric or spectroscopic) and its source"),

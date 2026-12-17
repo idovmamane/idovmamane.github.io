@@ -8,6 +8,7 @@ Reads   tools/sources/reports.csv              one row per object reported to th
         tools/sources/tns_status.json          official TNS status (prefix, type, redshift, credits)
         tools/sources/notes.json               curated notes (summary, host, hypothesis)
         tools/sources/alerce_lightcurves_*.csv Rubin alert photometry downloaded from ALeRCE (latest file)
+        tools/sources/alerce_update_*.csv      the same for a few objects only, downloaded later (optional)
         tools/sources/release.json             version number and date of the catalogue
 Writes  data/imtc_catalog.csv, data/imtc_catalog.json
         data/imtc_photometry.csv               one row per Rubin visit
@@ -24,6 +25,7 @@ DATA = os.path.join(ROOT, "data")
 TAI_MINUS_UTC = 37.0 / 86400.0          # Rubin timestamps are TAI; valid since 2017-01-01
 ZP_NJY = 31.4                           # AB magnitude zero point for fluxes in nJy
 SNR_MIN = 3.0                           # below this a measurement is given as a 3-sigma limit
+SNR_PEAK = 5.0                          # the brightest nightly mean is chosen among those at least this significant
 OUTLIER_SIGMA = 5.0                     # a visit this far from the median of its night and band is set aside...
 OUTLIER_MIN_VISITS = 5                  # ...when that night has at least this many visits in the band...
 OUTLIER_MAX_FRACTION = 0.10             # ...and no more than this fraction of them would be set aside
@@ -172,6 +174,13 @@ def main():
     lc_date = os.path.basename(lc_files[-1]).split("_")[-1].split(".")[0]
     lc_as_of = f"{lc_date[:4]}-{lc_date[4:6]}-{lc_date[6:8]}"
     phot = load_photometry(lc_files[-1])
+    as_of = {}                                # objects refreshed on their own after the complete download
+    for f in sorted(glob.glob(os.path.join(SRC, "alerce_update_*.csv"))):
+        d = os.path.basename(f).split("_")[-1].split(".")[0]
+        if d > lc_date:
+            newer = load_photometry(f)
+            phot.update(newer)
+            as_of.update({oid: f"{d[:4]}-{d[4:6]}-{d[6:8]}" for oid in newer})
 
     objects, all_visits, all_nightly = [], [], []
     for rep in reports:
@@ -189,7 +198,7 @@ def main():
         nights = nightly(rows)
         alerts = [r for r in rows if r["kind"] == "alert"]
         det_nights = [n for n in nights if n["mag_ab"] is not None]
-        peak = min(det_nights, key=lambda n: n["mag_ab"]) if det_nights else None
+        peak = min([n for n in det_nights if n["snr"] >= SNR_PEAK] or det_nights, key=lambda n: n["mag_ab"]) if det_nights else None
         host = note.get("host") or {}
         at_type = sel["at_type"]
         confirmed = st["prefix"] == "SN" or bool(st.get("type"))
@@ -225,7 +234,7 @@ def main():
             "peak_mag": round(peak["mag_ab"], 2) if peak else None, "peak_band": peak["band"] if peak else "", "peak_utc": peak["utc"] if peak else "",
             "last_mag": round(det_nights[-1]["mag_ab"], 2) if det_nights else None, "last_band": det_nights[-1]["band"] if det_nights else "",
             "last_utc": det_nights[-1]["utc"] if det_nights else "",
-            "photometry_file": f"data/photometry/{name}.csv", "lightcurve_as_of": lc_as_of,
+            "photometry_file": f"data/photometry/{name}.csv", "lightcurve_as_of": as_of.get(rep["dia_object_id"], lc_as_of),
         }
         objects.append(o)
         for r in rows:

@@ -12,6 +12,10 @@ only when every object has answered, so that a failed run never replaces a compl
 With --replace the older alerce_lightcurves_*.csv files are removed once the new one is complete (each
 download holds the whole light curves, and the history is in the repository).
 
+To refresh a few objects only, write them in an update file; build_catalog.py uses it for these objects until
+the next complete download, which removes it:
+    python3 tools/fetch_photometry.py --only 2026anjr --out tools/sources/alerce_update_<YYYYMMDD>.csv
+
 Standard library only. No account or key is needed. Besides the object identifier, the only thing sent is a
 generic User-Agent.
 """
@@ -116,7 +120,7 @@ def main():
     os.replace(tmp, out)
     print(f"{len(rows)} measurements for {len(reports)} objects -> {os.path.relpath(out, ROOT)}")
     if a.replace and not a.only and not a.out:
-        for older in glob.glob(os.path.join(SRC, "alerce_lightcurves_*.csv")):
+        for older in glob.glob(os.path.join(SRC, "alerce_lightcurves_*.csv")) + glob.glob(os.path.join(SRC, "alerce_update_*.csv")):
             if os.path.abspath(older) != os.path.abspath(out):
                 os.remove(older)
                 print("removed", os.path.relpath(older, ROOT))

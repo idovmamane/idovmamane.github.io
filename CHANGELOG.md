@@ -3,6 +3,18 @@
 Versions of the catalogue. A new object or a new classification raises the second number; refreshed light
 curves or corrected notes raise the third.
 
+## Unreleased
+
+- AT 2026anjr: light curve extended to 17 December 2026. The rise has stopped in g and the object is reddening. The
+  notes and the article now favour a supernova over a tidal disruption event.
+- AT 2026anja and AT 2026anjt: a superluminous supernova, proposed in the reports, now looks unlikely. The notes and
+  the article say why. The light curve of AT 2026anja is extended to 17 December 2026; AT 2026anjt has no new
+  measurement since 15 December.
+- The light curves of these three objects were downloaded on 17 December 2026, those of the other 40 on 15 December.
+  A few objects can now be refreshed on their own (`tools/sources/alerce_update_<date>.csv`).
+- The peak magnitude is now chosen among the nightly means at 5σ or more, so that a shallow visit cannot set it.
+  Among the other objects this changes AT 2026ankw only, by 0.01 mag.
+
 ## 1.0.2 (2026-12-15)
 
 Same 43 objects and same light curves as version 1.0.1. Corrected notes.
