@@ -8,12 +8,12 @@ curves or corrected notes raise the third.
 - AT 2026anjr: light curve extended to 17 December 2026. The rise has stopped in g and the object is reddening. The
   notes and the article now favour a supernova over a tidal disruption event.
 - AT 2026anja and AT 2026anjt: a superluminous supernova, proposed in the reports, now looks unlikely. The notes and
-  the article say why. The light curve of AT 2026anja is extended to 17 December 2026. AT 2026anjt has no new
-  measurement since 15 December.
-- The light curves of all 43 objects were downloaded again on 17 December 2026, in the evening. The download of
-  15 December had missed the measurements of AT 2026anjh after 1 December.
-- Notes brought up to date with the nights of 16 and 17 December. AT 2026anju has a third night and is still rising,
-  AT 2026anlc and AT 2026anle were seen again, and a few nightly means quoted in the notes now include more visits.
+  the article say why.
+- The light curves of all 43 objects were downloaded again early on 20 December 2026, with the nights up to
+  19 December. The download of 15 December had missed the measurements of AT 2026anjh after 1 December.
+- Notes brought up to date with the nights of 16 to 19 December. AT 2026anju has a third night and is still rising,
+  AT 2026anlc, AT 2026anld and AT 2026anle were seen again, AT 2026anjn and AT 2026anjo are brightening, AT 2026anja
+  is fading slowly, and a few nightly means quoted in the notes now include more visits.
 - A few objects can now be refreshed on their own (`tools/sources/alerce_update_<date>.csv`).
 - The peak magnitude is now chosen among the nightly means at 5σ or more, so that a shallow visit cannot set it.
 

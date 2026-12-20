@@ -4,8 +4,8 @@
   "title": "The Idov Mamane Transient Catalog (IMTC): 2026 Astronomical Transient Candidates from Rubin Observatory Data",
   "version": "1.0.2",
   "release_date": "2026-12-15",
-  "generated_utc": "2026-12-17 18:48",
-  "lightcurve_as_of": "2026-12-17",
+  "generated_utc": "2026-12-20 01:08",
+  "lightcurve_as_of": "2026-12-20",
   "n_objects": 43,
   "license": "CC BY 4.0 (catalogue compilation and notes); see data/README.md for source data credits"
  },
@@ -64,20 +64,20 @@
    },
    "remarks": "Found in the public Rubin/LSST alert stream (Fink broker). Deep field EDFS. 9 detections on 7 nights (g, r, i, z) as of 2026-11-14, still rising: r=23.13 (Nov 5), 22.40 (Nov 8), 22.30 (Nov 12), 22.06 (Nov 14). Position stable to 0.07 arcsec. Offset 1.6 arcsec from the galaxy WISEA J041922.75-470506.7 (Legacy Survey DR10 r=22.0, photo-z~0.4). No point source at this position in the Rubin template image.",
    "non_detection_remarks": "No measured non-detection: the public alert stream provides no photometry before the first detection. No earlier Rubin alert at this position (first alert 2026-11-05).",
-   "n_alerts": 21,
-   "n_visits": 25,
-   "n_nights": 15,
+   "n_alerts": 23,
+   "n_visits": 27,
+   "n_nights": 17,
    "bands": "griz",
    "first_alert_utc": "2026-11-05 06:43:05",
-   "last_alert_utc": "2026-12-15 03:45:56",
+   "last_alert_utc": "2026-12-19 05:33:30",
    "peak_mag": 21.88,
    "peak_band": "i",
    "peak_utc": "2026-11-27 06:22:57",
-   "last_mag": 22.85,
+   "last_mag": 22.9,
    "last_band": "i",
-   "last_utc": "2026-12-15 03:45:56",
+   "last_utc": "2026-12-19 05:33:30",
    "photometry_file": "data/photometry/2026ajpe.csv",
-   "lightcurve_as_of": "2026-12-17"
+   "lightcurve_as_of": "2026-12-20"
   },
   {
    "imtc_id": "IMTC-002",
@@ -163,20 +163,20 @@
    },
    "remarks": "Found in the public Rubin/LSST alert stream (Fink broker). Deep field EDFS. 4 detections on 3 nights, rising fast: g=24.04 (Nov 11.24 UT), r=23.26 (Nov 12.22), r=22.00 and z=22.32 (Nov 14.20). Position stable to 0.1 arcsec. 0.3 arcsec from the centre of a faint anonymous galaxy (Legacy Survey DR10 r=23.1, photo-z 0.52+/-0.12, no spec-z); the transient is now about 1 mag brighter than the galaxy. No point source at this position in Gaia DR3, DES DR2 or Legacy Survey DR10.",
    "non_detection_remarks": "No measured non-detection: the public alert stream provides no photometry before the first detection. No earlier Rubin alert at this position (first alert 2026-11-11), in a deep field with alerts on many earlier nights. Rubin templates built from 2025 Jul-Dec images.",
-   "n_alerts": 28,
-   "n_visits": 30,
-   "n_nights": 11,
+   "n_alerts": 31,
+   "n_visits": 33,
+   "n_nights": 12,
    "bands": "griz",
    "first_alert_utc": "2026-11-11 05:47:42",
-   "last_alert_utc": "2026-12-14 07:45:12",
+   "last_alert_utc": "2026-12-19 05:05:08",
    "peak_mag": 19.27,
    "peak_band": "g",
    "peak_utc": "2026-11-29 03:36:19",
-   "last_mag": 19.83,
-   "last_band": "r",
-   "last_utc": "2026-12-14 07:45:12",
+   "last_mag": 20.35,
+   "last_band": "i",
+   "last_utc": "2026-12-19 05:05:08",
    "photometry_file": "data/photometry/2026ajpf.csv",
-   "lightcurve_as_of": "2026-12-17"
+   "lightcurve_as_of": "2026-12-20"
   },
   {
    "imtc_id": "IMTC-003",
@@ -245,7 +245,7 @@
    "last_band": "i",
    "last_utc": "2026-12-17 01:30:51",
    "photometry_file": "data/photometry/2026ajph.csv",
-   "lightcurve_as_of": "2026-12-17"
+   "lightcurve_as_of": "2026-12-20"
   },
   {
    "imtc_id": "IMTC-004",
@@ -314,7 +314,7 @@
    "last_band": "i",
    "last_utc": "2026-11-13 00:26:36",
    "photometry_file": "data/photometry/2026ajpi.csv",
-   "lightcurve_as_of": "2026-12-17"
+   "lightcurve_as_of": "2026-12-20"
   },
   {
    "imtc_id": "IMTC-005",
@@ -383,7 +383,7 @@
    "last_band": "z",
    "last_utc": "2026-11-12 01:46:21",
    "photometry_file": "data/photometry/2026ajpj.csv",
-   "lightcurve_as_of": "2026-12-17"
+   "lightcurve_as_of": "2026-12-20"
   },
   {
    "imtc_id": "IMTC-006",
@@ -452,7 +452,7 @@
    "last_band": "z",
    "last_utc": "2026-11-12 01:33:58",
    "photometry_file": "data/photometry/2026ajpl.csv",
-   "lightcurve_as_of": "2026-12-17"
+   "lightcurve_as_of": "2026-12-20"
   },
   {
    "imtc_id": "IMTC-007",
@@ -521,7 +521,7 @@
    "last_band": "z",
    "last_utc": "2026-12-17 00:51:10",
    "photometry_file": "data/photometry/2026ajpm.csv",
-   "lightcurve_as_of": "2026-12-17"
+   "lightcurve_as_of": "2026-12-20"
   },
   {
    "imtc_id": "IMTC-008",
@@ -590,7 +590,7 @@
    "last_band": "z",
    "last_utc": "2026-11-12 01:41:37",
    "photometry_file": "data/photometry/2026ajpn.csv",
-   "lightcurve_as_of": "2026-12-17"
+   "lightcurve_as_of": "2026-12-20"
   },
   {
    "imtc_id": "IMTC-009",
@@ -659,7 +659,7 @@
    "last_band": "i",
    "last_utc": "2026-11-11 03:48:53",
    "photometry_file": "data/photometry/2026ajpo.csv",
-   "lightcurve_as_of": "2026-12-17"
+   "lightcurve_as_of": "2026-12-20"
   },
   {
    "imtc_id": "IMTC-010",
@@ -715,20 +715,20 @@
    },
    "remarks": "Found in the public Rubin/LSST alert stream (Fink and ALeRCE brokers). 314 detections on 5 nights (Dec 6-14) in u,g,r,i,z. Nightly means: u=21.77, g=21.76, r=21.88, i=21.95 on Dec 6; u=22.03, g=21.88, i=21.87 on Dec 9; u=22.38, r=22.02, z=22.18 on Dec 14. Blue and cooling: u-r goes from -0.11 to +0.36 in 8 days while r and i stay nearly flat. Position stable to 0.08 arcsec, 0.21 arcsec from the centre of the dwarf galaxy COSMOS2020 1341159 (photo-z 0.203 [0.19-0.21], log M*=8.1, resolved in HST/ACS), i.e. M about -18.0 at first detection. Clean point source in the difference images.",
    "non_detection_remarks": "No measured non-detection: the public alert stream gives no photometry before the first detection. The Rubin template shows only the host galaxy (g=23.8, r=23.4 at this position). No earlier Rubin alert at this position; the field was observed on 2026-11-11 and 2026-11-13.",
-   "n_alerts": 493,
-   "n_visits": 571,
-   "n_nights": 7,
+   "n_alerts": 644,
+   "n_visits": 770,
+   "n_nights": 8,
    "bands": "ugrizy",
    "first_alert_utc": "2026-12-06 06:15:22",
-   "last_alert_utc": "2026-12-17 07:22:24",
+   "last_alert_utc": "2026-12-19 07:55:05",
    "peak_mag": 21.77,
    "peak_band": "u",
    "peak_utc": "2026-12-06 06:22:41",
-   "last_mag": 22.18,
-   "last_band": "r",
-   "last_utc": "2026-12-17 07:14:28",
+   "last_mag": 22.61,
+   "last_band": "y",
+   "last_utc": "2026-12-19 07:38:04",
    "photometry_file": "data/photometry/2026aniz.csv",
-   "lightcurve_as_of": "2026-12-17"
+   "lightcurve_as_of": "2026-12-20"
   },
   {
    "imtc_id": "IMTC-011",
@@ -770,7 +770,7 @@
    "status_source": "TNS search page",
    "classification_credit": null,
    "later_reports": [],
-   "summary": "Red, long-lived transient, 2.3 mag brighter than its very faint host and undetected in u. It was as bright on Nov 13 as in early December (i of about 22.8). It may have started to fade slowly since: r = 23.38 on Dec 6-9 and 23.54 on Dec 14-17, i = 22.85 on Dec 15.",
+   "summary": "Red, long-lived transient, 2.3 mag brighter than its very faint host and undetected in u. It was as bright on Nov 13 as in early December (i of about 22.8). It has been fading slowly since: r = 23.38 on Dec 6-9, 23.55 on Dec 14-17 and 23.67 on Dec 19, i = 22.77 on Dec 6-9 and 22.90 on Dec 19.",
    "hypothesis": "Nature unknown. The report proposed a superluminous supernova (about M = -20.8 if the host photometric redshift of 1.08 is right). That now looks unlikely: the brightness hardly changed between Nov 13 and Dec 9, and the colour is red, where such supernovae are usually blue near maximum light. A Type II supernova on its plateau would look like this if the galaxy is much closer than its photometric redshift suggests. A flare of an active nucleus is not excluded.",
    "host": {
     "name": "COSMOS2020 1583759",
@@ -784,20 +784,20 @@
    },
    "remarks": "Found in the public Rubin/LSST alert stream (Fink and ALeRCE brokers). 228 detections on 6 nights (Nov 13 to Dec 14). i=22.79 (Nov 13); i=22.76-22.88, r=23.3-23.4, z about 22.8, g about 25.0 (Dec 6-9); r=23.6 (Dec 14); undetected in u. Red, long-lived (more than 31 days) and slowly evolving. Position stable to 0.11 arcsec, 0.16 arcsec from the faint galaxy COSMOS2020 1583759 (i=25.1, photo-z 1.08 [0.99-1.22], log M*=8.3); the transient is 2.3 mag brighter than this host. If the photo-z is right, M about -20.8 (superluminous supernova candidate). No Chandra COSMOS-Legacy or AllWISE source at this position.",
    "non_detection_remarks": "No measured non-detection: the public alert stream gives no photometry before the first detection. The Rubin template shows only a very faint source at this position (i about 25.8). No earlier Rubin alert at this position.",
-   "n_alerts": 362,
-   "n_visits": 557,
-   "n_nights": 8,
+   "n_alerts": 478,
+   "n_visits": 767,
+   "n_nights": 9,
    "bands": "ugrizy",
    "first_alert_utc": "2026-11-13 08:01:53",
-   "last_alert_utc": "2026-12-17 07:17:00",
+   "last_alert_utc": "2026-12-19 07:55:05",
    "peak_mag": 22.76,
    "peak_band": "z",
    "peak_utc": "2026-12-07 06:36:34",
-   "last_mag": 23.59,
-   "last_band": "r",
-   "last_utc": "2026-12-17 07:13:59",
+   "last_mag": 22.93,
+   "last_band": "y",
+   "last_utc": "2026-12-19 07:37:59",
    "photometry_file": "data/photometry/2026anja.csv",
-   "lightcurve_as_of": "2026-12-17"
+   "lightcurve_as_of": "2026-12-20"
   },
   {
    "imtc_id": "IMTC-012",
@@ -853,20 +853,20 @@
    },
    "remarks": "Found in the public Rubin/LSST alert stream (Fink and ALeRCE brokers). 164 detections on 6 nights (Nov 13 to Dec 14). g=23.80 (Nov 13); g=22.9-23.0, u=22.99, r=22.92 (Dec 6-9); u=22.64, r=22.65 (Dec 14). Blue, flat spectrum, still brightening after 31 days. Position stable, coincident (0.05 arcsec) with the nucleus of COSMOS2020 1700863 (i=20.06, photo-z 0.86 [0.82-0.90], log M*=11.1), i.e. M about -20.4. No Rubin alert at this position in the previous season; AllWISE W1-W2=0.47; outside the Chandra COSMOS footprint. Nuclear transient: TDE candidate or AGN flare.",
    "non_detection_remarks": "No measured non-detection: the public alert stream gives no photometry before the first detection. No earlier Rubin alert at this position.",
-   "n_alerts": 286,
-   "n_visits": 575,
-   "n_nights": 8,
+   "n_alerts": 394,
+   "n_visits": 771,
+   "n_nights": 9,
    "bands": "ugrizy",
    "first_alert_utc": "2026-11-13 07:57:04",
-   "last_alert_utc": "2026-12-17 07:22:24",
-   "peak_mag": 22.53,
+   "last_alert_utc": "2026-12-19 07:55:05",
+   "peak_mag": 22.49,
    "peak_band": "r",
-   "peak_utc": "2026-12-17 07:14:34",
-   "last_mag": 22.53,
-   "last_band": "r",
-   "last_utc": "2026-12-17 07:14:34",
+   "peak_utc": "2026-12-19 06:25:27",
+   "last_mag": 22.7,
+   "last_band": "y",
+   "last_utc": "2026-12-19 07:38:24",
    "photometry_file": "data/photometry/2026anjb.csv",
-   "lightcurve_as_of": "2026-12-17"
+   "lightcurve_as_of": "2026-12-20"
   },
   {
    "imtc_id": "IMTC-013",
@@ -922,20 +922,20 @@
    },
    "remarks": "Found in the public Rubin/LSST alert stream (Fink and ALeRCE brokers). 150 detections on 5 nights. r=23.34 (Dec 6), 23.09 (Dec 7), 23.01 (Dec 8), 22.43 (Dec 14): rising by 0.9 mag in 8 days. g-r about 1.0, undetected in u (u>25). Position stable to 0.13 arcsec, on a faint galaxy seen in the Rubin template (r=23.3, i=23.1 at this position).",
    "non_detection_remarks": "No measured non-detection: the public alert stream gives no photometry before the first detection. No earlier Rubin alert at this position; the field was observed on 2026-11-11 and 2026-11-13.",
-   "n_alerts": 322,
-   "n_visits": 572,
-   "n_nights": 7,
+   "n_alerts": 465,
+   "n_visits": 766,
+   "n_nights": 8,
    "bands": "ugrizy",
    "first_alert_utc": "2026-12-06 06:35:24",
-   "last_alert_utc": "2026-12-17 07:21:44",
+   "last_alert_utc": "2026-12-19 07:55:05",
    "peak_mag": 22.25,
    "peak_band": "i",
    "peak_utc": "2026-12-16 07:50:41",
-   "last_mag": 22.33,
-   "last_band": "r",
-   "last_utc": "2026-12-17 07:14:06",
+   "last_mag": 22.64,
+   "last_band": "y",
+   "last_utc": "2026-12-19 07:37:52",
    "photometry_file": "data/photometry/2026anjc.csv",
-   "lightcurve_as_of": "2026-12-17"
+   "lightcurve_as_of": "2026-12-20"
   },
   {
    "imtc_id": "IMTC-014",
@@ -991,20 +991,20 @@
    },
    "remarks": "Found in the public Rubin/LSST alert stream (Fink and ALeRCE brokers). 102 detections on 5 nights (Dec 6-14). g=24.75, r=23.75, i=23.13 (Dec 6); r=23.76, i=23.26, z=23.26 (Dec 7); r=23.86, i=23.29, z=23.19 (Dec 8); r=23.95 (Dec 14). Red (g-r about 1.0, r-i about 0.5), undetected in u. Position stable to 0.15 arcsec. Apparently hostless: no source in the Rubin template (fainter than r=27).",
    "non_detection_remarks": "No measured non-detection: the public alert stream gives no photometry before the first detection. No earlier Rubin alert at this position; the field was observed on 2026-11-11 and 2026-11-13.",
-   "n_alerts": 142,
-   "n_visits": 519,
-   "n_nights": 7,
+   "n_alerts": 179,
+   "n_visits": 724,
+   "n_nights": 8,
    "bands": "ugrizy",
    "first_alert_utc": "2026-12-06 06:36:48",
-   "last_alert_utc": "2026-12-17 07:12:51",
+   "last_alert_utc": "2026-12-19 07:55:05",
    "peak_mag": 22.81,
    "peak_band": "z",
    "peak_utc": "2026-12-14 07:56:21",
-   "last_mag": 24.06,
-   "last_band": "r",
-   "last_utc": "2026-12-17 07:12:51",
+   "last_mag": 23.09,
+   "last_band": "y",
+   "last_utc": "2026-12-19 07:37:48",
    "photometry_file": "data/photometry/2026anjd.csv",
-   "lightcurve_as_of": "2026-12-17"
+   "lightcurve_as_of": "2026-12-20"
   },
   {
    "imtc_id": "IMTC-015",
@@ -1060,20 +1060,20 @@
    },
    "remarks": "Found in the public Rubin/LSST alert stream (Fink and ALeRCE brokers). 16 detections on 8 nights. g=22.28, i=22.32 (Nov 27); g=22.19, i=22.27 (Nov 29, peak); g=22.55 (Dec 1); r=22.62 (Dec 6); g=23.26, i=22.72 (Dec 9); r=23.00 (Dec 14). Blue at peak (g-i=-0.1), then fast decline in g (1.1 mag in 10 days) with reddening. Position stable to 0.07 arcsec, coincident (0.05 arcsec) with a faint Euclid Q1 source (VIS=24.75, photo-z unconstrained). The transient is about 30 times brighter than the Rubin template flux at this position (g=25.9, r=24.9).",
    "non_detection_remarks": "No measured non-detection: the public alert stream gives no photometry before the first detection. No earlier Rubin alert at this position (the field was observed on several nights between 2026-10-30 and 2026-11-15).",
-   "n_alerts": 19,
-   "n_visits": 20,
-   "n_nights": 10,
+   "n_alerts": 20,
+   "n_visits": 22,
+   "n_nights": 11,
    "bands": "griz",
    "first_alert_utc": "2026-11-27 06:22:05",
-   "last_alert_utc": "2026-12-17 01:14:17",
+   "last_alert_utc": "2026-12-19 05:05:08",
    "peak_mag": 22.23,
    "peak_band": "g",
    "peak_utc": "2026-11-29 03:35:51",
-   "last_mag": 22.95,
-   "last_band": "z",
-   "last_utc": "2026-12-17 01:14:17",
+   "last_mag": 22.94,
+   "last_band": "i",
+   "last_utc": "2026-12-19 05:05:08",
    "photometry_file": "data/photometry/2026anje.csv",
-   "lightcurve_as_of": "2026-12-17"
+   "lightcurve_as_of": "2026-12-20"
   },
   {
    "imtc_id": "IMTC-016",
@@ -1137,20 +1137,20 @@
    },
    "remarks": "Found in the public Rubin/LSST alert stream (Fink and ALeRCE brokers). 11 detections on 6 nights. i=23.81 (Nov 29), z=23.00 (Dec 6), i=22.93 (Dec 7), r=23.08 and z=22.83 (Dec 8), i=22.91 (Dec 9), r=23.48 (Dec 14). Position stable to 0.06 arcsec. Apparently hostless: no source in the Rubin template (fainter than r=26.5) and no Euclid Q1 source within 2.5 arcsec.",
    "non_detection_remarks": "No measured non-detection: the public alert stream gives no photometry before the first detection. No earlier Rubin alert at this position (the field was observed on many nights since 2026-10-30).",
-   "n_alerts": 14,
-   "n_visits": 16,
-   "n_nights": 8,
+   "n_alerts": 15,
+   "n_visits": 18,
+   "n_nights": 9,
    "bands": "riz",
    "first_alert_utc": "2026-11-29 05:22:40",
-   "last_alert_utc": "2026-12-16 04:25:29",
+   "last_alert_utc": "2026-12-18 05:11:53",
    "peak_mag": 22.79,
    "peak_band": "i",
    "peak_utc": "2026-12-15 03:28:51",
-   "last_mag": 23.09,
+   "last_mag": 23.13,
    "last_band": "r",
-   "last_utc": "2026-12-16 04:25:29",
+   "last_utc": "2026-12-18 05:11:53",
    "photometry_file": "data/photometry/2026anjf.csv",
-   "lightcurve_as_of": "2026-12-17"
+   "lightcurve_as_of": "2026-12-20"
   },
   {
    "imtc_id": "IMTC-017",
@@ -1219,7 +1219,7 @@
    "last_band": "i",
    "last_utc": "2026-12-17 01:30:51",
    "photometry_file": "data/photometry/2026anjh.csv",
-   "lightcurve_as_of": "2026-12-17"
+   "lightcurve_as_of": "2026-12-20"
   },
   {
    "imtc_id": "IMTC-018",
@@ -1275,20 +1275,20 @@
    },
    "remarks": "Found in the public Rubin/LSST alert stream (Fink and ALeRCE brokers). 10 detections on 7 nights. g=22.93, i=23.05 (Nov 27), i=22.79 (Nov 29), r=22.59 (Nov 30), i=22.46 (Dec 1), r=22.01 (Dec 6), i=22.07 (Dec 9), r=22.01 (Dec 14): brightening by about 1 mag in i over 12 days, flat in r since Dec 6. Position stable to 0.07 arcsec, coincident (0.05 arcsec) with a Euclid Q1 galaxy (photo-z 0.52).",
    "non_detection_remarks": "No measured non-detection: the public alert stream gives no photometry before the first detection. No earlier Rubin alert at this position (the field was observed on several nights between 2026-10-30 and 2026-11-15).",
-   "n_alerts": 13,
-   "n_visits": 14,
-   "n_nights": 9,
+   "n_alerts": 15,
+   "n_visits": 16,
+   "n_nights": 10,
    "bands": "griz",
    "first_alert_utc": "2026-11-27 06:22:05",
-   "last_alert_utc": "2026-12-17 01:13:39",
+   "last_alert_utc": "2026-12-19 04:36:33",
    "peak_mag": 22.01,
    "peak_band": "r",
    "peak_utc": "2026-12-14 07:45:12",
-   "last_mag": 22.24,
+   "last_mag": 22.18,
    "last_band": "z",
-   "last_utc": "2026-12-17 01:13:39",
+   "last_utc": "2026-12-19 04:26:16",
    "photometry_file": "data/photometry/2026anji.csv",
-   "lightcurve_as_of": "2026-12-17"
+   "lightcurve_as_of": "2026-12-20"
   },
   {
    "imtc_id": "IMTC-019",
@@ -1357,7 +1357,7 @@
    "last_band": "i",
    "last_utc": "2026-12-17 04:54:35",
    "photometry_file": "data/photometry/2026anjj.csv",
-   "lightcurve_as_of": "2026-12-17"
+   "lightcurve_as_of": "2026-12-20"
   },
   {
    "imtc_id": "IMTC-020",
@@ -1399,7 +1399,7 @@
    "status_source": "TNS search page",
    "classification_credit": null,
    "later_reports": [],
-   "summary": "Very blue source (u - r = -0.50 +/- 0.11) first detected on Dec 14, six times in 14 minutes on five different CCDs, at the edge of a faint galaxy. It was not seen when the same area was observed on Dec 6-9. Reported 18 hours after its first detection. Seen again on Dec 15 in g, r, i and z (g = 23.03 +/- 0.04, r = 23.12 +/- 0.04, i = 23.30 +/- 0.04): still blue, and 0.16 +/- 0.11 mag brighter in r than the night before.",
+   "summary": "Very blue source (u - r = -0.50 +/- 0.11) first detected on Dec 14, six times in 14 minutes on five different CCDs, at the edge of a faint galaxy. It was not seen when the same area was observed on Dec 6-9. Reported 18 hours after its first detection. Seen again on Dec 15 in g, r, i and z (g = 23.03 +/- 0.04, r = 23.12 +/- 0.04, i = 23.30 +/- 0.04): still blue, and 0.16 +/- 0.11 mag brighter in r than the night before. On Dec 19 it was brighter, mostly in i and z (i = 23.00, z = 23.12).",
    "hypothesis": "Hot, young extragalactic transient (infant supernova or fast blue transient). A flare from an undetected faint star, possible after the first night, no longer fits: the source was as bright, or brighter, 22 hours later.",
    "host": {
     "name": "",
@@ -1413,20 +1413,20 @@
    },
    "remarks": "Found in the public Rubin/LSST alert stream (Fink and ALeRCE brokers). New source on 2026-12-14: 6 detections in 14 minutes (07:37-07:51 UT) on five different CCDs, u = 22.70, 22.74, 23.02, 22.86 and r = 23.31, 23.24 (AB, S/N 6.6 to 9.1), constant within the errors. Very blue: u-r = -0.45 +/- 0.12. Position stable to 0.15 arcsec, no trail: not a solar-system object (2 mag bluer than sunlight). Clean point source in the u and r difference images; the template has no flux at this position in u (about 90 nJy) and only the edge of a galaxy in r. It lies 0.87 arcsec from the centre of a faint extended galaxy (Legacy Survey DR10: type EXP, g=23.89, r=23.27, i=22.94, z=22.83, half-light radius 0.56 arcsec). No point source in Legacy DR10 (which includes Gaia) within 6 arcsec, and no other object within 4 arcsec in the ALeRCE Rubin database (since January 2026). It was not seen when the area was observed on Dec 6-9, which suggests that it appeared within about 6 days before discovery. Hot, young extragalactic transient candidate (infant supernova or fast blue transient). Only one night of data so far: a long flare from an undetected faint star is not excluded.",
    "non_detection_remarks": "No measured non-detection: the public alert stream gives no photometry before the first detection. No earlier Rubin alert at this position; alerts from neighbouring objects show r-band visits of this area on 2026-12-06 and 2026-12-08 with a 5-sigma depth near 24.0.",
-   "n_alerts": 102,
-   "n_visits": 244,
-   "n_nights": 3,
+   "n_alerts": 212,
+   "n_visits": 439,
+   "n_nights": 4,
    "bands": "ugrizy",
    "first_alert_utc": "2026-12-14 07:37:33",
-   "last_alert_utc": "2026-12-17 07:21:05",
+   "last_alert_utc": "2026-12-19 07:54:26",
    "peak_mag": 22.78,
    "peak_band": "u",
    "peak_utc": "2026-12-14 07:45:02",
-   "last_mag": 23.07,
-   "last_band": "r",
-   "last_utc": "2026-12-17 07:13:55",
+   "last_mag": 22.78,
+   "last_band": "y",
+   "last_utc": "2026-12-19 07:37:22",
    "photometry_file": "data/photometry/2026anjn.csv",
-   "lightcurve_as_of": "2026-12-17"
+   "lightcurve_as_of": "2026-12-20"
   },
   {
    "imtc_id": "IMTC-021",
@@ -1468,7 +1468,7 @@
    "status_source": "TNS search page",
    "classification_credit": null,
    "later_reports": [],
-   "summary": "Very blue source (u - r = -0.38 +/- 0.12) first detected on Dec 14, five times in 11 minutes on four different CCDs, in the outskirts of a disc galaxy. It was not seen when the same area was observed on Dec 6-9. Reported 18 hours after its first detection. Seen again on Dec 15 in g, r, i and z, as bright in r as the night before (23.27 +/- 0.02, against 23.37 +/- 0.10) and still blue (g = 23.07 +/- 0.03, i = 23.46 +/- 0.02).",
+   "summary": "Very blue source (u - r = -0.38 +/- 0.12) first detected on Dec 14, five times in 11 minutes on four different CCDs, in the outskirts of a disc galaxy. It was not seen when the same area was observed on Dec 6-9. Reported 18 hours after its first detection. Seen again on Dec 15 in g, r, i and z, as bright in r as the night before (23.27 +/- 0.02, against 23.37 +/- 0.10) and still blue (g = 23.07 +/- 0.03, i = 23.46 +/- 0.02). On Dec 19 it was brighter, mostly in i and z (i = 23.10, z = 23.22).",
    "hypothesis": "Hot, young extragalactic transient (infant supernova or fast blue transient); about M_u = -18.0 (M_r = -17.6) if at the host photometric redshift. A flare from an undetected faint star, possible after the first night, no longer fits: the source was as bright 22 hours later.",
    "host": {
     "name": "",
@@ -1482,20 +1482,20 @@
    },
    "remarks": "Found in the public Rubin/LSST alert stream (Fink and ALeRCE brokers). New source on 2026-12-14: 5 detections in 11 minutes (07:37-07:49 UT) on four different CCDs, u = 23.01, 22.93, 22.88, 23.10 and r = 23.42 (AB, S/N 6.9 to 8.5), constant within the errors. Very blue: u-r = -0.44 +/- 0.17. Position stable to 0.05 arcsec, no trail: not a solar-system object (2 mag bluer than sunlight). Clean point source in the u and r difference images; template flux at this position about 275 nJy in u and 1170 nJy in r (outskirts of a galaxy). It lies 3.1 arcsec from the centre of a disc galaxy (Legacy Survey DR10: type EXP, g=21.47, r=20.78, i=20.54, z=20.40, half-light radius 1.5 arcsec). No point source in Legacy DR10 (which includes Gaia) within 6 arcsec, and no other object within 4 arcsec in the ALeRCE Rubin database (since January 2026). It was not seen when the area was observed on Dec 6-9, which suggests that it appeared within about 6 days before discovery. Hot, young extragalactic transient candidate (infant supernova or fast blue transient). Only one night of data so far: a long flare from an undetected faint star is not excluded.",
    "non_detection_remarks": "No measured non-detection: the public alert stream gives no photometry before the first detection. No earlier Rubin alert at this position; alerts from neighbouring objects show r-band visits of this area on 2026-12-06 and 2026-12-08 with a 5-sigma depth near 23.9.",
-   "n_alerts": 63,
-   "n_visits": 267,
-   "n_nights": 3,
+   "n_alerts": 149,
+   "n_visits": 473,
+   "n_nights": 4,
    "bands": "ugrizy",
    "first_alert_utc": "2026-12-14 07:37:33",
-   "last_alert_utc": "2026-12-17 07:22:24",
-   "peak_mag": 22.99,
-   "peak_band": "u",
-   "peak_utc": "2026-12-14 07:42:20",
-   "last_mag": 23.11,
-   "last_band": "r",
-   "last_utc": "2026-12-17 07:14:01",
+   "last_alert_utc": "2026-12-19 07:54:26",
+   "peak_mag": 22.98,
+   "peak_band": "g",
+   "peak_utc": "2026-12-19 07:01:02",
+   "last_mag": 23.16,
+   "last_band": "y",
+   "last_utc": "2026-12-19 07:37:42",
    "photometry_file": "data/photometry/2026anjo.csv",
-   "lightcurve_as_of": "2026-12-17"
+   "lightcurve_as_of": "2026-12-20"
   },
   {
    "imtc_id": "IMTC-022",
@@ -1572,7 +1572,7 @@
    "last_band": "g",
    "last_utc": "2026-12-17 01:27:45",
    "photometry_file": "data/photometry/2026anjq.csv",
-   "lightcurve_as_of": "2026-12-17"
+   "lightcurve_as_of": "2026-12-20"
   },
   {
    "imtc_id": "IMTC-023",
@@ -1641,7 +1641,7 @@
    "last_band": "i",
    "last_utc": "2026-12-17 01:30:51",
    "photometry_file": "data/photometry/2026anjr.csv",
-   "lightcurve_as_of": "2026-12-17"
+   "lightcurve_as_of": "2026-12-20"
   },
   {
    "imtc_id": "IMTC-024",
@@ -1718,7 +1718,7 @@
    "last_band": "g",
    "last_utc": "2026-12-17 01:27:27",
    "photometry_file": "data/photometry/2026anjs.csv",
-   "lightcurve_as_of": "2026-12-17"
+   "lightcurve_as_of": "2026-12-20"
   },
   {
    "imtc_id": "IMTC-025",
@@ -1760,7 +1760,7 @@
    "status_source": "TNS search page",
    "classification_credit": null,
    "later_reports": [],
-   "summary": "Long-lived transient on a very faint, compact host: it rose in the first week of November, when it was blue (g - i = -0.26 +/- 0.15 on Nov 5), then stayed on a plateau for more than five weeks (r of about 22.8, i = 22.69 on Dec 15) while cooling: g has faded by 0.8 mag since Nov 7 (g = 23.47 on Dec 15). About 2 mag brighter than its host. It was already detected on Oct 30, the first night of the current season in the public alert stream (the report's \"first Rubin visit of this field\" means that night; a few isolated alerts of this field date from February 2026).",
+   "summary": "Long-lived transient on a very faint, compact host: it rose in the first week of November, when it was blue (g - i = -0.26 +/- 0.15 on Nov 5), then stayed on a plateau for more than five weeks (r of about 22.8, i = 22.69 on Dec 15) while cooling: g has faded by 0.8 mag since Nov 7 (g = 23.47 on Dec 15). On Dec 19 it was at i = 22.85. About 2 mag brighter than its host. It was already detected on Oct 30, the first night of the current season in the public alert stream (the report's \"first Rubin visit of this field\" means that night; a few isolated alerts of this field date from February 2026).",
    "hypothesis": "Slowly evolving supernova (Type II/IIn), or flare of an active nucleus. A superluminous supernova, the other possibility given in the report, now looks unlikely: the object rose within about a week, then stayed on an irregular plateau for five weeks, where superluminous supernovae rise and fade slowly and smoothly.",
    "host": {
     "name": "",
@@ -1774,20 +1774,20 @@
    },
    "remarks": "Found in the public Rubin/LSST alert stream (ALeRCE and Fink brokers), Euclid Deep Field South. Long-lived blue transient on a very faint compact host. 37 detections on 17 nights from 2026-10-30 to 2026-12-08 in g, r, i, z, all positive, median real/bogus 0.99, no dipole flag, position stable to 0.07 arcsec. Already present in the first Rubin visit of this field (2026-10-30: g = 23.25 +/- 0.11, 23.11 +/- 0.10); it rose to g = 22.73, r = 22.85, i = 22.98 on Nov 5-9 and has stayed on a plateau for 5 weeks: r = 22.77 (Nov 11-15), 22.81 (Nov 30-Dec 1), 22.87 +/- 0.04 (Dec 6-8). Slow cooling: g fades (22.83, then 22.94 on Nov 30-Dec 1) while i and z brighten slightly (i = 22.69 on Nov 30-Dec 1, z = 22.67 on Dec 6-8); g-r from -0.12 to +0.13 in 25 days. No significant variation within a night. Host: point-like source at 0.04 arcsec in Legacy DR10 (g=24.58, r=24.56, i=24.19, z=23.50), also compact in Euclid Q1; the Rubin template fluxes agree, so the transient is about 2 mag brighter than its host in g, r and i. Legacy DR8 photo-z of the host: 1.4 +/- 0.7 (poorly constrained). No source within 4 arcsec in 4XMM-DR13, Milliquas or MORX. ALeRCE stamp classifier: bogus. Slowly evolving supernova candidate (Type II/IIn, or superluminous if the host is at z of order 1); an AGN flare is not excluded.",
    "non_detection_remarks": "No measured non-detection: the object is already detected in the first visit of this field in the public Rubin alert stream (2026-10-30). Legacy Survey DR10 images (2013-2019) and the Rubin template show only the faint host (r = 24.6).",
-   "n_alerts": 40,
-   "n_visits": 44,
-   "n_nights": 19,
+   "n_alerts": 42,
+   "n_visits": 46,
+   "n_nights": 21,
    "bands": "griz",
    "first_alert_utc": "2026-10-30 03:23:14",
-   "last_alert_utc": "2026-12-15 03:45:56",
+   "last_alert_utc": "2026-12-19 05:33:30",
    "peak_mag": 22.31,
    "peak_band": "z",
    "peak_utc": "2026-11-30 03:53:19",
-   "last_mag": 22.69,
+   "last_mag": 22.85,
    "last_band": "i",
-   "last_utc": "2026-12-15 03:45:56",
+   "last_utc": "2026-12-19 05:33:30",
    "photometry_file": "data/photometry/2026anjt.csv",
-   "lightcurve_as_of": "2026-12-17"
+   "lightcurve_as_of": "2026-12-20"
   },
   {
    "imtc_id": "IMTC-026",
@@ -1856,7 +1856,7 @@
    "last_band": "i",
    "last_utc": "2026-12-17 01:30:51",
    "photometry_file": "data/photometry/2026anju.csv",
-   "lightcurve_as_of": "2026-12-17"
+   "lightcurve_as_of": "2026-12-20"
   },
   {
    "imtc_id": "IMTC-027",
@@ -1925,7 +1925,7 @@
    "last_band": "i",
    "last_utc": "2026-12-17 01:30:51",
    "photometry_file": "data/photometry/2026anjv.csv",
-   "lightcurve_as_of": "2026-12-17"
+   "lightcurve_as_of": "2026-12-20"
   },
   {
    "imtc_id": "IMTC-028",
@@ -1994,7 +1994,7 @@
    "last_band": "i",
    "last_utc": "2026-12-17 01:30:51",
    "photometry_file": "data/photometry/2026ankm.csv",
-   "lightcurve_as_of": "2026-12-17"
+   "lightcurve_as_of": "2026-12-20"
   },
   {
    "imtc_id": "IMTC-029",
@@ -2050,20 +2050,20 @@
    },
    "remarks": "Found in the public Rubin/LSST alert stream (ALeRCE and Fink brokers), Extended Chandra Deep Field South. Transient 0.25 arcsec from the centre of a compact galaxy, caught young and now on a plateau. First detected on 2026-11-14 at r = 23.22 +/- 0.07 and 23.02 +/- 0.06 (06:24:54 and 06:25:32 UT, two CCDs); no alert at this position in the r-band visits of the area on the two previous nights (5-sigma depths about 24.5 on Nov 12 and 24.2 on Nov 13), so it probably brightened by at least 1 mag in a day. 16 detections on 9 nights (to Dec 15), all positive, real/bogus 0.58-0.90, no dipole flag, position stable to 0.06 arcsec (same centroid in r, i and z). Nightly means (AB): r = 23.12 (Nov 14), 22.60 +/- 0.07 (Nov 30), 22.99 (Dec 6), 22.81 (Dec 8); i = 22.86 (Nov 27), 22.83 (Nov 29), 22.82 (Dec 7), 22.86 (Dec 9), 22.91 +/- 0.07 (Dec 15); z = 22.91 (Dec 6), 22.76 (Dec 8). The i band has stayed constant to within 0.1 mag for 18 days. Clean point source in the difference images. Host: Legacy DR10 type REX, g=21.54, r=20.93, i=20.63, z=20.52, Legacy DR8 photo-z 0.34 +/- 0.09, i.e. a projected offset of 1.2 kpc and M_r about -18.4 at maximum (-17.7 to -18.9). No Gaia source within 2.5 arcsec, no X-ray source within 15 arcsec in the XMM-Newton, Chandra and eRASS1 source catalogues, no other object within 4 arcsec in the ALeRCE Rubin database. ALeRCE stamp classifier: SN (0.94). Supernova candidate; the fast rise and the plateau suggest a Type II.",
    "non_detection_remarks": "No measured non-detection: the public alert stream gives no photometry before the first detection. No Rubin alert at this position in the visits of the area on 2026-11-13 (r, three visits, 5-sigma depth about 24.2 from neighbouring alerts; i, depth about 23.6) and on 2026-11-12 (r, two visits, depth about 24.5).",
-   "n_alerts": 19,
-   "n_visits": 30,
-   "n_nights": 11,
+   "n_alerts": 20,
+   "n_visits": 31,
+   "n_nights": 12,
    "bands": "riz",
    "first_alert_utc": "2026-11-14 06:24:54",
-   "last_alert_utc": "2026-12-17 04:55:13",
+   "last_alert_utc": "2026-12-18 05:11:53",
    "peak_mag": 22.6,
    "peak_band": "r",
    "peak_utc": "2026-11-30 05:21:01",
-   "last_mag": 22.92,
-   "last_band": "i",
-   "last_utc": "2026-12-17 04:54:52",
+   "last_mag": 23.13,
+   "last_band": "r",
+   "last_utc": "2026-12-18 05:11:53",
    "photometry_file": "data/photometry/2026ankn.csv",
-   "lightcurve_as_of": "2026-12-17"
+   "lightcurve_as_of": "2026-12-20"
   },
   {
    "imtc_id": "IMTC-030",
@@ -2119,20 +2119,20 @@
    },
    "remarks": "Found in the public Rubin/LSST alert stream (ALeRCE and Fink brokers), Extended Chandra Deep Field South. Transient 0.4 arcsec from the core of a bright galaxy. 21 detections on 11 nights (2026-11-14 to 12-15), 12 CCDs, S/N up to 48, position stable to 0.08 arcsec with the same centroid in r and i; same 0.4 arcsec offset measured on the Rubin template stamps. First detected on 2026-11-14 at r = 22.72 +/- 0.07 and 22.36 +/- 0.05, 38 s apart: on this bright core, visits of one night differ by 0.1-0.4 mag, so the nightly means are good to about 0.15 mag. r = 22.5 (Nov 14), 21.3 (Nov 30), 21.5 (Dec 6), 21.4 (Dec 8), 21.75 (Dec 14); i = 21.3 (Nov 27), 21.2 (Nov 29), 21.35 (Dec 7), 21.56 (Dec 9), 21.7 (Dec 15). It rose by about 1.2 mag in r in 16 days, peaked around Nov 29-30 and has faded by 0.5 mag since. Clean point source in the r and i difference images (z points unreliable, not used). Host: Legacy DR10 type SER, g=20.10, r=18.86, i=18.43, z=18.17, Legacy DR8 photo-z 0.235 +/- 0.014, i.e. a projected offset of 1.5 kpc and M about -18.9 at maximum. The Gaia DR3 entry 0.41 arcsec away (G=21.4, no parallax or proper motion) is its core. Host WISE colour not AGN-like (W1-W2 = 0.27); no X-ray source within 15 arcsec in the XMM-Newton, Chandra and eRASS1 source catalogues. Two single-epoch alerts within 4 arcsec in January 2026, both classified bogus. ALeRCE stamp classifier: SN (0.70). Supernova candidate, possibly a Type Ia given the luminosity and time scale.",
    "non_detection_remarks": "No measured non-detection: the public alert stream gives no photometry before the first detection. No Rubin alert at this position in the two i-band visits of the area on 2026-11-11 (5-sigma depth about 23.9 from neighbouring alerts).",
-   "n_alerts": 25,
-   "n_visits": 30,
-   "n_nights": 13,
+   "n_alerts": 26,
+   "n_visits": 31,
+   "n_nights": 14,
    "bands": "riz",
    "first_alert_utc": "2026-11-14 06:24:54",
-   "last_alert_utc": "2026-12-17 04:55:13",
+   "last_alert_utc": "2026-12-18 05:11:53",
    "peak_mag": 21.2,
    "peak_band": "i",
    "peak_utc": "2026-11-29 05:23:03",
-   "last_mag": 22.01,
-   "last_band": "i",
-   "last_utc": "2026-12-17 04:54:54",
+   "last_mag": 21.87,
+   "last_band": "r",
+   "last_utc": "2026-12-18 05:11:53",
    "photometry_file": "data/photometry/2026anko.csv",
-   "lightcurve_as_of": "2026-12-17"
+   "lightcurve_as_of": "2026-12-20"
   },
   {
    "imtc_id": "IMTC-031",
@@ -2201,7 +2201,7 @@
    "last_band": "i",
    "last_utc": "2026-12-15 03:45:56",
    "photometry_file": "data/photometry/2026ankp.csv",
-   "lightcurve_as_of": "2026-12-17"
+   "lightcurve_as_of": "2026-12-20"
   },
   {
    "imtc_id": "IMTC-032",
@@ -2270,7 +2270,7 @@
    "last_band": "i",
    "last_utc": "2026-12-15 03:45:56",
    "photometry_file": "data/photometry/2026ankq.csv",
-   "lightcurve_as_of": "2026-12-17"
+   "lightcurve_as_of": "2026-12-20"
   },
   {
    "imtc_id": "IMTC-033",
@@ -2326,20 +2326,20 @@
    },
    "remarks": "Found in the public Rubin/LSST alert stream (ALeRCE and Fink brokers), Euclid Deep Field South. Red transient 0.27 arcsec from the centre of a red early-type galaxy. 16 detections on 11 nights (2026-11-08 to 12-15), 13 different CCDs, all positive, real/bogus 0.81 to 1.00, no dipole flag, position stable to 0.14 arcsec (same centroid in r, i and z). Rise of three weeks, then a plateau (nightly means, AB): r = 24.05 +/- 0.19 (Nov 8), 23.91 (Nov 12), 23.50 (Nov 14), 22.83 +/- 0.07 (Nov 30), 22.93 (Dec 6), 23.00 (Dec 8); i = 22.73 (Nov 27), 22.58 +/- 0.05 (Nov 29), 22.72 (Dec 1), 22.62 (Dec 9), 22.68 +/- 0.09 (Dec 15); z = 22.60 (Nov 30), 22.68 (Dec 6), 22.49 (Dec 8); g = 24.74 +/- 0.24 (Dec 9), i.e. g-r of about +1.7. Point source in the i difference images. Host: Legacy DR10 type DEV, g=23.78, r=22.09, i=21.49, z=21.13, half-light radius 0.5 arcsec, Legacy DR8 photo-z 0.47 +/- 0.05, i.e. a projected offset of 1.6 kpc and M_i about -19.1 at maximum. No Gaia source within 2.5 arcsec, no X-ray source within 15 arcsec in the XMM-Newton, Chandra and eRASS1 source catalogues, not in Milliquas or MORX. One isolated single-epoch alert 1.9 arcsec away in February 2026, classified bogus. ALeRCE stamp classifier: bogus (0.48), in spite of 16 detections on 13 CCDs. Supernova candidate; the red early-type host, the colour and the luminosity would suit a Type Ia near maximum at z of about 0.47.",
    "non_detection_remarks": "No measured non-detection: the public alert stream gives no photometry before the first detection. No source within 2.5 arcmin has an alert before 2026-11-08 this season, so the area was probably not observed earlier.",
-   "n_alerts": 16,
-   "n_visits": 20,
-   "n_nights": 11,
+   "n_alerts": 18,
+   "n_visits": 23,
+   "n_nights": 13,
    "bands": "griz",
    "first_alert_utc": "2026-11-08 07:50:04",
-   "last_alert_utc": "2026-12-15 03:45:56",
+   "last_alert_utc": "2026-12-19 05:33:30",
    "peak_mag": 22.49,
    "peak_band": "z",
    "peak_utc": "2026-12-08 03:45:29",
-   "last_mag": 22.68,
+   "last_mag": 22.87,
    "last_band": "i",
-   "last_utc": "2026-12-15 03:45:56",
+   "last_utc": "2026-12-19 05:33:30",
    "photometry_file": "data/photometry/2026ankr.csv",
-   "lightcurve_as_of": "2026-12-17"
+   "lightcurve_as_of": "2026-12-20"
   },
   {
    "imtc_id": "IMTC-034",
@@ -2395,20 +2395,20 @@
    },
    "remarks": "Found in the public Rubin/LSST alert stream (ALeRCE and Fink brokers), Euclid Deep Field South. Slowly evolving red transient 0.35 arcsec from a faint compact source. 24 detections on 15 nights (2026-11-05 to 12-15), 20 different CCDs, all positive, median real/bogus 0.99, no dipole flag. Rise of 25 days, then a slow decline (nightly means, AB): r = 23.49 +/- 0.13 (Nov 5), 23.63 (Nov 6), 23.07 (Nov 8), 22.80 (Nov 12), 22.50 (Nov 14), 22.36 +/- 0.04 (Nov 30), 22.55 (Dec 6); i = 23.09 (Nov 9), 23.03 (Nov 11), 22.32 (Nov 27), 22.27 (Nov 29), 22.36 (Dec 1), 22.65 (Dec 9), 22.70 +/- 0.09 (Dec 15); g = 23.85 (Nov 9), 23.05 (Nov 13), 23.69 (Dec 1). It reddened from g-r = +0.55 (Nov 13-14) to +1.3 (Nov 30-Dec 1). The 22 detections from Nov 6 onwards agree in position to 0.07 arcsec rms, with the same centroid in g, r, i and z; the two discovery-night detections (S/N 6) lie 0.5 arcsec to the east, towards the compact source. That source is point-like in Legacy DR10 (g=24.31, r=23.18, i=22.82, z=22.68; DR8 photo-z 0.65 +/- 0.19, uncertain); if it is the host at that redshift, the offset is 2.4 kpc and M_i about -20.1 at maximum. No Gaia source within 2.5 arcsec, no X-ray source within 15 arcsec in the XMM-Newton, Chandra and eRASS1 source catalogues, not in Milliquas or MORX. ALeRCE stamp classifier: AGN (0.80). Supernova candidate; the constant 0.35 arcsec offset argues against variability of the compact source itself.",
    "non_detection_remarks": "No measured non-detection: the public alert stream gives no photometry before the first detection. No Rubin alert at this position in the visits of the area on 2026-10-31 (r, 5-sigma depth about 23.8 from neighbouring alerts; z, about 22.7) and on 2026-10-30 (g, about 23.7; i, about 22.7).",
-   "n_alerts": 25,
-   "n_visits": 31,
-   "n_nights": 16,
+   "n_alerts": 26,
+   "n_visits": 32,
+   "n_nights": 17,
    "bands": "griz",
    "first_alert_utc": "2026-11-05 04:38:30",
-   "last_alert_utc": "2026-12-17 01:13:39",
+   "last_alert_utc": "2026-12-19 04:15:30",
    "peak_mag": 22.27,
    "peak_band": "i",
    "peak_utc": "2026-11-29 03:39:43",
-   "last_mag": 23.04,
+   "last_mag": 22.91,
    "last_band": "z",
-   "last_utc": "2026-12-17 01:13:39",
+   "last_utc": "2026-12-19 04:15:30",
    "photometry_file": "data/photometry/2026anks.csv",
-   "lightcurve_as_of": "2026-12-17"
+   "lightcurve_as_of": "2026-12-20"
   },
   {
    "imtc_id": "IMTC-035",
@@ -2464,20 +2464,20 @@
    },
    "remarks": "Found in the public Rubin/LSST alert stream (ALeRCE and Fink brokers), Extended Chandra Deep Field South. Slowly evolving transient on a very faint galaxy. 27 detections on 14 nights (2026-11-09 to 12-15), 14 different CCDs, all positive, median real/bogus 0.99, no dipole flag, position stable to 0.12 arcsec (same centroid in r, i and z). Slow rise for three weeks, then a decline (nightly means, AB): i = 23.24 +/- 0.09 (Nov 9), 23.33 (Nov 11), 22.84 (Nov 27), 22.84 (Nov 29), 22.82 +/- 0.05 (Dec 7), 23.05 (Dec 9), 23.26 +/- 0.14 (Dec 15); r = 23.17 (Nov 12), 23.02 (Nov 13), 23.03 (Nov 14), 22.69 +/- 0.08 (Nov 30), 22.99 (Dec 6), 22.98 (Dec 8), 23.42 +/- 0.18 (Dec 14); z = 23.49 (Nov 12), 23.24 (Nov 14), 22.96 (Dec 6), 22.88 (Dec 8). Colour nearly constant (r-i between -0.2 and +0.2). Clean point source in the difference images. Host: Legacy DR10 type REX at 0.12 arcsec, g=25.33, r=24.60, i=24.05, z=23.82, half-light radius 0.2 arcsec; the Rubin template fluxes agree (about 320 nJy in r, 650 nJy in i), so at maximum the transient was 9 times brighter than its host in r and 4 times in i. No usable redshift (Legacy DR8 photo-z 1.3 +/- 0.6). No Gaia source within 2.5 arcsec, no X-ray source within 15 arcsec in the XMM-Newton, Chandra and eRASS1 source catalogues, not in Milliquas or MORX, no other object within 4 arcsec in the ALeRCE Rubin database. ALeRCE stamp classifier: bogus (0.78), in spite of 27 detections on 14 CCDs. Supernova candidate.",
    "non_detection_remarks": "No measured non-detection: the public alert stream gives no photometry before the first detection. No Rubin alert at this position in the i-band visits of the area on 2026-10-30 and 2026-11-05 (5-sigma depths about 23.2 from neighbouring alerts, i.e. no deeper than the discovery magnitude).",
-   "n_alerts": 30,
-   "n_visits": 37,
-   "n_nights": 15,
+   "n_alerts": 31,
+   "n_visits": 38,
+   "n_nights": 16,
    "bands": "riz",
    "first_alert_utc": "2026-11-09 05:45:39",
-   "last_alert_utc": "2026-12-16 04:26:06",
+   "last_alert_utc": "2026-12-18 05:11:53",
    "peak_mag": 22.69,
    "peak_band": "r",
    "peak_utc": "2026-11-30 05:21:01",
-   "last_mag": 23.47,
+   "last_mag": 23.52,
    "last_band": "r",
-   "last_utc": "2026-12-16 04:25:51",
+   "last_utc": "2026-12-18 05:11:53",
    "photometry_file": "data/photometry/2026ankt.csv",
-   "lightcurve_as_of": "2026-12-17"
+   "lightcurve_as_of": "2026-12-20"
   },
   {
    "imtc_id": "IMTC-036",
@@ -2533,20 +2533,20 @@
    },
    "remarks": "Found in the public Rubin/LSST alert stream (ALeRCE and Fink brokers), Extended Chandra Deep Field South. Transient on a very faint galaxy, seen rising, peaking and fading. 25 detections on 12 nights (2026-11-11 to 12-15), 14 different CCDs, all positive, median real/bogus 0.97, no dipole flag, position stable to 0.09 arcsec (same centroid in r, i and z). First detected on 2026-11-11 at i = 23.80 +/- 0.21 and 23.44 +/- 0.14 (05:39:18 and 05:39:57 UT, two CCDs). Nightly means (AB): i = 23.58 (Nov 11), 22.74 +/- 0.09 (Nov 27), 22.88 (Nov 29), 23.06 (Dec 7), 23.38 +/- 0.11 (Dec 15); r = 23.39 (Nov 12), 23.24 (Nov 14), 22.82 +/- 0.09 (Nov 30), 23.16 (Dec 6), 23.51 +/- 0.19 (Dec 14); z = 23.32 (Nov 12), 22.57 +/- 0.13 (Dec 1), 22.72 (Dec 8). Maximum around Nov 27-30, 0.8 mag above discovery, then a decline of 0.6-0.7 mag in r and i by Dec 14-15. Clean point source in the difference images. Host: Legacy DR10 type REX at 0.25 arcsec, g=25.42, r=24.66, i=23.96, z=24.07, no photometric redshift; the Rubin template fluxes agree (about 250 nJy in r, 650 nJy in i), so at maximum the transient was 10 times brighter than its host in r and 4 times in i. No Gaia source within 2.5 arcsec, no X-ray source within 15 arcsec in the XMM-Newton, Chandra and eRASS1 source catalogues, not in Milliquas or MORX, no other object within 4 arcsec in the ALeRCE Rubin database. ALeRCE stamp classifier: bogus (0.62), in spite of 25 detections on 14 CCDs. Supernova candidate.",
    "non_detection_remarks": "No measured non-detection: the public alert stream gives no photometry before the first detection. No Rubin alert at this position in the r-band visit of the area on 2026-11-05 (5-sigma depth about 23.6 from neighbouring alerts).",
-   "n_alerts": 29,
-   "n_visits": 38,
-   "n_nights": 15,
+   "n_alerts": 30,
+   "n_visits": 39,
+   "n_nights": 16,
    "bands": "riz",
    "first_alert_utc": "2026-11-11 05:39:17",
-   "last_alert_utc": "2026-12-17 04:55:13",
+   "last_alert_utc": "2026-12-18 05:11:53",
    "peak_mag": 22.57,
    "peak_band": "z",
    "peak_utc": "2026-12-01 06:24:17",
-   "last_mag": 23.45,
-   "last_band": "i",
-   "last_utc": "2026-12-17 04:54:53",
+   "last_mag": 23.7,
+   "last_band": "r",
+   "last_utc": "2026-12-18 05:11:53",
    "photometry_file": "data/photometry/2026anku.csv",
-   "lightcurve_as_of": "2026-12-17"
+   "lightcurve_as_of": "2026-12-20"
   },
   {
    "imtc_id": "IMTC-037",
@@ -2615,7 +2615,7 @@
    "last_band": "i",
    "last_utc": "2026-12-15 03:36:35",
    "photometry_file": "data/photometry/2026ankv.csv",
-   "lightcurve_as_of": "2026-12-17"
+   "lightcurve_as_of": "2026-12-20"
   },
   {
    "imtc_id": "IMTC-038",
@@ -2671,20 +2671,20 @@
    },
    "remarks": "Found in the public Rubin/LSST alert stream (ALeRCE and Fink brokers), Extended Chandra Deep Field South. Fading transient 0.42 arcsec from the centre of a galaxy. 25 detections on 10 nights (2026-11-09 to 12-09), 16 CCDs, all positive, real/bogus 0.52 to 0.95, no dipole flag, position stable to 0.07 arcsec (same centroid in r, i and z). First detected on 2026-11-09 at i = 22.75 +/- 0.09 (05:46:20 UT) and r = 22.83 +/- 0.08 (07:48:13 UT), probably the first night this area was observed this season. Nightly means (AB): r = 22.83 (Nov 9), 22.95 (Nov 12), 23.04 (Nov 14), 23.03 (Nov 30), 23.55 +/- 0.06 (Dec 6), 23.52 (Dec 8); i = 22.75 (Nov 9), 22.87 (Nov 11), 22.87 (Nov 13), 23.31 (Nov 29), 23.28 (Dec 7), 23.18 +/- 0.09 (Dec 9); z = 22.86 (Nov 12), 23.06 (Dec 6), 22.86 (Dec 8). Nearly constant for the first week, then a decline of 0.7 mag in r in four weeks, with r-i going from +0.1 to +0.3. Clean point source in the difference images. Host: Legacy DR10 type SER, g=21.92, r=21.19, i=20.93, z=20.73, half-light radius 1.0 arcsec, Legacy DR8 photo-z 0.31 +/- 0.09, i.e. a projected offset of 1.9 kpc and M_r about -17.9 when first seen (-17.2 to -18.5). No Gaia source within 2.5 arcsec, no X-ray source within 15 arcsec in the XMM-Newton, Chandra and eRASS1 source catalogues, not in Milliquas or MORX, no other object within 4 arcsec in the ALeRCE Rubin database. ALeRCE stamp classifier: SN (0.60). Supernova candidate, probably discovered after maximum.",
    "non_detection_remarks": "No measured non-detection: the public alert stream gives no photometry before the first detection. No source within 2.5 arcmin has an alert before 2026-11-09 this season, so the area was probably not observed earlier. No object within 4 arcsec among the earlier Rubin alerts held by ALeRCE (since January 2026).",
-   "n_alerts": 25,
-   "n_visits": 37,
-   "n_nights": 10,
+   "n_alerts": 26,
+   "n_visits": 48,
+   "n_nights": 11,
    "bands": "riz",
    "first_alert_utc": "2026-11-09 05:46:19",
-   "last_alert_utc": "2026-12-09 07:20:11",
+   "last_alert_utc": "2026-12-18 05:11:53",
    "peak_mag": 22.75,
    "peak_band": "i",
    "peak_utc": "2026-11-09 05:46:19",
-   "last_mag": 23.18,
-   "last_band": "i",
-   "last_utc": "2026-12-09 07:19:55",
+   "last_mag": 23.69,
+   "last_band": "r",
+   "last_utc": "2026-12-18 05:11:53",
    "photometry_file": "data/photometry/2026ankw.csv",
-   "lightcurve_as_of": "2026-12-17"
+   "lightcurve_as_of": "2026-12-20"
   },
   {
    "imtc_id": "IMTC-039",
@@ -2753,7 +2753,7 @@
    "last_band": "i",
    "last_utc": "2026-12-17 04:54:35",
    "photometry_file": "data/photometry/2026ankx.csv",
-   "lightcurve_as_of": "2026-12-17"
+   "lightcurve_as_of": "2026-12-20"
   },
   {
    "imtc_id": "IMTC-040",
@@ -2822,7 +2822,7 @@
    "last_band": "r",
    "last_utc": "2026-12-08 03:42:41",
    "photometry_file": "data/photometry/2026anky.csv",
-   "lightcurve_as_of": "2026-12-17"
+   "lightcurve_as_of": "2026-12-20"
   },
   {
    "imtc_id": "IMTC-041",
@@ -2864,7 +2864,7 @@
    "status_source": "TNS search page",
    "classification_credit": null,
    "later_reports": [],
-   "summary": "New point source with no visible host, reported less than four hours after its first image: 17 detections on ten different CCDs in under two hours on Dec 15, with no change in brightness (r = 23.57) and no motion. Nothing at its position in the Rubin templates: any host is at least ten times fainter than the transient. No alert in the g and i visits of the area on Dec 7-9. Seen again at the same position on Dec 17, at r = 23.44.",
+   "summary": "New point source with no visible host, reported less than four hours after its first image: 17 detections on ten different CCDs in under two hours on Dec 15, with no change in brightness (r = 23.57) and no motion. Nothing at its position in the Rubin templates: any host is at least ten times fainter than the transient. No alert in the g and i visits of the area on Dec 7-9. Seen again at the same position on Dec 17, at r = 23.43, and brighter on Dec 19 (i = 23.24, against 23.52 on Dec 15).",
    "hypothesis": "Supernova in a very faint galaxy. Being still there two days later makes a solar-system body very unlikely. An outburst of a very faint star is not excluded.",
    "host": {
     "name": "",
@@ -2878,20 +2878,20 @@
    },
    "remarks": "Found in the public Rubin/LSST alert stream (ALeRCE and Fink brokers), COSMOS deep field. New point source with no visible host, found on its first night. 17 detections on 2026-12-15 between 05:25 and 07:13 UT (16 in r, 1 in i) on 10 different CCDs, S/N 5.3-9.9, all positive, real/bogus 0.51-0.96, no dipole flag. Forced photometry: mean r = 23.57 +/- 0.04 in 13 visits (chi2 9.5 for 12 dof) and i = 23.52 +/- 0.16 in 2 visits, i.e. r-i = 0.05 +/- 0.17. The first two detections, at 05:25 UT, are at r = 23.4 +/- 0.2: no change over 1.6 h. Position stable to 0.14 arcsec; no motion (0.04 +/- 0.10 arcsec/h over 1.8 h), which rules out a main-belt asteroid; no known solar-system body within 3 arcmin (JPL). A single night cannot exclude a very distant body near its stationary point. Nothing at this position in the Rubin templates (template flux 21 +/- 11 nJy in r, i.e. fainter than r of about 27; 74 +/- 14 nJy in i) and no Legacy DR10 source within 3.3 arcsec: any host or quiescent counterpart is at least 10 times fainter than the transient. Clean point source in the difference images. No X-ray source within 15 arcsec in the XMM-Newton, Chandra and eRASS1 source catalogues, not in Milliquas or MORX, no other object within 4 arcsec in the ALeRCE Rubin database. ALeRCE stamp classifier: bogus (0.69). Hostless transient candidate: a supernova in a very faint galaxy is the most likely reading; an outburst of a very faint star is not excluded. Single night so far.",
    "non_detection_remarks": "No measured non-detection: the public alert stream gives no photometry before the first detection. No Rubin alert at this position in the earlier visits of the area: g on 2026-12-07, 12-08 and 12-09 (2-3 visits per night, 5-sigma depths about 24.4-24.5 from neighbouring alerts), i on 2026-12-07 (57 visits, depth about 23.2), 12-08 (11 visits, 23.3) and 12-09 (2 visits, 23.9), z on 2026-12-14 (2 visits, 22.7). No earlier r-band visit of this position in the alert stream.",
-   "n_alerts": 44,
-   "n_visits": 147,
-   "n_nights": 2,
+   "n_alerts": 109,
+   "n_visits": 344,
+   "n_nights": 3,
    "bands": "grizy",
    "first_alert_utc": "2026-12-15 05:25:10",
-   "last_alert_utc": "2026-12-17 07:18:23",
-   "peak_mag": 23.44,
-   "peak_band": "r",
-   "peak_utc": "2026-12-17 07:13:27",
-   "last_mag": 23.44,
-   "last_band": "r",
-   "last_utc": "2026-12-17 07:13:27",
+   "last_alert_utc": "2026-12-19 07:55:05",
+   "peak_mag": 23.24,
+   "peak_band": "i",
+   "peak_utc": "2026-12-19 06:25:42",
+   "last_mag": 23.48,
+   "last_band": "y",
+   "last_utc": "2026-12-19 07:38:02",
    "photometry_file": "data/photometry/2026anlc.csv",
-   "lightcurve_as_of": "2026-12-17"
+   "lightcurve_as_of": "2026-12-20"
   },
   {
    "imtc_id": "IMTC-042",
@@ -2933,7 +2933,7 @@
    "status_source": "TNS search page",
    "classification_credit": null,
    "later_reports": [],
-   "summary": "New source 0.6 arcsec from the centre of a faint galaxy, reported about three hours after its first image: eight detections in i on seven different CCDs in 75 minutes on Dec 15, with no change in brightness (i = 23.32) and no motion. It is 1.5 times brighter than its whole host in i. No alert at this position when the area was observed on Dec 8.",
+   "summary": "New source 0.6 arcsec from the centre of a faint galaxy, reported about three hours after its first image: eight detections in i on seven different CCDs in 75 minutes on Dec 15, with no change in brightness (i = 23.3) and no motion. It is 1.5 times brighter than its whole host in i. No alert at this position when the area was observed on Dec 8. Seen again on Dec 19, brighter (i = 23.12).",
    "hypothesis": "Young supernova.",
    "host": {
     "name": "",
@@ -2947,20 +2947,20 @@
    },
    "remarks": "Found in the public Rubin/LSST alert stream (ALeRCE and Fink brokers), COSMOS deep field. New source 0.6 arcsec from the centre of a faint galaxy, found on its first night. 8 detections in i on 2026-12-15 between 05:57 and 07:13 UT, on 7 different CCDs, S/N 5.6-7.2, all positive, real/bogus 0.67-0.99, no dipole or pixel flag. Forced photometry in the 24 following visits: mean i = 23.34 +/- 0.05, constant over 70 min (chi2 25 for 23 dof); the alert magnitudes (22.9-23.3) are biased bright by the detection threshold. Position stable to 0.15 arcsec; no motion (0.09 +/- 0.14 arcsec/h over 75 min); no known solar-system body within 1 arcmin (JPL). Host: Legacy DR10 type EXP, g=24.87, r=24.17, i=23.78, z=23.75, half-light radius 0.52 arcsec, 0.58 arcsec away; the same offset (median 0.6 arcsec) is measured on the Rubin template stamps. The transient is 1.5 times brighter than the whole host in i and about twice the template flux at its position (620-840 nJy). No redshift for the host. Clean point source in the difference images, no negative lobe. No other Legacy DR10 source within 6 arcsec, no X-ray source within 15 arcsec in the XMM-Newton, Chandra and eRASS1 source catalogues, not in Milliquas or MORX, no other object within 4 arcsec in the ALeRCE Rubin database (alerts since January 2026). ALeRCE stamp classifier: bogus (0.90), in spite of 8 detections on 7 CCDs. Young supernova candidate. Single night so far.",
    "non_detection_remarks": "No measured non-detection: the public alert stream gives no photometry before the first detection. No Rubin alert at this position in the visits of the area on 2026-12-08 (14 visits in i, 5-sigma depth about 23.7 from neighbouring alerts; 14 visits in r, depth about 24.1), the only earlier night on which neighbouring alerts show this position covered.",
-   "n_alerts": 8,
-   "n_visits": 25,
-   "n_nights": 1,
-   "bands": "i",
+   "n_alerts": 75,
+   "n_visits": 142,
+   "n_nights": 2,
+   "bands": "iy",
    "first_alert_utc": "2026-12-15 05:57:32",
-   "last_alert_utc": "2026-12-15 07:12:56",
-   "peak_mag": 23.32,
+   "last_alert_utc": "2026-12-19 07:29:08",
+   "peak_mag": 23.12,
    "peak_band": "i",
-   "peak_utc": "2026-12-15 06:26:15",
-   "last_mag": 23.32,
+   "peak_utc": "2026-12-19 06:16:54",
+   "last_mag": 23.12,
    "last_band": "i",
-   "last_utc": "2026-12-15 06:26:15",
+   "last_utc": "2026-12-19 06:16:54",
    "photometry_file": "data/photometry/2026anld.csv",
-   "lightcurve_as_of": "2026-12-17"
+   "lightcurve_as_of": "2026-12-20"
   },
   {
    "imtc_id": "IMTC-043",
@@ -3002,7 +3002,7 @@
    "status_source": "TNS search page",
    "classification_credit": null,
    "later_reports": [],
-   "summary": "New source 0.7 arcsec from the core of a bright galaxy, reported two hours after its first image, from ten minutes of data: six detections in r (r = 23.22) and one in i on Dec 15, always on the same side of the core. No alert at this position in 44 r-band visits on four earlier nights (Dec 6 to 14). The least secure of the three single-night reports of that morning. It was seen again on Dec 17, brighter (r = 22.87 +/- 0.10).",
+   "summary": "New source 0.7 arcsec from the core of a bright galaxy, reported two hours after its first image, from ten minutes of data: six detections in r (r = 23.22) and one in i on Dec 15, always on the same side of the core. No alert at this position in 44 r-band visits on four earlier nights (Dec 6 to 14). The least secure of the three single-night reports of that morning. It was seen again on Dec 17, brighter (r = 22.88 +/- 0.09), and on Dec 19 at i = 22.70, against 22.99 on Dec 15.",
    "hypothesis": "Supernova; about M_r = -18.3 at the host photometric redshift, as bright as a Type Ia about a week before maximum.",
    "host": {
     "name": "",
@@ -3016,20 +3016,20 @@
    },
    "remarks": "Found in the public Rubin/LSST alert stream (ALeRCE and Fink brokers), COSMOS deep field. New source 0.7 arcsec from the core of a bright galaxy, found on its first night. 7 detections on 2026-12-15 between 06:55 and 07:05 UT (6 in r on 3 CCDs, 1 in i on a fourth), S/N 6.5-11.5, all positive, no dipole or pixel flag, real/bogus 0.51-0.69. Mean of the six r visits: r = 23.22 +/- 0.05; i = 23.11 +/- 0.17. It adds about 20 per cent (16 to 28) to the template flux at its position. In each of the six r images the residual lies 0.6 to 1.0 arcsec (median 0.70) from the galaxy core measured on the Rubin template stamp, always on the same side, with no significant negative lobe: not a registration dipole, and not at the nucleus. Host: Legacy DR10 type REX, g=21.53, r=20.43, i=20.03, z=19.69, half-light radius 0.51 arcsec, Legacy DR8 photo-z 0.43 +/- 0.08, i.e. a projected offset of 4 kpc and M_r about -18.3 (-17.8 to -18.6). No alert at this position in 44 r-band visits on four earlier nights (Dec 6 to 14). Only 10 min of data: motion below about 5 arcsec/h; no known solar-system body within 1.8 arcmin (JPL). No X-ray source within 15 arcsec in the XMM-Newton, Chandra and eRASS1 source catalogues, not in Milliquas or MORX. Two isolated single-epoch alerts within 4 arcsec in January and February 2026, both classified bogus. ALeRCE stamp classifier: AGN (0.66). Supernova candidate, as bright as a Type Ia about a week before maximum at the host photo-z; needs a second night.",
    "non_detection_remarks": "No measured non-detection: the public alert stream gives no photometry before the first detection. No Rubin alert at this position in the r-band visits of the area on 2026-12-14 (2 visits, 5-sigma depth about 23.5 from neighbouring alerts), 2026-12-08 (7 visits, about 23.8), 2026-12-07 (16 visits, about 23.5) and 2026-12-06 (19 visits, about 23.5); these depths hold for isolated sources and are shallower on the galaxy.",
-   "n_alerts": 25,
-   "n_visits": 53,
-   "n_nights": 2,
+   "n_alerts": 63,
+   "n_visits": 168,
+   "n_nights": 3,
    "bands": "grizy",
    "first_alert_utc": "2026-12-15 06:54:58",
-   "last_alert_utc": "2026-12-17 07:14:54",
-   "peak_mag": 22.87,
-   "peak_band": "r",
-   "peak_utc": "2026-12-17 07:14:54",
-   "last_mag": 22.87,
-   "last_band": "r",
-   "last_utc": "2026-12-17 07:14:54",
+   "last_alert_utc": "2026-12-19 07:55:05",
+   "peak_mag": 22.7,
+   "peak_band": "i",
+   "peak_utc": "2026-12-19 06:31:09",
+   "last_mag": 22.88,
+   "last_band": "y",
+   "last_utc": "2026-12-19 07:39:02",
    "photometry_file": "data/photometry/2026anle.csv",
-   "lightcurve_as_of": "2026-12-17"
+   "lightcurve_as_of": "2026-12-20"
   }
  ]
 }

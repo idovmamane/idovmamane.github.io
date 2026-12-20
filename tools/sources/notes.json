@@ -135,7 +135,7 @@
  },
  "2026anja": {
   "kind": "Long-lived transient candidate",
-  "summary": "Red, long-lived transient, 2.3 mag brighter than its very faint host and undetected in u. It was as bright on Nov 13 as in early December (i of about 22.8). It may have started to fade slowly since: r = 23.38 on Dec 6-9 and 23.54 on Dec 14-17, i = 22.85 on Dec 15.",
+  "summary": "Red, long-lived transient, 2.3 mag brighter than its very faint host and undetected in u. It was as bright on Nov 13 as in early December (i of about 22.8). It has been fading slowly since: r = 23.38 on Dec 6-9, 23.55 on Dec 14-17 and 23.67 on Dec 19, i = 22.77 on Dec 6-9 and 22.90 on Dec 19.",
   "host": {
    "name": "COSMOS2020 1583759",
    "sep_arcsec": 0.16,
@@ -245,7 +245,7 @@
  },
  "2026anjn": {
   "kind": "Young blue transient candidate",
-  "summary": "Very blue source (u - r = -0.50 +/- 0.11) first detected on Dec 14, six times in 14 minutes on five different CCDs, at the edge of a faint galaxy. It was not seen when the same area was observed on Dec 6-9. Reported 18 hours after its first detection. Seen again on Dec 15 in g, r, i and z (g = 23.03 +/- 0.04, r = 23.12 +/- 0.04, i = 23.30 +/- 0.04): still blue, and 0.16 +/- 0.11 mag brighter in r than the night before.",
+  "summary": "Very blue source (u - r = -0.50 +/- 0.11) first detected on Dec 14, six times in 14 minutes on five different CCDs, at the edge of a faint galaxy. It was not seen when the same area was observed on Dec 6-9. Reported 18 hours after its first detection. Seen again on Dec 15 in g, r, i and z (g = 23.03 +/- 0.04, r = 23.12 +/- 0.04, i = 23.30 +/- 0.04): still blue, and 0.16 +/- 0.11 mag brighter in r than the night before. On Dec 19 it was brighter, mostly in i and z (i = 23.00, z = 23.12).",
   "host": {
    "name": "",
    "sep_arcsec": 0.87,
@@ -257,7 +257,7 @@
  },
  "2026anjo": {
   "kind": "Young blue transient candidate",
-  "summary": "Very blue source (u - r = -0.38 +/- 0.12) first detected on Dec 14, five times in 11 minutes on four different CCDs, in the outskirts of a disc galaxy. It was not seen when the same area was observed on Dec 6-9. Reported 18 hours after its first detection. Seen again on Dec 15 in g, r, i and z, as bright in r as the night before (23.27 +/- 0.02, against 23.37 +/- 0.10) and still blue (g = 23.07 +/- 0.03, i = 23.46 +/- 0.02).",
+  "summary": "Very blue source (u - r = -0.38 +/- 0.12) first detected on Dec 14, five times in 11 minutes on four different CCDs, in the outskirts of a disc galaxy. It was not seen when the same area was observed on Dec 6-9. Reported 18 hours after its first detection. Seen again on Dec 15 in g, r, i and z, as bright in r as the night before (23.27 +/- 0.02, against 23.37 +/- 0.10) and still blue (g = 23.07 +/- 0.03, i = 23.46 +/- 0.02). On Dec 19 it was brighter, mostly in i and z (i = 23.10, z = 23.22).",
   "host": {
    "name": "",
    "sep_arcsec": 3.1,
@@ -313,7 +313,7 @@
  },
  "2026anjt": {
   "kind": "Long-lived transient candidate",
-  "summary": "Long-lived transient on a very faint, compact host: it rose in the first week of November, when it was blue (g - i = -0.26 +/- 0.15 on Nov 5), then stayed on a plateau for more than five weeks (r of about 22.8, i = 22.69 on Dec 15) while cooling: g has faded by 0.8 mag since Nov 7 (g = 23.47 on Dec 15). About 2 mag brighter than its host. It was already detected on Oct 30, the first night of the current season in the public alert stream (the report's \"first Rubin visit of this field\" means that night; a few isolated alerts of this field date from February 2026).",
+  "summary": "Long-lived transient on a very faint, compact host: it rose in the first week of November, when it was blue (g - i = -0.26 +/- 0.15 on Nov 5), then stayed on a plateau for more than five weeks (r of about 22.8, i = 22.69 on Dec 15) while cooling: g has faded by 0.8 mag since Nov 7 (g = 23.47 on Dec 15). On Dec 19 it was at i = 22.85. About 2 mag brighter than its host. It was already detected on Oct 30, the first night of the current season in the public alert stream (the report's \"first Rubin visit of this field\" means that night; a few isolated alerts of this field date from February 2026).",
   "host": {
    "name": "",
    "sep_arcsec": 0.04,
@@ -524,7 +524,7 @@
  },
  "2026anlc": {
   "kind": "Hostless transient candidate",
-  "summary": "New point source with no visible host, reported less than four hours after its first image: 17 detections on ten different CCDs in under two hours on Dec 15, with no change in brightness (r = 23.57) and no motion. Nothing at its position in the Rubin templates: any host is at least ten times fainter than the transient. No alert in the g and i visits of the area on Dec 7-9. Seen again at the same position on Dec 17, at r = 23.44.",
+  "summary": "New point source with no visible host, reported less than four hours after its first image: 17 detections on ten different CCDs in under two hours on Dec 15, with no change in brightness (r = 23.57) and no motion. Nothing at its position in the Rubin templates: any host is at least ten times fainter than the transient. No alert in the g and i visits of the area on Dec 7-9. Seen again at the same position on Dec 17, at r = 23.43, and brighter on Dec 19 (i = 23.24, against 23.52 on Dec 15).",
   "host": {
    "name": "",
    "sep_arcsec": null,
@@ -535,7 +535,7 @@
  },
  "2026anld": {
   "kind": "Supernova candidate",
-  "summary": "New source 0.6 arcsec from the centre of a faint galaxy, reported about three hours after its first image: eight detections in i on seven different CCDs in 75 minutes on Dec 15, with no change in brightness (i = 23.32) and no motion. It is 1.5 times brighter than its whole host in i. No alert at this position when the area was observed on Dec 8.",
+  "summary": "New source 0.6 arcsec from the centre of a faint galaxy, reported about three hours after its first image: eight detections in i on seven different CCDs in 75 minutes on Dec 15, with no change in brightness (i = 23.3) and no motion. It is 1.5 times brighter than its whole host in i. No alert at this position when the area was observed on Dec 8. Seen again on Dec 19, brighter (i = 23.12).",
   "host": {
    "name": "",
    "sep_arcsec": 0.58,
@@ -546,7 +546,7 @@
  },
  "2026anle": {
   "kind": "Supernova candidate",
-  "summary": "New source 0.7 arcsec from the core of a bright galaxy, reported two hours after its first image, from ten minutes of data: six detections in r (r = 23.22) and one in i on Dec 15, always on the same side of the core. No alert at this position in 44 r-band visits on four earlier nights (Dec 6 to 14). The least secure of the three single-night reports of that morning. It was seen again on Dec 17, brighter (r = 22.87 +/- 0.10).",
+  "summary": "New source 0.7 arcsec from the core of a bright galaxy, reported two hours after its first image, from ten minutes of data: six detections in r (r = 23.22) and one in i on Dec 15, always on the same side of the core. No alert at this position in 44 r-band visits on four earlier nights (Dec 6 to 14). The least secure of the three single-night reports of that morning. It was seen again on Dec 17, brighter (r = 22.88 +/- 0.09), and on Dec 19 at i = 22.70, against 22.99 on Dec 15.",
   "host": {
    "name": "",
    "sep_arcsec": 0.71,
