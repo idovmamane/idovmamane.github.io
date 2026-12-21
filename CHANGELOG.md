@@ -5,7 +5,7 @@ curves or corrected notes raise the third.
 
 ## 1.1.0 (2026-12-21)
 
-44 objects. Not yet archived on Zenodo.
+44 objects: one new object, light curves refreshed, notes brought up to date since version 1.0.2.
 
 - New object: AT 2026aovk (IMTC-044), reported on 21 December 2026. A point source 2 arcsec from a faint galaxy
   seen through the disc of the Milky Way, at Galactic latitude -8.8 deg. Supernova candidate, one night of data.
