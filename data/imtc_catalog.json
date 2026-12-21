@@ -2,11 +2,11 @@
  "meta": {
   "name": "Idov Mamane Transient Catalog (IMTC)",
   "title": "The Idov Mamane Transient Catalog (IMTC): 2026 Astronomical Transient Candidates from Rubin Observatory Data",
-  "version": "1.0.2",
-  "release_date": "2026-12-15",
-  "generated_utc": "2026-12-20 01:08",
-  "lightcurve_as_of": "2026-12-20",
-  "n_objects": 43,
+  "version": "1.1.0",
+  "release_date": "2026-12-21",
+  "generated_utc": "2026-12-21 00:56",
+  "lightcurve_as_of": "2026-12-21",
+  "n_objects": 44,
   "license": "CC BY 4.0 (catalogue compilation and notes); see data/README.md for source data credits"
  },
  "objects": [
@@ -77,7 +77,7 @@
    "last_band": "i",
    "last_utc": "2026-12-19 05:33:30",
    "photometry_file": "data/photometry/2026ajpe.csv",
-   "lightcurve_as_of": "2026-12-20"
+   "lightcurve_as_of": "2026-12-21"
   },
   {
    "imtc_id": "IMTC-002",
@@ -176,7 +176,7 @@
    "last_band": "i",
    "last_utc": "2026-12-19 05:05:08",
    "photometry_file": "data/photometry/2026ajpf.csv",
-   "lightcurve_as_of": "2026-12-20"
+   "lightcurve_as_of": "2026-12-21"
   },
   {
    "imtc_id": "IMTC-003",
@@ -245,7 +245,7 @@
    "last_band": "i",
    "last_utc": "2026-12-17 01:30:51",
    "photometry_file": "data/photometry/2026ajph.csv",
-   "lightcurve_as_of": "2026-12-20"
+   "lightcurve_as_of": "2026-12-21"
   },
   {
    "imtc_id": "IMTC-004",
@@ -314,7 +314,7 @@
    "last_band": "i",
    "last_utc": "2026-11-13 00:26:36",
    "photometry_file": "data/photometry/2026ajpi.csv",
-   "lightcurve_as_of": "2026-12-20"
+   "lightcurve_as_of": "2026-12-21"
   },
   {
    "imtc_id": "IMTC-005",
@@ -383,7 +383,7 @@
    "last_band": "z",
    "last_utc": "2026-11-12 01:46:21",
    "photometry_file": "data/photometry/2026ajpj.csv",
-   "lightcurve_as_of": "2026-12-20"
+   "lightcurve_as_of": "2026-12-21"
   },
   {
    "imtc_id": "IMTC-006",
@@ -452,7 +452,7 @@
    "last_band": "z",
    "last_utc": "2026-11-12 01:33:58",
    "photometry_file": "data/photometry/2026ajpl.csv",
-   "lightcurve_as_of": "2026-12-20"
+   "lightcurve_as_of": "2026-12-21"
   },
   {
    "imtc_id": "IMTC-007",
@@ -521,7 +521,7 @@
    "last_band": "z",
    "last_utc": "2026-12-17 00:51:10",
    "photometry_file": "data/photometry/2026ajpm.csv",
-   "lightcurve_as_of": "2026-12-20"
+   "lightcurve_as_of": "2026-12-21"
   },
   {
    "imtc_id": "IMTC-008",
@@ -590,7 +590,7 @@
    "last_band": "z",
    "last_utc": "2026-11-12 01:41:37",
    "photometry_file": "data/photometry/2026ajpn.csv",
-   "lightcurve_as_of": "2026-12-20"
+   "lightcurve_as_of": "2026-12-21"
   },
   {
    "imtc_id": "IMTC-009",
@@ -659,7 +659,7 @@
    "last_band": "i",
    "last_utc": "2026-11-11 03:48:53",
    "photometry_file": "data/photometry/2026ajpo.csv",
-   "lightcurve_as_of": "2026-12-20"
+   "lightcurve_as_of": "2026-12-21"
   },
   {
    "imtc_id": "IMTC-010",
@@ -728,7 +728,7 @@
    "last_band": "y",
    "last_utc": "2026-12-19 07:38:04",
    "photometry_file": "data/photometry/2026aniz.csv",
-   "lightcurve_as_of": "2026-12-20"
+   "lightcurve_as_of": "2026-12-21"
   },
   {
    "imtc_id": "IMTC-011",
@@ -797,7 +797,7 @@
    "last_band": "y",
    "last_utc": "2026-12-19 07:37:59",
    "photometry_file": "data/photometry/2026anja.csv",
-   "lightcurve_as_of": "2026-12-20"
+   "lightcurve_as_of": "2026-12-21"
   },
   {
    "imtc_id": "IMTC-012",
@@ -866,7 +866,7 @@
    "last_band": "y",
    "last_utc": "2026-12-19 07:38:24",
    "photometry_file": "data/photometry/2026anjb.csv",
-   "lightcurve_as_of": "2026-12-20"
+   "lightcurve_as_of": "2026-12-21"
   },
   {
    "imtc_id": "IMTC-013",
@@ -935,7 +935,7 @@
    "last_band": "y",
    "last_utc": "2026-12-19 07:37:52",
    "photometry_file": "data/photometry/2026anjc.csv",
-   "lightcurve_as_of": "2026-12-20"
+   "lightcurve_as_of": "2026-12-21"
   },
   {
    "imtc_id": "IMTC-014",
@@ -1004,7 +1004,7 @@
    "last_band": "y",
    "last_utc": "2026-12-19 07:37:48",
    "photometry_file": "data/photometry/2026anjd.csv",
-   "lightcurve_as_of": "2026-12-20"
+   "lightcurve_as_of": "2026-12-21"
   },
   {
    "imtc_id": "IMTC-015",
@@ -1073,7 +1073,7 @@
    "last_band": "i",
    "last_utc": "2026-12-19 05:05:08",
    "photometry_file": "data/photometry/2026anje.csv",
-   "lightcurve_as_of": "2026-12-20"
+   "lightcurve_as_of": "2026-12-21"
   },
   {
    "imtc_id": "IMTC-016",
@@ -1150,7 +1150,7 @@
    "last_band": "r",
    "last_utc": "2026-12-18 05:11:53",
    "photometry_file": "data/photometry/2026anjf.csv",
-   "lightcurve_as_of": "2026-12-20"
+   "lightcurve_as_of": "2026-12-21"
   },
   {
    "imtc_id": "IMTC-017",
@@ -1219,7 +1219,7 @@
    "last_band": "i",
    "last_utc": "2026-12-17 01:30:51",
    "photometry_file": "data/photometry/2026anjh.csv",
-   "lightcurve_as_of": "2026-12-20"
+   "lightcurve_as_of": "2026-12-21"
   },
   {
    "imtc_id": "IMTC-018",
@@ -1288,7 +1288,7 @@
    "last_band": "z",
    "last_utc": "2026-12-19 04:26:16",
    "photometry_file": "data/photometry/2026anji.csv",
-   "lightcurve_as_of": "2026-12-20"
+   "lightcurve_as_of": "2026-12-21"
   },
   {
    "imtc_id": "IMTC-019",
@@ -1357,7 +1357,7 @@
    "last_band": "i",
    "last_utc": "2026-12-17 04:54:35",
    "photometry_file": "data/photometry/2026anjj.csv",
-   "lightcurve_as_of": "2026-12-20"
+   "lightcurve_as_of": "2026-12-21"
   },
   {
    "imtc_id": "IMTC-020",
@@ -1426,7 +1426,7 @@
    "last_band": "y",
    "last_utc": "2026-12-19 07:37:22",
    "photometry_file": "data/photometry/2026anjn.csv",
-   "lightcurve_as_of": "2026-12-20"
+   "lightcurve_as_of": "2026-12-21"
   },
   {
    "imtc_id": "IMTC-021",
@@ -1495,7 +1495,7 @@
    "last_band": "y",
    "last_utc": "2026-12-19 07:37:42",
    "photometry_file": "data/photometry/2026anjo.csv",
-   "lightcurve_as_of": "2026-12-20"
+   "lightcurve_as_of": "2026-12-21"
   },
   {
    "imtc_id": "IMTC-022",
@@ -1572,7 +1572,7 @@
    "last_band": "g",
    "last_utc": "2026-12-17 01:27:45",
    "photometry_file": "data/photometry/2026anjq.csv",
-   "lightcurve_as_of": "2026-12-20"
+   "lightcurve_as_of": "2026-12-21"
   },
   {
    "imtc_id": "IMTC-023",
@@ -1641,7 +1641,7 @@
    "last_band": "i",
    "last_utc": "2026-12-17 01:30:51",
    "photometry_file": "data/photometry/2026anjr.csv",
-   "lightcurve_as_of": "2026-12-20"
+   "lightcurve_as_of": "2026-12-21"
   },
   {
    "imtc_id": "IMTC-024",
@@ -1718,7 +1718,7 @@
    "last_band": "g",
    "last_utc": "2026-12-17 01:27:27",
    "photometry_file": "data/photometry/2026anjs.csv",
-   "lightcurve_as_of": "2026-12-20"
+   "lightcurve_as_of": "2026-12-21"
   },
   {
    "imtc_id": "IMTC-025",
@@ -1787,7 +1787,7 @@
    "last_band": "i",
    "last_utc": "2026-12-19 05:33:30",
    "photometry_file": "data/photometry/2026anjt.csv",
-   "lightcurve_as_of": "2026-12-20"
+   "lightcurve_as_of": "2026-12-21"
   },
   {
    "imtc_id": "IMTC-026",
@@ -1856,7 +1856,7 @@
    "last_band": "i",
    "last_utc": "2026-12-17 01:30:51",
    "photometry_file": "data/photometry/2026anju.csv",
-   "lightcurve_as_of": "2026-12-20"
+   "lightcurve_as_of": "2026-12-21"
   },
   {
    "imtc_id": "IMTC-027",
@@ -1912,20 +1912,20 @@
    },
    "remarks": "Found in the public Rubin/LSST alert stream (ALeRCE and Fink brokers), ELAIS-S1 deep field. Transient on a very faint galaxy: z = 22.84 +/- 0.21 on 2026-12-06 03:19 UT; i = 22.93, 22.87 and g = 22.45, 22.40 on Dec 7 (S/N 19 to 46); z = 22.68 on Dec 8; i = 22.23 +/- 0.09 and g = 22.25, 22.28 (+/- 0.05) on 2026-12-15 (02:01-02:21 UT). 9 detections on 4 nights, real/bogus 0.97-1.00, no dipole flag, position stable to 0.03 arcsec; clean point source in the g difference image. Blue at first (g-i = -0.47 on Dec 7), now g-i = +0.03, after brightening by 0.7 mag in i in 8 days. It lies 0.2 arcsec from a faint galaxy (Legacy DR10: type REX, g=24.56, r=24.05, i=23.93, z=23.74); the Rubin template fluxes (about 450 nJy in g and 930 nJy in i) confirm that the transient is 5 to 10 times brighter than its host. No source within 4 arcsec in 4XMM-DR13, Milliquas or MORX. No earlier Rubin alert at this position since October 2025. ALeRCE stamp classifier: bogus (0.95). Supernova candidate.",
    "non_detection_remarks": "No measured non-detection: the public alert stream gives no photometry before the first detection. No Rubin alert at this position in the visits of 2026-11-27 to 2026-11-30 (5-sigma depths from neighbouring alerts: r about 24.3 on Nov 28, i about 23.3 on Nov 29).",
-   "n_alerts": 12,
-   "n_visits": 14,
-   "n_nights": 5,
+   "n_alerts": 13,
+   "n_visits": 15,
+   "n_nights": 6,
    "bands": "giz",
    "first_alert_utc": "2026-12-06 03:19:19",
-   "last_alert_utc": "2026-12-17 01:30:51",
-   "peak_mag": 22.23,
-   "peak_band": "i",
-   "peak_utc": "2026-12-15 02:01:37",
-   "last_mag": 22.24,
-   "last_band": "i",
-   "last_utc": "2026-12-17 01:30:51",
+   "last_alert_utc": "2026-12-20 03:15:04",
+   "peak_mag": 21.51,
+   "peak_band": "z",
+   "peak_utc": "2026-12-20 03:15:04",
+   "last_mag": 21.51,
+   "last_band": "z",
+   "last_utc": "2026-12-20 03:15:04",
    "photometry_file": "data/photometry/2026anjv.csv",
-   "lightcurve_as_of": "2026-12-20"
+   "lightcurve_as_of": "2026-12-21"
   },
   {
    "imtc_id": "IMTC-028",
@@ -1994,7 +1994,7 @@
    "last_band": "i",
    "last_utc": "2026-12-17 01:30:51",
    "photometry_file": "data/photometry/2026ankm.csv",
-   "lightcurve_as_of": "2026-12-20"
+   "lightcurve_as_of": "2026-12-21"
   },
   {
    "imtc_id": "IMTC-029",
@@ -2063,7 +2063,7 @@
    "last_band": "r",
    "last_utc": "2026-12-18 05:11:53",
    "photometry_file": "data/photometry/2026ankn.csv",
-   "lightcurve_as_of": "2026-12-20"
+   "lightcurve_as_of": "2026-12-21"
   },
   {
    "imtc_id": "IMTC-030",
@@ -2132,7 +2132,7 @@
    "last_band": "r",
    "last_utc": "2026-12-18 05:11:53",
    "photometry_file": "data/photometry/2026anko.csv",
-   "lightcurve_as_of": "2026-12-20"
+   "lightcurve_as_of": "2026-12-21"
   },
   {
    "imtc_id": "IMTC-031",
@@ -2201,7 +2201,7 @@
    "last_band": "i",
    "last_utc": "2026-12-15 03:45:56",
    "photometry_file": "data/photometry/2026ankp.csv",
-   "lightcurve_as_of": "2026-12-20"
+   "lightcurve_as_of": "2026-12-21"
   },
   {
    "imtc_id": "IMTC-032",
@@ -2270,7 +2270,7 @@
    "last_band": "i",
    "last_utc": "2026-12-15 03:45:56",
    "photometry_file": "data/photometry/2026ankq.csv",
-   "lightcurve_as_of": "2026-12-20"
+   "lightcurve_as_of": "2026-12-21"
   },
   {
    "imtc_id": "IMTC-033",
@@ -2339,7 +2339,7 @@
    "last_band": "i",
    "last_utc": "2026-12-19 05:33:30",
    "photometry_file": "data/photometry/2026ankr.csv",
-   "lightcurve_as_of": "2026-12-20"
+   "lightcurve_as_of": "2026-12-21"
   },
   {
    "imtc_id": "IMTC-034",
@@ -2408,7 +2408,7 @@
    "last_band": "z",
    "last_utc": "2026-12-19 04:15:30",
    "photometry_file": "data/photometry/2026anks.csv",
-   "lightcurve_as_of": "2026-12-20"
+   "lightcurve_as_of": "2026-12-21"
   },
   {
    "imtc_id": "IMTC-035",
@@ -2477,7 +2477,7 @@
    "last_band": "r",
    "last_utc": "2026-12-18 05:11:53",
    "photometry_file": "data/photometry/2026ankt.csv",
-   "lightcurve_as_of": "2026-12-20"
+   "lightcurve_as_of": "2026-12-21"
   },
   {
    "imtc_id": "IMTC-036",
@@ -2546,7 +2546,7 @@
    "last_band": "r",
    "last_utc": "2026-12-18 05:11:53",
    "photometry_file": "data/photometry/2026anku.csv",
-   "lightcurve_as_of": "2026-12-20"
+   "lightcurve_as_of": "2026-12-21"
   },
   {
    "imtc_id": "IMTC-037",
@@ -2615,7 +2615,7 @@
    "last_band": "i",
    "last_utc": "2026-12-15 03:36:35",
    "photometry_file": "data/photometry/2026ankv.csv",
-   "lightcurve_as_of": "2026-12-20"
+   "lightcurve_as_of": "2026-12-21"
   },
   {
    "imtc_id": "IMTC-038",
@@ -2684,7 +2684,7 @@
    "last_band": "r",
    "last_utc": "2026-12-18 05:11:53",
    "photometry_file": "data/photometry/2026ankw.csv",
-   "lightcurve_as_of": "2026-12-20"
+   "lightcurve_as_of": "2026-12-21"
   },
   {
    "imtc_id": "IMTC-039",
@@ -2753,7 +2753,7 @@
    "last_band": "i",
    "last_utc": "2026-12-17 04:54:35",
    "photometry_file": "data/photometry/2026ankx.csv",
-   "lightcurve_as_of": "2026-12-20"
+   "lightcurve_as_of": "2026-12-21"
   },
   {
    "imtc_id": "IMTC-040",
@@ -2822,7 +2822,7 @@
    "last_band": "r",
    "last_utc": "2026-12-08 03:42:41",
    "photometry_file": "data/photometry/2026anky.csv",
-   "lightcurve_as_of": "2026-12-20"
+   "lightcurve_as_of": "2026-12-21"
   },
   {
    "imtc_id": "IMTC-041",
@@ -2891,7 +2891,7 @@
    "last_band": "y",
    "last_utc": "2026-12-19 07:38:02",
    "photometry_file": "data/photometry/2026anlc.csv",
-   "lightcurve_as_of": "2026-12-20"
+   "lightcurve_as_of": "2026-12-21"
   },
   {
    "imtc_id": "IMTC-042",
@@ -2960,7 +2960,7 @@
    "last_band": "i",
    "last_utc": "2026-12-19 06:16:54",
    "photometry_file": "data/photometry/2026anld.csv",
-   "lightcurve_as_of": "2026-12-20"
+   "lightcurve_as_of": "2026-12-21"
   },
   {
    "imtc_id": "IMTC-043",
@@ -3029,7 +3029,76 @@
    "last_band": "y",
    "last_utc": "2026-12-19 07:39:02",
    "photometry_file": "data/photometry/2026anle.csv",
-   "lightcurve_as_of": "2026-12-20"
+   "lightcurve_as_of": "2026-12-21"
+  },
+  {
+   "imtc_id": "IMTC-044",
+   "tns_name": "2026aovk",
+   "tns_prefix": "AT",
+   "designation": "AT 2026aovk",
+   "status": "candidate",
+   "classification": "",
+   "redshift": "",
+   "redshift_type": "",
+   "kind": "Supernova candidate",
+   "possibly_nuclear": false,
+   "featured": false,
+   "ra_deg": 120.365399,
+   "dec_deg": -47.155446,
+   "ra_hms": "08:01:27.696",
+   "dec_dms": "-47:09:19.61",
+   "gal_l_deg": 261.9235,
+   "gal_b_deg": -8.7591,
+   "field": "Wide survey",
+   "discovery_utc": "2026-12-20 03:54:04",
+   "discovery_mjd": 61394.16255,
+   "discovery_mag": 20.96,
+   "discovery_mag_err": 0.06,
+   "discovery_filter": "z-LSST",
+   "instrument": "Rubin - LSSTCam",
+   "at_type": "PSN - Possible SN",
+   "reporter": "Idov Mamane",
+   "data_source": "Rubin",
+   "tns_report_id": "338449",
+   "tns_received_utc": "2026-12-21 00:52:17",
+   "discovery_bibcode": "",
+   "internal_name": "LSST-AP-DO-171365492715946746",
+   "dia_object_id": "171365492715946746",
+   "other_names": [],
+   "tns_url": "https://www.wis-tns.org/object/2026aovk",
+   "certificate_url": "https://www.wis-tns.org/object/2026aovk/discovery-cert",
+   "status_checked_utc": "2026-12-21 00:52",
+   "status_source": "TNS reply to the discovery report",
+   "classification_credit": null,
+   "later_reports": [],
+   "summary": "New point source 2.0 arcsec from a faint galaxy seen through the disc of the Milky Way (Galactic latitude -8.8 deg), reported 21 hours after its first image: two z-band detections 41 seconds apart on two different CCDs on Dec 20 (z = 20.96 and 21.15), with no motion. Nothing at its position in the Rubin template (December 2025 to February 2026) or in DECaPS2 (2018-2019). Dec 20 is the first night of Rubin alerts in this area.",
+   "hypothesis": "Supernova in a background galaxy behind the Galactic disc.",
+   "host": {
+    "name": "",
+    "sep_arcsec": 2.03,
+    "z": null,
+    "z_decimals": null,
+    "z_err": null,
+    "z_type": "",
+    "z_source": "",
+    "note": "Faint extended source, not in galaxy catalogues: FWHM 1.7 x 2.4 arcsec on the Rubin z template (PSF 0.9 arcsec), z about 21.0 within 1.5 arcsec; DECaPS2 PSF magnitudes g = 23.13, r = 22.50, i = 21.93, z = 21.74; no redshift; E(B-V) = 0.30 on this line of sight; no X-ray source in the eRASS1, 4XMM and 2SXPS catalogues"
+   },
+   "remarks": "Found in the public Rubin/LSST alert stream (Fink and ALeRCE brokers), dusty_plane survey area, Galactic latitude -8.8 deg, E(B-V) = 0.30 (Schlafly and Finkbeiner 2011). New point source in two consecutive z-band visits on 2026-12-20 at 03:54:04 and 03:54:45 UT, on two different CCDs (detectors 3 and 181): z = 20.96 +/- 0.06 and 21.15 +/- 0.07 (S/N 16.7 and 14.7), real/bogus 1.00, no dipole, trail or pixel flag. Shape matches the PSF (FWHM 0.9-1.1 arcsec on the difference images). Position stable to 0.06 +/- 0.09 arcsec over 41 s (motion below about 16 arcsec/h); no known solar-system body within 6 arcmin (SkyBoT); ecliptic latitude -65 deg. Probable host: a faint extended source 2.0 arcsec away (1.1 arcsec E and 1.7 arcsec S of the transient), FWHM 1.7 x 2.4 arcsec on the Rubin z template against a 0.9 arcsec PSF, z about 21.0 within 1.5 arcsec on the template; DECaPS2 PSF magnitudes g = 23.13, r = 22.50, i = 21.93, z = 21.74 (split into several fragments); not in 2MASX, HyperLEDA, GLADE+ or 6dFGS. Nothing at the transient position in Gaia DR3, 2MASS, AllWISE, CatWISE2020, SkyMapper DR4, VPHAS+ or DECaPS2; no X-ray source in eRASS1, 4XMM or 2SXPS; not in VSX. No coincident GRB or Einstein Probe transient in the GCN circulars of Dec 16-20. Fink classifier: SN-like (0.91). ALeRCE stamp classifier: asteroid (0.96), not supported by the stationary position. Likely a supernova in a background galaxy seen through the Galactic disc; only one night of data so far.",
+   "non_detection_remarks": "No measured non-detection: the public alert stream gives no photometry before the first detection, and 2026-12-20 is the first night with Rubin alerts in this field. The Rubin z-band template at this position (LSSTCam coadd of 2025-12-03 to 2026-02-28) shows no source at the transient position, only the host 2 arcsec away. Nothing at the position in DECaPS2 (g, r, i, z; 2018-2019).",
+   "n_alerts": 2,
+   "n_visits": 2,
+   "n_nights": 1,
+   "bands": "z",
+   "first_alert_utc": "2026-12-20 03:54:04",
+   "last_alert_utc": "2026-12-20 03:54:45",
+   "peak_mag": 21.06,
+   "peak_band": "z",
+   "peak_utc": "2026-12-20 03:54:25",
+   "last_mag": 21.06,
+   "last_band": "z",
+   "last_utc": "2026-12-20 03:54:25",
+   "photometry_file": "data/photometry/2026aovk.csv",
+   "lightcurve_as_of": "2026-12-21"
   }
  ]
 }

@@ -37,6 +37,8 @@ FIELDS = [{"name": "COSMOS", "label": (0, -1, "middle")}, {"name": "ECDFS", "lab
           {"name": "Wide survey", "label": (0, -1, "middle")}]
 FIELD_LONG = {"COSMOS": "COSMOS deep field", "ECDFS": "Extended Chandra Deep Field South", "EDFS": "Euclid Deep Field South",
               "ELAIS-S1": "ELAIS-S1 deep field", "XMM-LSS": "XMM-LSS deep field", "Wide survey": "Wide survey area"}
+_FL = os.path.join(TOOLS, "sources", "finder_layers.json")
+FINDER_LAYERS = json.load(open(_FL, encoding="utf-8")) if os.path.exists(_FL) else {}   # finders not from Legacy Surveys DR10
 WRITTEN = []
 
 
@@ -214,10 +216,14 @@ def finder_figure(o, root):
                '<line class="bar" x1="20" x2="70" y1="380" y2="380"/><text class="lab" x="45" y="372" text-anchor="middle">10″</text>'
                '<text class="lab" x="200" y="18" text-anchor="middle">N</text><text class="lab" x="10" y="204">E</text></svg>')
     alt = f'Archival colour image of the sky around {o["designation"]}, 80 arcseconds across'
+    if FINDER_LAYERS.get(name) == "decaps2":
+        survey, credit = "DECaPS2 colour image (DECam Plane Survey, 2018–2019)", "Image: DECaPS2 (Saydjari et al. 2023), shown through the Legacy Surveys viewer."
+    else:
+        survey, credit = "Legacy Surveys DR10 colour image", "Image: Legacy Surveys / D. Lang (Perimeter Institute)."
     return (f'<figure class="finder"><div class="frame"><img src="{root}assets/img/finders/{name}.jpg" width="400" height="400" loading="lazy" alt="{esc(alt)}">'
-            f'{overlay}</div><figcaption class="fig-cap">Legacy Surveys DR10 colour image, 80″ × 80″, north up, east left. '
+            f'{overlay}</div><figcaption class="fig-cap">{survey}, 80″ × 80″, north up, east left. '
             'It was taken years before the transient, which is therefore not visible; the cross-hair marks its position. '
-            'Image: Legacy Surveys / D. Lang (Perimeter Institute).</figcaption></figure>')
+            f'{credit}</figcaption></figure>')
 
 
 # ------------------------------------------------------------------------------------------ layout
@@ -565,11 +571,13 @@ def host_block(o):
 def links_block(o):
     ra, dec = o["ra_deg"], o["dec_deg"]
     coo = f'{ra:.6f}{"+" if dec >= 0 else "-"}{abs(dec):.6f}'
+    layer = FINDER_LAYERS.get(o["tns_name"], "ls-dr10")          # DR10 does not cover the Galactic plane
+    hips = "CDS%2FP%2FDSS2%2Fcolor" if layer != "ls-dr10" else "CDS%2FP%2FDESI-Legacy-Surveys%2FDR10%2Fcolor"
     items = [(o["tns_url"], "Transient Name Server", "official object page"),
              (o["certificate_url"], "TNS discovery certificate", f'report No. {o["tns_report_id"]}'),
              (f'https://lasair.lsst.ac.uk/objects/{o["dia_object_id"]}/', "Lasair", "Rubin alert broker page"),
-             (f'https://www.legacysurvey.org/viewer?ra={ra:.6f}&dec={dec:.6f}&layer=ls-dr10&zoom=16&mark={ra:.6f},{dec:.6f}', "Legacy Surveys sky viewer", "DR10 images"),
-             (f'https://aladin.cds.unistra.fr/AladinLite/?target={ra:.6f}%20{dec:.6f}&fov=0.04&survey=CDS%2FP%2FDESI-Legacy-Surveys%2FDR10%2Fcolor', "Aladin Lite", "interactive sky view"),
+             (f'https://www.legacysurvey.org/viewer?ra={ra:.6f}&dec={dec:.6f}&layer={layer}&zoom=16&mark={ra:.6f},{dec:.6f}', "Legacy Surveys sky viewer", "DECaPS2 images" if layer == "decaps2" else "DR10 images"),
+             (f'https://aladin.cds.unistra.fr/AladinLite/?target={ra:.6f}%20{dec:.6f}&fov=0.04&survey={hips}', "Aladin Lite", "interactive sky view"),
              (f'https://simbad.cds.unistra.fr/simbad/sim-coo?Coord={coo.replace("+", "%2B")}&CooFrame=ICRS&Radius=10&Radius.unit=arcsec', "SIMBAD", "objects within 10″"),
              (f'https://ned.ipac.caltech.edu/conesearch?search_type=Near%20Position%20Search&in_csys=Equatorial&in_equinox=J2000&ra={ra:.6f}d&dec={dec:.6f}d&radius=0.25', "NED", "objects within 15″")]
     return ('<div class="card panel"><h2 class="sub">Elsewhere</h2><ul class="links">'

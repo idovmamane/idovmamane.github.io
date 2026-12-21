@@ -1,0 +1,27 @@
+{
+ "tns_name": "2026aovk",
+ "dia_object_id": "171365492715946746",
+ "fields": {
+  "ra[value]": "120.365399",
+  "decl[value]": "-47.155446",
+  "reporter": "Idov Mamane",
+  "discovery_datetime": "2026-12-20 03:54:04",
+  "internal_name": "LSST-AP-DO-171365492715946746",
+  "remarks": "Found in the public Rubin/LSST alert stream (Fink and ALeRCE brokers), dusty_plane survey area, Galactic latitude -8.8 deg, E(B-V) = 0.30 (Schlafly and Finkbeiner 2011). New point source in two consecutive z-band visits on 2026-12-20 at 03:54:04 and 03:54:45 UT, on two different CCDs (detectors 3 and 181): z = 20.96 +/- 0.06 and 21.15 +/- 0.07 (S/N 16.7 and 14.7), real/bogus 1.00, no dipole, trail or pixel flag. Shape matches the PSF (FWHM 0.9-1.1 arcsec on the difference images). Position stable to 0.06 +/- 0.09 arcsec over 41 s (motion below about 16 arcsec/h); no known solar-system body within 6 arcmin (SkyBoT); ecliptic latitude -65 deg. Probable host: a faint extended source 2.0 arcsec away (1.1 arcsec E and 1.7 arcsec S of the transient), FWHM 1.7 x 2.4 arcsec on the Rubin z template against a 0.9 arcsec PSF, z about 21.0 within 1.5 arcsec on the template; DECaPS2 PSF magnitudes g = 23.13, r = 22.50, i = 21.93, z = 21.74 (split into several fragments); not in 2MASX, HyperLEDA, GLADE+ or 6dFGS. Nothing at the transient position in Gaia DR3, 2MASS, AllWISE, CatWISE2020, SkyMapper DR4, VPHAS+ or DECaPS2; no X-ray source in eRASS1, 4XMM or 2SXPS; not in VSX. No coincident GRB or Einstein Probe transient in the GCN circulars of Dec 16-20. Fink classifier: SN-like (0.91). ALeRCE stamp classifier: asteroid (0.96), not supported by the stationary position. Likely a supernova in a background galaxy seen through the Galactic disc; only one night of data so far.",
+  "non_detection[archival_remarks]": "No measured non-detection: the public alert stream gives no photometry before the first detection, and 2026-12-20 is the first night with Rubin alerts in this field. The Rubin z-band template at this position (LSSTCam coadd of 2025-12-03 to 2026-02-28) shows no source at the transient position, only the host 2 arcsec away. Nothing at the position in DECaPS2 (g, r, i, z; 2018-2019).",
+  "photometry[photometry_group][0][obsdate]": "2026-12-20 03:54:04",
+  "photometry[photometry_group][0][flux]": "20.96",
+  "photometry[photometry_group][0][flux_error]": "0.06",
+  "photometry[photometry_group][0][exptime]": "30",
+  "photometry[photometry_group][0][observer]": "Robot"
+ },
+ "selects": {
+  "reporting_groupid": "None",
+  "data_source_groupid": "Rubin",
+  "at_type": "PSN - Possible SN",
+  "non_detection[archiveid]": "Other",
+  "photometry[photometry_group][0][flux_units]": "ABMag",
+  "photometry[photometry_group][0][filter_value]": "z-LSST",
+  "photometry[photometry_group][0][instrument_value]": "Rubin - LSSTCam"
+ }
+}

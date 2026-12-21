@@ -3,8 +3,16 @@
 Versions of the catalogue. A new object or a new classification raises the second number; refreshed light
 curves or corrected notes raise the third.
 
-## Unreleased
+## 1.1.0 (2026-12-21)
 
+44 objects. Not yet archived on Zenodo.
+
+- New object: AT 2026aovk (IMTC-044), reported on 21 December 2026. A point source 2 arcsec from a faint galaxy
+  seen through the disc of the Milky Way, at Galactic latitude -8.8 deg. Supernova candidate, one night of data.
+- Archival images: where Legacy Surveys DR10 has no data (the Galactic plane), the DECaPS2 image of the same
+  viewer is shown, with its own caption and credit.
+- The light curves of all objects were downloaded again on 21 December 2026. AT 2026anjv gains a z-band point
+  on 20 December.
 - AT 2026anjr: light curve extended to 17 December 2026. The rise has stopped in g and the object is reddening. The
   notes and the article now favour a supernova over a tidal disruption event.
 - AT 2026anja and AT 2026anjt: a superluminous supernova, proposed in the reports, now looks unlikely. The notes and

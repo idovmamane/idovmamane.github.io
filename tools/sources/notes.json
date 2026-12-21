@@ -557,5 +557,16 @@
    "note": "Galaxy (Legacy Surveys DR10: type REX, r = 20.43); 4 kpc projected offset; no X-ray source within 15 arcsec in the XMM-Newton, Chandra and eRASS1 source catalogues; not in Milliquas or MORX"
   },
   "hypothesis": "Supernova; about M_r = -18.3 at the host photometric redshift, as bright as a Type Ia about a week before maximum."
+ },
+ "2026aovk": {
+  "kind": "Supernova candidate",
+  "summary": "New point source 2.0 arcsec from a faint galaxy seen through the disc of the Milky Way (Galactic latitude -8.8 deg), reported 21 hours after its first image: two z-band detections 41 seconds apart on two different CCDs on Dec 20 (z = 20.96 and 21.15), with no motion. Nothing at its position in the Rubin template (December 2025 to February 2026) or in DECaPS2 (2018-2019). Dec 20 is the first night of Rubin alerts in this area.",
+  "host": {
+   "name": "",
+   "sep_arcsec": 2.03,
+   "z": null,
+   "note": "Faint extended source, not in galaxy catalogues: FWHM 1.7 x 2.4 arcsec on the Rubin z template (PSF 0.9 arcsec), z about 21.0 within 1.5 arcsec; DECaPS2 PSF magnitudes g = 23.13, r = 22.50, i = 21.93, z = 21.74; no redshift; E(B-V) = 0.30 on this line of sight; no X-ray source in the eRASS1, 4XMM and 2SXPS catalogues"
+  },
+  "hypothesis": "Supernova in a background galaxy behind the Galactic disc."
  }
 }
