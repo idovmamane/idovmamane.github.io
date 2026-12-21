@@ -7,7 +7,7 @@ Supernova candidates and other transients found in the public alert stream of th
 **Site: <https://idovmamane.github.io/>**
 
 <!-- status:start -->
-Version 1.1.0 (2026-12-21): **44 objects** reported, **1 classified** from a spectrum (SN 2026ajpf, SN Ia), **43 unclassified** candidates. Light curves as of 2026-12-21. DOI: [10.5281/zenodo.25233567](https://doi.org/10.5281/zenodo.25233567).
+Version 1.1.0 (2026-12-21): **44 objects** reported, **1 classified** from a spectrum (SN 2026ajpf, SN Ia), **43 unclassified** candidates. Light curves as of 2026-12-21. DOI: [10.5281/zenodo.25467803](https://doi.org/10.5281/zenodo.25467803).
 <!-- status:end -->
 
 > An "AT" designation means that an object has been reported, not that its nature is known. Only a

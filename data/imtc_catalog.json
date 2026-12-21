@@ -4,7 +4,7 @@
   "title": "The Idov Mamane Transient Catalog (IMTC): 2026 Astronomical Transient Candidates from Rubin Observatory Data",
   "version": "1.1.0",
   "release_date": "2026-12-21",
-  "generated_utc": "2026-12-21 01:04",
+  "generated_utc": "2026-12-21 01:05",
   "lightcurve_as_of": "2026-12-21",
   "n_objects": 44,
   "license": "CC BY 4.0 (catalogue compilation and notes); see data/README.md for source data credits"
